@@ -7,7 +7,7 @@ MiniShift `capsule`에서 시작해 MiniShift 12개·Anomaly-ShapeNet 40개까�
 Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 
 1. **특징 집계용 4,096점:** 각 대표점 주변의 특징 128개를 모아 정상 메모리뱅크와 비교할 특징을 구성함.
-2. **점수 평활화용 1,024점:** 계산된 점수맵에서 대표점마다 주변 12점의 점수를 평균한 뒤, 전체 점군에 다시 보간함. MiniShift 물체 점수는 최종 점수맵의 상위 80점 평균임. 점수 계산 원본은 로컬 실행본 `C:/Users/test/Desktop/Codex/Project/Simple3D-official-compatible-20261104/feature_extractors/features.py`의 `compute_anomay_scores`이고, [실행 코드](../source/measure_simple3d_capsule_flashfps_smooth_original.py)에서 호출함.
+2. **점수 평활화용 1,024점:** 계산된 점수맵에서 대표점마다 주변 12점의 점수를 평균한 뒤, 전체 점군에 다시 보간함. MiniShift 물체 점수는 최종 점수맵의 상위 80점 평균임. 점수 계산 원본은 로컬 실행본 `C:/Users/test/Desktop/Codex/Project/Simple3D-official-compatible-20261104/feature_extractors/features.py`의 `compute_anomay_scores`이고, [실행 코드](../../method12/source/measure_simple3d_capsule_flashfps_smooth_original.py)에서 호출함.
 
 ## 1. 첫 속도 개선과 큰 성능 하락
 
@@ -21,7 +21,7 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 | 집계 FPS 2,048점으로 증가 | 2,048점 FPS 후 채움 | 256점 FPS 후 채움 | 88.00 | 79.17 | 15.91 |
 | 평활화만 기존 FPS로 복구 | 바로 위와 같음 | 전체 점군에서 1,024점 FPS | **93.17** | **81.84** | 22.30 |
 
-위 행은 한 번에 한 조건만 바꾼 행과 두 조건이 함께 바뀐 행이 섞여 있음. 첫 FPS-Prune의 하락을 특징 집계와 평활화 중 한쪽에만 귀속하지 않음. 서로 다른 날짜에 측정한 전체 추론 시간을 이 표에 섞어 인과적 속도 차이로 해석하지 않음. [상세 분석](W49_Simple3D_FlashFPS_AUROC_drop_cause_and_recovery.md) · [첫 실행 결과](../source/results/capsule_gpu_kdtree_flashfps_20261109/verification.json) · [기준 결과](../source/results/official_vs_gpu_kdtree_20261104/gpu_kdtree/minishift/capsule/summary.json)
+위 행은 한 번에 한 조건만 바꾼 행과 두 조건이 함께 바뀐 행이 섞여 있음. 첫 FPS-Prune의 하락을 특징 집계와 평활화 중 한쪽에만 귀속하지 않음. 서로 다른 날짜에 측정한 전체 추론 시간을 이 표에 섞어 인과적 속도 차이로 해석하지 않음. [상세 분석](../../method12/markdown/W49_Simple3D_FlashFPS_AUROC_drop_cause_and_recovery.md) · [첫 실행 결과](../../method12/source/results/capsule_gpu_kdtree_flashfps_20261109/verification.json) · [기준 결과](../../method12/source/results/official_vs_gpu_kdtree_20261104/gpu_kdtree/minishift/capsule/summary.json)
 
 ## 2. 평활화 768점의 채우기 방식 비교
 
@@ -36,7 +36,7 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 
 앞의 세 방식 시간은 실행 순서를 반대로 바꿔 **각 2회 실행한 평균**임. 빈 구역 우선 방식은 별도 세션에서 **1회 실행**했으므로, 마지막 행의 전체 추론 시간이 가장 짧아 보인다는 이유만으로 더 빠른 방법이라고 판단하지 않음. 무작위 채움과 기존 FPS의 같은 반복 비교에서는 평활화 점 선택 시간이 약 **222.76ms/샘플** 줄고 전체 추론은 약 **224.39ms/샘플** 줄었음. 이때 물체 AUROC는 **0.834%p 낮고**, 포인트 AUROC는 **0.602%p 높으며**, AP는 **1.759%p 낮음**.
 
-빈 구역 우선 방식은 예시 점군에서 3D 공간 커버리지가 개선됐으나 무작위 대비 물체 AUROC가 **0.833%p 하락**함. 따라서 “대표점의 공간적 분산이 좋아지면 탐지도 반드시 좋아진다”는 주장은 지지되지 않음. [반복 비교 원시 표](../source/results/capsule_smoothing_repeated_ab_20261128/comparison.csv) · [빈 구역 우선 결과](../source/results/capsule_smoothing_voxel_fill_20261128/gpu_kdtree/minishift/capsule/summary.json) · [커버리지 표](../source/results/capsule_smoothing_voxel_coverage_20261128/coverage.csv)
+빈 구역 우선 방식은 예시 점군에서 3D 공간 커버리지가 개선됐으나 무작위 대비 물체 AUROC가 **0.833%p 하락**함. 따라서 “대표점의 공간적 분산이 좋아지면 탐지도 반드시 좋아진다”는 주장은 지지되지 않음. [반복 비교 원시 표](../../method12/source/results/capsule_smoothing_repeated_ab_20261128/comparison.csv) · [빈 구역 우선 결과](../../method12/source/results/capsule_smoothing_voxel_fill_20261128/gpu_kdtree/minishift/capsule/summary.json) · [커버리지 표](../../method12/source/results/capsule_smoothing_voxel_coverage_20261128/coverage.csv)
 
 ## 3. 왜 빈 구역 우선 방식의 물체 AUROC가 낮아졌나
 
@@ -52,8 +52,8 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 
 즉 빈 구역 우선은 불량 129번의 실제 결함 반응을 살렸지만, 정상 4번의 높은 반응도 살림. 불량 125번에서는 결함점이 아닌 곳의 높은 반응이 줄었는데, 이 경우 물체 점수는 낮아져 AUROC 쌍 일부를 잃었음. **높은 점수가 결함 위치에 있었는지와 물체 분류 점수가 높았는지는 다른 질문**임. 각 높은 점수가 첫 보간에서 왜 생겼는지까지 원인을 확정한 것은 아님.
 
-- [점수 순위가 뒤바뀐 쌍](../source/results/capsule_smoothing_voxel_score_rank_20261128/pair_flips.csv) · [샘플별 변화](../source/results/capsule_smoothing_voxel_score_rank_20261128/per_anomaly.csv)
-- [단계별 수치와 재현 오차](../source/results/capsule_smoothing_stage_trace_20261128/trace.json) · [추적 코드](../source/trace_simple3d_smoothing_score_stages.py)
+- [점수 순위가 뒤바뀐 쌍](../../method12/source/results/capsule_smoothing_voxel_score_rank_20261128/pair_flips.csv) · [샘플별 변화](../../method12/source/results/capsule_smoothing_voxel_score_rank_20261128/per_anomaly.csv)
+- [단계별 수치와 재현 오차](../../method12/source/results/capsule_smoothing_stage_trace_20261128/trace.json) · [추적 코드](../../method12/source/trace_simple3d_smoothing_score_stages.py)
 
 ## 4. 무작위 채움 시드 반복
 
@@ -68,7 +68,7 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 
 세 무작위 시드에서 물체 AUROC 범위는 **92.333–92.583%**로 **0.250%p** 차이였고, 기존 FPS 93.167%보다 **0.584–0.834%p 낮았음**. 포인트 AUROC는 **81.401–82.445%**로 시드에 따라 기존 FPS 81.843%보다 낮거나 높았음. 포인트 AP는 **20.271–20.543%**로 세 시드 모두 기존 FPS **22.302%**보다 낮았음. **캡슐에서 물체 AUROC 하락 폭은 세 시드 모두 1%p 미만이지만, 포인트 AP 손실은 지속됨.** 세 시드만으로 일반적인 안정성이나 통계적 유의성을 주장하지 않음.
 
-시드 44·45의 전체 추론 시간이 시드 43보다 낮게 측정된 이유를 채움 시드의 효과라고 단정하지 않음. 서로 다른 실행 시점의 GPU·CPU·입출력 부하 차이가 섞일 수 있음. 채움 방식의 시간 효과를 보려면 앞선 동일 세션의 역순 반복 비교를 우선 참고함. [실험 계획](../source/results/capsule_smoothing_seed_sweep_20261129/plan.json) · [전체 비교 표](../source/results/capsule_smoothing_seed_sweep_20261129/comparison.csv) · [완료 검증](../source/results/capsule_smoothing_seed_sweep_20261129/verification.json) · [실행 코드](../source/run_simple3d_smoothing_seed_sweep.py)
+시드 44·45의 전체 추론 시간이 시드 43보다 낮게 측정된 이유를 채움 시드의 효과라고 단정하지 않음. 서로 다른 실행 시점의 GPU·CPU·입출력 부하 차이가 섞일 수 있음. 채움 방식의 시간 효과를 보려면 앞선 동일 세션의 역순 반복 비교를 우선 참고함. [실험 계획](../../method12/source/results/capsule_smoothing_seed_sweep_20261129/plan.json) · [전체 비교 표](../../method12/source/results/capsule_smoothing_seed_sweep_20261129/comparison.csv) · [완료 검증](../../method12/source/results/capsule_smoothing_seed_sweep_20261129/verification.json) · [실행 코드](../../method12/source/run_simple3d_smoothing_seed_sweep.py)
 
 ## 4단계까지의 잠정 판단
 
@@ -78,7 +78,7 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 
 ## 5. 특징 집계 대표점 앞부분 재사용: 캡슐 → 전체 52개 카테고리
 
-같은 캡슐·정상 메모리뱅크에서 특징 집계용 혼합 4,096점의 앞 1,024점을 평활화에 재사용하는 조건을 추가 평가함. 캡슐에서 물체 AUROC **95.417%**, 포인트 AUROC **81.445%**, 포인트 AP **23.369%**였음. 별도 평활화 FPS가 제거됐지만 원본 FPS 1,024점과 선택 위치가 달라 **오차 없는 FPS-Cache가 아닌 별도 평활화 대표점 선택**임. [캡슐 결과](W49_Simple3D_FPS_Cache_prefix_capsule.md)
+같은 캡슐·정상 메모리뱅크에서 특징 집계용 혼합 4,096점의 앞 1,024점을 평활화에 재사용하는 조건을 추가 평가함. 캡슐에서 물체 AUROC **95.417%**, 포인트 AUROC **81.445%**, 포인트 AP **23.369%**였음. 별도 평활화 FPS가 제거됐지만 원본 FPS 1,024점과 선택 위치가 달라 **오차 없는 FPS-Cache가 아닌 별도 평활화 대표점 선택**임. [캡슐 결과](../../method12/markdown/W49_Simple3D_FPS_Cache_prefix_capsule.md)
 
 같은 방식으로 MiniShift 12개와 Anomaly-ShapeNet 40개 전체를 평가함. 기존 혼합 집계 방식의 **카테고리별 동일 메모리뱅크·테스트 목록**을 재사용하고, 평활화용 중심점 선택만 바꿈. `Δ = 앞부분 재사용 − 기존 전체 점군 FPS`; AUROC·AP 변화는 %p, 시간 변화는 ms/샘플임. 각 데이터셋의 지표는 카테고리 동일 가중치 평균임.
 
@@ -87,13 +87,13 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 | MiniShift (12) | 65.160→66.806 (+1.646%p) | 66.992→66.230 (**−0.761%p**) | 6.528→6.434 (−0.093%p) | 2,262.41→1,972.96 (−289.46) | 217.06→0.15 |
 | Anomaly-ShapeNet (40) | 88.603→88.864 (+0.260%p) | 94.304→93.951 (**−0.353%p**) | 52.794→51.724 (**−1.070%p**) | 331.08→289.33 (−41.75) | 25.84→0.15 |
 
-평활화용 FPS 호출 제거는 52개 모두에서 확인됐음. 그러나 평균 포인트 AUROC는 두 데이터셋 모두 하락했고, Anomaly-ShapeNet 포인트 AP는 1%p 넘게 하락함. 서로 다른 시점에 실행한 전체 추론 시간 차이를 전부 캐시 효과로 귀속하지 않음. [전체 분석](W49_Simple3D_FPS_Cache_prefix_52categories.md) · [52개 카테고리별 원시 표](../source/results/all_smoothing_cache_20261129/category_comparison.csv)
+평활화용 FPS 호출 제거는 52개 모두에서 확인됐음. 그러나 평균 포인트 AUROC는 두 데이터셋 모두 하락했고, Anomaly-ShapeNet 포인트 AP는 1%p 넘게 하락함. 서로 다른 시점에 실행한 전체 추론 시간 차이를 전부 캐시 효과로 귀속하지 않음. [전체 분석](../../method12/markdown/W49_Simple3D_FPS_Cache_prefix_52categories.md) · [52개 카테고리별 원시 표](../../method12/source/results/all_smoothing_cache_20261129/category_comparison.csv)
 
 ## 6. 하락 사례의 점수맵과 3D 중심점 진단
 
 `plastic_cylinder`와 `tap0`의 동일 테스트 점군·정답 mask·저장된 점수로 중심점 배치와 최종 anomaly map을 비교함. `plastic_cylinder #71`은 50만 점 중 결함 120점에 대해 결함 위 중심점이 **1→0개**, 결함에서 최근접 중심점 거리 중앙값이 **0.419→0.764**, 결함 점 평균 점수가 **26.50→10.89**로 변함. 이 샘플의 포인트 AP는 **50.33→0.07%**로 하락해 작은 결함 부근 대표점 부족과 일치함.
 
-반면 `tap0 #32`는 결함 위 중심점이 **71→72개**, 최근접 거리 중앙값이 **0.01114→0.01100**으로 오히려 개선됐지만 포인트 AP는 **35.97→30.87%**로 하락함. 따라서 **공간 커버리지 부족만을 공통 원인으로 단정할 수 없음**. 주변 12점 평균과 2차 보간 이후의 점수 분포·순위 변화도 살펴야 함. [4개 사례 그림·해석](W49_Simple3D_smoothing_center_failure_diagnosis.md) · [전체 결함 샘플 지표](../source/results/smoothing_center_diagnosis_20261129/all_defect_sample_metrics.csv)
+반면 `tap0 #32`는 결함 위 중심점이 **71→72개**, 최근접 거리 중앙값이 **0.01114→0.01100**으로 오히려 개선됐지만 포인트 AP는 **35.97→30.87%**로 하락함. 따라서 **공간 커버리지 부족만을 공통 원인으로 단정할 수 없음**. 주변 12점 평균과 2차 보간 이후의 점수 분포·순위 변화도 살펴야 함. [4개 사례 그림·해석](../../method12/markdown/W49_Simple3D_smoothing_center_failure_diagnosis.md) · [전체 결함 샘플 지표](../../method12/source/results/smoothing_center_diagnosis_20261129/all_defect_sample_metrics.csv)
 
 ## 7. 4,096점 내부에서 FPS 1,024점 재실행
 
@@ -108,4 +108,4 @@ Simple3D에는 이 실험과 관련된 두 번의 대표점 선택이 있음.
 |  | 포인트 AP (%) | 24.246 | 22.450 | **22.450** |
 |  | 평활화 중심점 선택 (ms/샘플) | 38.17 | 0.14 | **2.81** |
 
-단순히 지표만 같았던 것이 아님. 앞부분 재사용과 4,096점 내부 FPS의 최종 포인트 점수 배열은 `plastic_cylinder` **130/130개**, `tap0` **37/37개** 샘플에서 완전히 같았고, 확인한 네 점군의 중심점 인덱스 1,024개도 순서까지 같았음. 혼합 샘플러가 이미 첫 2,048점을 FPS 순서로 선택하므로, 같은 후보 집합의 일부인 4,096점에서 FPS를 다시 해도 첫 1,024점을 반복한 것임. **성능 회복 없이 약 2.6–2.8ms/샘플을 추가 사용**했으므로 전체 52개로 확대하지 않음. [2범주 실험·원리](W49_Simple3D_feature4096_subset_FPS_diagnostic.md) · [배열·인덱스 검증](../source/results/smoothing_feature4096_fps1024_20261129/equivalence_check.json) · [원시 비교표](../source/results/smoothing_feature4096_fps1024_20261129/comparison.csv)
+단순히 지표만 같았던 것이 아님. 앞부분 재사용과 4,096점 내부 FPS의 최종 포인트 점수 배열은 `plastic_cylinder` **130/130개**, `tap0` **37/37개** 샘플에서 완전히 같았고, 확인한 네 점군의 중심점 인덱스 1,024개도 순서까지 같았음. 혼합 샘플러가 이미 첫 2,048점을 FPS 순서로 선택하므로, 같은 후보 집합의 일부인 4,096점에서 FPS를 다시 해도 첫 1,024점을 반복한 것임. **성능 회복 없이 약 2.6–2.8ms/샘플을 추가 사용**했으므로 전체 52개로 확대하지 않음. [2범주 실험·원리](../../method12/markdown/W49_Simple3D_feature4096_subset_FPS_diagnostic.md) · [배열·인덱스 검증](../../method12/source/results/smoothing_feature4096_fps1024_20261129/equivalence_check.json) · [원시 비교표](../../method12/source/results/smoothing_feature4096_fps1024_20261129/comparison.csv)
