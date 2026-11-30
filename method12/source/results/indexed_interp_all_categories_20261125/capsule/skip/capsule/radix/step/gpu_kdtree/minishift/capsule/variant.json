@@ -1,0 +1,6 @@
+{
+  "variant": "aabb",
+  "query": "shared Radix120NN with sphere or AABB bound",
+  "index": "Morton AABB, no Lloyd updates",
+  "fixed": "FlashFPS hybrid; FPFH40/80/120; selective Top3 at4096; full-sort1024; aggregation128; smoothing12"
+}

@@ -1,0 +1,15 @@
+{
+  "samples": [
+    0,
+    65,
+    129
+  ],
+  "same_first_256": true,
+  "point_count": 500000,
+  "variants": [
+    "ordered",
+    "random",
+    "original"
+  ],
+  "source": "MiniShiftADTest mean-centered xyz; prior-run GT labels"
+}

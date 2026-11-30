@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "dataset": "minishift",
+      "category": "plastic_cylinder",
+      "test_count": 130,
+      "identical_score_arrays": 130,
+      "max_absolute_score_difference": 0.0,
+      "selected_center_checks": [
+        {
+          "index": 31,
+          "feature4096_equal": true,
+          "smoothing1024_equal": true,
+          "smoothing_shared": 1024
+        },
+        {
+          "index": 71,
+          "feature4096_equal": true,
+          "smoothing1024_equal": true,
+          "smoothing_shared": 1024
+        }
+      ]
+    },
+    {
+      "dataset": "shapenet",
+      "category": "tap0",
+      "test_count": 37,
+      "identical_score_arrays": 37,
+      "max_absolute_score_difference": 0.0,
+      "selected_center_checks": [
+        {
+          "index": 20,
+          "feature4096_equal": true,
+          "smoothing1024_equal": true,
+          "smoothing_shared": 1024
+        },
+        {
+          "index": 32,
+          "feature4096_equal": true,
+          "smoothing1024_equal": true,
+          "smoothing_shared": 1024
+        }
+      ]
+    }
+  ],
+  "source_sha256": {
+    "simple3d_smoothing_cache_prefix_all.py": "2dfbc36ad7c3d5d9dcda782475c05100d3a3bea4ef7b4664f2069c41c2fcfb9f",
+    "simple3d_smoothing_fps_within_feature4096.py": "c239a1b9afc678facbc3ac0ec065338ca3e7dd9d15e6eb6fd3a7f5b5e1a101dc"
+  }
+}

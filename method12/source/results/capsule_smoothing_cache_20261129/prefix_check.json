@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "index": 0,
+      "path": "/home/test/data/MiniShift/capsule/test/good/0.txt",
+      "label": 0,
+      "exact_prefix_equal": true,
+      "hybrid_prefix_equals_exact1024": false,
+      "exact_same_position_count": 1024,
+      "hybrid_same_position_count": 7
+    },
+    {
+      "index": 4,
+      "path": "/home/test/data/MiniShift/capsule/test/good/4.txt",
+      "label": 0,
+      "exact_prefix_equal": true,
+      "hybrid_prefix_equals_exact1024": false,
+      "exact_same_position_count": 1024,
+      "hybrid_same_position_count": 1
+    },
+    {
+      "index": 125,
+      "path": "/home/test/data/MiniShift/capsule/test/subtle/hard/61_2_sphere.txt",
+      "label": 1,
+      "exact_prefix_equal": true,
+      "hybrid_prefix_equals_exact1024": false,
+      "exact_same_position_count": 1024,
+      "hybrid_same_position_count": 4
+    },
+    {
+      "index": 129,
+      "path": "/home/test/data/MiniShift/capsule/test/subtle/hard/63_2_sphere.txt",
+      "label": 1,
+      "exact_prefix_equal": true,
+      "hybrid_prefix_equals_exact1024": false,
+      "exact_same_position_count": 1024,
+      "hybrid_same_position_count": 2
+    }
+  ],
+  "all_exact_prefix_equal": true,
+  "all_hybrid_prefix_equal": false
+}

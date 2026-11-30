@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "dataset": "shapenet",
+  "category": "vase9",
+  "completed": 52,
+  "total": 52,
+  "updated_utc": "2026-11-29T10:44:42.680270+00:00",
+  "heartbeat_unix": 1795949082.6802795,
+  "mode": "gpu_kdtree",
+  "worker_pid": 18434,
+  "phase": "complete",
+  "worker_elapsed_s": 27.468823430000157,
+  "sample_index": 37,
+  "sample_total": 37
+}

@@ -1,0 +1,22 @@
+{
+  "order": [
+    [
+      "ordered",
+      "random",
+      "original"
+    ],
+    [
+      "original",
+      "random",
+      "ordered"
+    ]
+  ],
+  "source_sha256": {
+    "run_simple3d_smoothing_repeated_ab.py": "0c0a2ad8467eea76a77b0546e3dc13f652f81ce0b7e165d0a30bad96e1a02640",
+    "run_simple3d_smoothing_repeated_ab.sh": "ecc9e7d61a871b83e638594abab06d50dee561100319dcf0af3865d30e83c853",
+    "measure_simple3d_capsule_flashfps_smooth_original.py": "f6f82db559388ae77ff1091ae6f0029b80f35fbcd25ec127ed710f9b5a1ebf97",
+    "simple3d_flashfps_random25_feature50.py": "b020f236056163fd5f6d7ca0fb4a95f275d944005115a761ade53495580861c7",
+    "simple3d_flashfps_smoothing_random_fill.py": "3ace01b282c7ebfc0cdc1fa2aa9546af22d614752b1a67a0afaac1fc491ef05e"
+  },
+  "reference_manifest": "/mnt/c/Users/test/Desktop/Codex/lab-m5hfg/method12/source/results/capsule_gpu_kdtree_flashfps_random25_feature50_20261111/gpu_kdtree/minishift/capsule/manifest.json"
+}

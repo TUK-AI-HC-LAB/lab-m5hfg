@@ -1,0 +1,75 @@
+phase,stage,device,detail,clock,calls,mean_ms,total_s
+warmup,feature_concatenation,cuda:0,"shape=[1, 2048]",cuda_event,2,8.02158393152058,0.01604316786304116
+warmup,fps,cuda:0,"[[1, 500000, 3]]; output_count=4096",cuda_event,2,182.09391784667966,0.36418783569335933
+warmup,fps,cuda:0,"[[1, 500000, 3]]; output_count=1024",cuda_event,1,213.52511596679688,0.21352511596679688
+warmup,normal_estimation_including_neighbor_search,cpu,Official legacy CPU normals max_nn=10 radius=10000,wall,1,114.34740599997895,0.11434740599997895
+warmup,positions_normals_upload,gpu_wall,CPU coordinates and normals to CuPy GPU Float32,wall,1,12.0808469999929,0.0120808469999929
+warmup,gpu_kdtree_build,gpu_wall,CuPy GPU tree construction,wall,1,86.24897499998951,0.08624897499998951
+warmup,step_cluster_index_build,gpu_wall,512 clusters; 50 Lloyd updates,wall,1,524.9476239999922,0.5249476239999922
+warmup,step_query_k120,gpu_wall,exact 3D L2; distance/index order,wall,1,312.7615370000285,0.3127615370000285
+warmup,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 500000 point query; reuse prefixes 40/80/120,wall,1,841.641720000041,0.841641720000041
+warmup,fpfh_gpu_kdtree_scale_40,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=40,wall,1,7.188962999975956,0.007188962999975956
+warmup,fpfh_gpu_kdtree_scale_80,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=80,wall,1,15.39805600003774,0.015398056000037741
+warmup,fpfh_gpu_kdtree_scale_120,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=120,wall,1,23.550575000001572,0.023550575000001572
+warmup,feature_concatenation,cuda:0,"shape=[500000, 33]",cuda_event,1,5.496895790100098,0.005496895790100097
+warmup,feature_scale_concatenation,gpu_wall,GPU cat 40/80/80/120,wall,1,5.59795099997018,0.00559795099997018
+warmup,fps_gather,cuda:0,"[[1, 3, 500000], [1, 4096]]",cuda_event,1,0.11142399907112122,0.00011142399907112121
+warmup,coordinate_knn_gpu_kdtree,gpu_wall,CuPy exact GPU KDTree k=128; query=4096,wall,1,30.89681000000155,0.03089681000000155
+warmup,neighborhood_feature_gather,gpu_wall,GPU gather center-neighbor features,wall,1,4.4307160000016665,0.0044307160000016665
+warmup,feature_or_score_mean,cuda:0,"shape=[1, 4096, 128, 132]",cuda_event,1,11.196415901184082,0.011196415901184082
+fit,normal_estimation_including_neighbor_search,cpu,Official legacy CPU normals max_nn=10 radius=10000,wall,54,103.15518061111001,5.570379752999941
+fit,positions_normals_upload,gpu_wall,CPU coordinates and normals to CuPy GPU Float32,wall,54,1.3466557777824752,0.07271941200025367
+fit,gpu_kdtree_build,gpu_wall,CuPy GPU tree construction,wall,54,16.72089933333188,0.9029285639999216
+fit,step_cluster_index_build,gpu_wall,512 clusters; 50 Lloyd updates,wall,54,287.9267951481434,15.548046937999743
+fit,step_query_k120,gpu_wall,exact 3D L2; distance/index order,wall,54,296.4278581666709,16.00710434100023
+fit,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 500000 point query; reuse prefixes 40/80/120,wall,54,585.2027287037039,31.600947350000013
+fit,fpfh_gpu_kdtree_scale_40,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=40,wall,54,5.895114037038503,0.3183361580000792
+fit,fpfh_gpu_kdtree_scale_80,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=80,wall,54,13.54599524073992,0.7314837429999557
+fit,fpfh_gpu_kdtree_scale_120,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=120,wall,54,21.850635666671298,1.1799343260002502
+fit,feature_concatenation,cuda:0,"shape=[500000, 33]",cuda_event,54,2.2785084556650235,0.1230394566059113
+fit,feature_scale_concatenation,gpu_wall,GPU cat 40/80/80/120,wall,54,2.4334454259307794,0.1314060530002621
+fit,feature_concatenation,cuda:0,"shape=[1, 2048]",cuda_event,54,0.06169777743828793,0.0033316799816675486
+fit,fps,cuda:0,"[[1, 500000, 3]]; output_count=4096",cuda_event,54,111.48180728488498,6.0200175933837885
+fit,fps_gather,cuda:0,"[[1, 3, 500000], [1, 4096]]",cuda_event,54,0.09073659232645123,0.0048997759856283666
+fit,coordinate_knn_gpu_kdtree,gpu_wall,CuPy exact GPU KDTree k=128; query=4096,wall,54,33.22704796296231,1.7942605899999648
+fit,neighborhood_feature_gather,gpu_wall,GPU gather center-neighbor features,wall,54,0.6200137963008745,0.033480745000247225
+fit,feature_or_score_mean,cuda:0,"shape=[1, 4096, 128, 132]",cuda_event,54,0.42158755384109636,0.022765727907419202
+coreset,feature_concatenation,cuda:0,"shape=[4096, 132]",cuda_event,1,0.3144960105419159,0.0003144960105419159
+coreset,coreset_projection_fallback,cpu,official fallback,wall,1,103.53336700006821,0.10353336700006821
+coreset,coreset_total,cpu_gpu_wall,official 5% coreset,wall,1,5575.872236000009,5.575872236000009
+coreset,memory_bank_save,cpu_gpu_wall,new bank,wall,1,5.758034999985284,0.005758034999985284
+test,input_loading,cpu_wall,official DataLoader with worker,wall,130,2.5507025230756253,0.33159132799983126
+test,normal_estimation_including_neighbor_search,cpu,Official legacy CPU normals max_nn=10 radius=10000,wall,130,107.82131583077724,14.01677105800104
+test,positions_normals_upload,gpu_wall,CPU coordinates and normals to CuPy GPU Float32,wall,130,1.1781261846120008,0.1531564039995601
+test,gpu_kdtree_build,gpu_wall,CuPy GPU tree construction,wall,130,16.730774961534348,2.1750007449994655
+test,step_cluster_index_build,gpu_wall,512 clusters; 50 Lloyd updates,wall,130,300.52313865384383,39.0680080249997
+test,step_query_k120,gpu_wall,exact 3D L2; distance/index order,wall,130,304.79481853076845,39.6233264089999
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 500000 point query; reuse prefixes 40/80/120,wall,130,606.1803867000015,78.8034502710002
+test,fpfh_gpu_kdtree_scale_40,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=40,wall,130,6.225391946154209,0.8093009530000472
+test,fpfh_gpu_kdtree_scale_80,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=80,wall,130,13.79502437692351,1.7933531690000564
+test,fpfh_gpu_kdtree_scale_120,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=120,wall,130,22.564702761535326,2.9334113589995923
+test,feature_concatenation,cuda:0,"shape=[500000, 33]",cuda_event,130,2.3777472046705395,0.30910713660717004
+test,feature_scale_concatenation,gpu_wall,GPU cat 40/80/80/120,wall,130,2.52833871538769,0.3286840330003997
+test,feature_concatenation,cuda:0,"shape=[1, 2048]",cuda_event,130,0.049079630855255976,0.006380352011183278
+test,fps,cuda:0,"[[1, 500000, 3]]; output_count=4096",cuda_event,130,113.84865206204928,14.800324768066409
+test,fps_gather,cuda:0,"[[1, 3, 500000], [1, 4096]]",cuda_event,130,0.09367138465436606,0.012177280005067587
+test,coordinate_knn_gpu_kdtree,gpu_wall,CuPy exact GPU KDTree k=128; query=4096,wall,130,33.55898067693226,4.362667488001193
+test,neighborhood_feature_gather,gpu_wall,GPU gather center-neighbor features,wall,130,0.6263888999989411,0.08143055699986235
+test,feature_or_score_mean,cuda:0,"shape=[1, 4096, 128, 132]",cuda_event,130,0.37930289117189553,0.04930937585234642
+test,memory_bank_cdist,cuda:0,"shape=[4096, 132]",cuda_event,130,2.371079389865582,0.3082403206825258
+test,nearest_neighbor_min,cuda:0,"shape=[4096, 11059]",cuda_event,130,0.21233403166899315,0.027603424116969106
+test,feature_concatenation,cuda:0,"shape=[1, 1, 50000]",cuda_event,260,0.027877292345063046,0.007248096009716388
+test,point_score_interpolation,cuda:0,"[[1, 3, 500000], [1, 3, 4096], [1, 1, 4096]]",cuda_event,130,243.60479419414813,31.668623245239257
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[500000, 3]]",wall,260,0.4319734384602305,0.11231309399965994
+test,fps,cuda:0,"[[1, 500000, 3]]; output_count=1024",cuda_event,130,220.36616703913765,28.64760171508789
+test,fps_gather,cuda:0,"[[1, 3, 500000], [1, 1024]]",cuda_event,130,0.007925661707010406,0.0010303360219113523
+test,coordinate_knn_gpu_kdtree,gpu_wall,CuPy exact GPU KDTree k=12; query=1024,wall,130,5.602312815385456,0.7283006660001092
+test,feature_or_score_mean,cpu,"shape=[1, 1024, 12, 1]",wall,130,0.04441229999569119,0.005773598999439855
+test,point_score_interpolation,cuda:0,"[[1, 3, 500000], [1, 3, 1024], [1, 1, 1024]]",cuda_event,130,59.257436987069944,7.703466808319092
+test,image_top80,cpu,"shape=[1, 1, 500000]",wall,130,0.6427822923141181,0.08356169800083535
+test,feature_or_score_mean,cpu,"shape=[1, 1, 80]",wall,130,0.026335253849433332,0.0034235830004263335
+save,point_scores_save,cpu_wall,new raw scores,wall,130,51.11920713077762,6.645496927001091
+metrics_easy,metrics_easy,cpu_wall,includes raw reload and CPU AUROC/AP,wall,1,7616.512625000041,7.616512625000041
+metrics_medium,metrics_medium,cpu_wall,includes raw reload and CPU AUROC/AP,wall,1,7212.584857000024,7.212584857000024
+metrics_hard,metrics_hard,cpu_wall,includes raw reload and CPU AUROC/AP,wall,1,7518.71689799998,7.51871689799998
+metrics_ALL,metrics_ALL,cpu_wall,includes raw reload and CPU AUROC/AP,wall,1,23205.94409599994,23.20594409599994

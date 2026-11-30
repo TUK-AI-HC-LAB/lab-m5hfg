@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "mode": "gpu_kdtree",
+  "dataset": "minishift",
+  "category": "capsule",
+  "train_count": 54,
+  "test_count": 130,
+  "fit_wall_s": null,
+  "memory_bank": {
+    "path": "/home/test/simple3d-capsule-flashfps-random25-feature50-20261111/gpu_kdtree/minishift/capsule/memory_bank.pt",
+    "sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+  },
+  "inference_mean_ms": 1871.233207676922,
+  "inference_median_ms": 1856.5472739999932,
+  "inference_p95_ms": 2000.8744810500004,
+  "peak_torch_allocated_bytes": 5118835200,
+  "peak_torch_reserved_bytes": 6331301888,
+  "elapsed_wall_s": 302.785022819,
+  "metrics": [
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "capsule",
+      "level": "easy",
+      "object_auroc": 0.98,
+      "point_auroc": 0.9782707873455738,
+      "point_ap": 0.4124398711833867
+    },
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "capsule",
+      "level": "medium",
+      "object_auroc": 0.9750000000000001,
+      "point_auroc": 0.85611726199564,
+      "point_ap": 0.23103884953357678
+    },
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "capsule",
+      "level": "hard",
+      "object_auroc": 0.9075000000000001,
+      "point_auroc": 0.6316856236287313,
+      "point_ap": 0.07435479230476802
+    },
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "capsule",
+      "level": "ALL",
+      "object_auroc": 0.9541666666666667,
+      "point_auroc": 0.8144465284789066,
+      "point_ap": 0.23369030892893763
+    }
+  ],
+  "raw_assets": "/home/test/simple3d-capsule-smoothing-cache-20261129/gpu_kdtree/minishift/capsule"
+}

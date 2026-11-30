@@ -1,0 +1,21 @@
+{
+  "experiment": "original vs cached smoothing centers on identical test clouds",
+  "selected": {
+    "minishift": {
+      "category": "plastic_cylinder",
+      "indices": [
+        31,
+        71
+      ]
+    },
+    "shapenet": {
+      "category": "tap0",
+      "indices": [
+        20,
+        32
+      ]
+    }
+  },
+  "selection_rule": "plastic_cylinder: worst AP and worst subtle defect; tap0: two largest AP drops",
+  "source_sha256": "bd428b7aeeabe6cbfd8145841ae626d92f9da7e361bc16e5ca6cceb59ff7ff55"
+}

@@ -1,0 +1,20 @@
+{
+  "source_sha256": {
+    "run_simple3d_smoothing_feature4096_fps1024.py": "c3c88a86b082fe36a92be5da445f2c75c46eaf4305587dafd3c43b9dc80b4356",
+    "measure_simple3d_smoothing_feature4096_fps1024.py": "eec88770a49356649f01d55a427287b2c041f22f43cfd10a906aa6b36fd0e7e1",
+    "simple3d_smoothing_fps_within_feature4096.py": "c239a1b9afc678facbc3ac0ec065338ca3e7dd9d15e6eb6fd3a7f5b5e1a101dc",
+    "measure_simple3d_smoothing_cache_all.py": "80e7302320df12cdaaf0fb0e8cc3d40f9032d02e059e5b91ab498c79ec52c6f2",
+    "simple3d_shapenet_hybrid_fps.py": "1ef3a0d16fe9c19b938a914b80af339df32ac69ea6b927b4cedd418dcd726a87"
+  },
+  "question": "Can FPS on the same 4096 feature centers recover localization without full-cloud smoothing FPS?",
+  "cases": [
+    {
+      "dataset": "minishift",
+      "category": "plastic_cylinder"
+    },
+    {
+      "dataset": "shapenet",
+      "category": "tap0"
+    }
+  ]
+}

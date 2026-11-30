@@ -1,0 +1,20 @@
+{
+  "question": "Smoothing-fill seed stability on MiniShift capsule",
+  "seeds": [
+    43,
+    44,
+    45
+  ],
+  "changed_parameter": "smoothing_fill_seed only",
+  "fixed_candidate_seed": 42,
+  "fixed_native_fps_prefix": 256,
+  "fixed_fill_count": 768,
+  "reference": "/mnt/c/Users/test/Desktop/Codex/lab-m5hfg/method12/source/results/capsule_smoothing_repeated_ab_20261128/round1/random/gpu_kdtree/minishift/capsule",
+  "reference_bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b",
+  "source_sha256": {
+    "run_simple3d_smoothing_seed_sweep.py": "4a47d5df1205714292b4326c117619136fa6faba0d7d3cf7b6b1a5dffbfd6c46",
+    "measure_simple3d_capsule_flashfps_smooth_original.py": "f6f82db559388ae77ff1091ae6f0029b80f35fbcd25ec127ed710f9b5a1ebf97",
+    "simple3d_flashfps_random25_feature50.py": "b020f236056163fd5f6d7ca0fb4a95f275d944005115a761ade53495580861c7",
+    "simple3d_flashfps_smoothing_random_fill.py": "3ace01b282c7ebfc0cdc1fa2aa9546af22d614752b1a67a0afaac1fc491ef05e"
+  }
+}

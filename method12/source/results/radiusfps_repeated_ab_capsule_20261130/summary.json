@@ -1,0 +1,88 @@
+{
+  "status": "verified",
+  "order": "native-radius-radius-native",
+  "same_manifest": true,
+  "same_bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b",
+  "same_source_and_args": true,
+  "same_all_metrics": true,
+  "same_test_order": true,
+  "passes": [
+    {
+      "order": 1,
+      "repeat": 1,
+      "variant": "native",
+      "train_count": 54,
+      "test_count": 130,
+      "inference_mean_ms": 2133.6965451230744,
+      "inference_median_ms": 2125.7004255,
+      "feature_mean_ms": 1596.4716448769216,
+      "score_mean_ms": 537.2249002461525,
+      "feature_fps_mean_ms": 111.67934552706205,
+      "smoothing_fps_mean_ms": 218.292625779372
+    },
+    {
+      "order": 2,
+      "repeat": 1,
+      "variant": "radius",
+      "train_count": 54,
+      "test_count": 130,
+      "inference_mean_ms": 1967.1006663153785,
+      "inference_median_ms": 1961.8153434999783,
+      "feature_mean_ms": 1618.8731351999986,
+      "score_mean_ms": 348.2275311153798,
+      "feature_fps_mean_ms": 114.09101732694185,
+      "smoothing_fps_mean_ms": 20.386471851055436
+    },
+    {
+      "order": 3,
+      "repeat": 2,
+      "variant": "radius",
+      "train_count": 54,
+      "test_count": 130,
+      "inference_mean_ms": 1858.374041799989,
+      "inference_median_ms": 1837.084662499933,
+      "feature_mean_ms": 1529.5363281615366,
+      "score_mean_ms": 328.8377136384523,
+      "feature_fps_mean_ms": 108.91730282123271,
+      "smoothing_fps_mean_ms": 18.698708622272196
+    },
+    {
+      "order": 4,
+      "repeat": 2,
+      "variant": "native",
+      "train_count": 54,
+      "test_count": 130,
+      "inference_mean_ms": 2116.3272623923,
+      "inference_median_ms": 2135.315824500026,
+      "feature_mean_ms": 1578.24441304615,
+      "score_mean_ms": 538.08284934615,
+      "feature_fps_mean_ms": 111.97417403001052,
+      "smoothing_fps_mean_ms": 217.961254295936
+    }
+  ],
+  "average_ms": {
+    "native": {
+      "inference_mean_ms": 2125.011903757687,
+      "feature_mean_ms": 1587.3580289615356,
+      "score_mean_ms": 537.6538747961513,
+      "feature_fps_mean_ms": 111.82675977853629,
+      "smoothing_fps_mean_ms": 218.12694003765398
+    },
+    "radius": {
+      "inference_mean_ms": 1912.7373540576837,
+      "feature_mean_ms": 1574.2047316807675,
+      "score_mean_ms": 338.53262237691604,
+      "feature_fps_mean_ms": 111.50416007408728,
+      "smoothing_fps_mean_ms": 19.542590236663816
+    }
+  },
+  "radius_minus_native_ms": {
+    "inference_mean_ms": -212.27454970000326,
+    "feature_mean_ms": -13.153297280768129,
+    "score_mean_ms": -199.12125241923525,
+    "feature_fps_mean_ms": -0.3225997044490043,
+    "smoothing_fps_mean_ms": -198.58434980099017
+  },
+  "paired_sample_delta_median_ms": -207.7889934999497,
+  "caveat": "Two full repetitions per condition, one ABBA sequence; not a statistical confidence bound."
+}

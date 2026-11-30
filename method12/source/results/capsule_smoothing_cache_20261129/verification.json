@@ -1,0 +1,82 @@
+{
+  "status": "verified",
+  "source_sha256": {
+    "run_simple3d_smoothing_cache_prefix.py": "6462558f546e3d3c4c8d01f6870e6429f505d1c0d4fab75f81af2a4be4608f33",
+    "run_simple3d_smoothing_cache_prefix.sh": "2490e8806a39b1676594947162547d2d97283c8ceca54b43a2ff8144487542b8",
+    "simple3d_smoothing_cache_prefix.py": "c3dcf569da28e29419add1e002a8b7fc3298becf47c3bb8fa327b2d2794d5c97",
+    "check_simple3d_fps_prefix.py": "3c24f896c05c6e71171ab75ddf49a5d50d51ab4b7e74b5e61fdc3ab9c65484fd",
+    "measure_simple3d_capsule_flashfps_smooth_original.py": "f6f82db559388ae77ff1091ae6f0029b80f35fbcd25ec127ed710f9b5a1ebf97",
+    "simple3d_flashfps_random25_feature50.py": "b020f236056163fd5f6d7ca0fb4a95f275d944005115a761ade53495580861c7"
+  },
+  "prefix_check": {
+    "cases": [
+      {
+        "index": 0,
+        "path": "/home/test/data/MiniShift/capsule/test/good/0.txt",
+        "label": 0,
+        "exact_prefix_equal": true,
+        "hybrid_prefix_equals_exact1024": false,
+        "exact_same_position_count": 1024,
+        "hybrid_same_position_count": 7
+      },
+      {
+        "index": 4,
+        "path": "/home/test/data/MiniShift/capsule/test/good/4.txt",
+        "label": 0,
+        "exact_prefix_equal": true,
+        "hybrid_prefix_equals_exact1024": false,
+        "exact_same_position_count": 1024,
+        "hybrid_same_position_count": 1
+      },
+      {
+        "index": 125,
+        "path": "/home/test/data/MiniShift/capsule/test/subtle/hard/61_2_sphere.txt",
+        "label": 1,
+        "exact_prefix_equal": true,
+        "hybrid_prefix_equals_exact1024": false,
+        "exact_same_position_count": 1024,
+        "hybrid_same_position_count": 4
+      },
+      {
+        "index": 129,
+        "path": "/home/test/data/MiniShift/capsule/test/subtle/hard/63_2_sphere.txt",
+        "label": 1,
+        "exact_prefix_equal": true,
+        "hybrid_prefix_equals_exact1024": false,
+        "exact_same_position_count": 1024,
+        "hybrid_same_position_count": 2
+      }
+    ],
+    "all_exact_prefix_equal": true,
+    "all_hybrid_prefix_equal": false
+  },
+  "memory_bank": {
+    "path": "/home/test/simple3d-capsule-flashfps-random25-feature50-20261111/gpu_kdtree/minishift/capsule/memory_bank.pt",
+    "sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+  },
+  "fps": {
+    "upstream_commit": "f32a4b7886501873f2d7d380dc84f07ae77492df",
+    "upstream_sha256": "f445e1effa04c3d8157a676303635a47ace6d1d402dc66c23820aea86240014c",
+    "method": "FPS-Prune",
+    "prune_rate": 0.75,
+    "fps_cache": false,
+    "native_inner_fps": "Simple3D PointNet2 CUDA",
+    "input_order": "original",
+    "fixed_output_counts": [
+      4096,
+      1024
+    ],
+    "candidate_selection": "uniform without replacement over all point indices",
+    "candidate_seed": 42,
+    "candidate_order": "original relative order",
+    "reuse_candidate_indices": "fixed per point count across clouds and both FPS calls",
+    "feature_native_fps_count": 2048,
+    "smoothing_native_fps_count": 0,
+    "feature_iteration_prune_rate": 0.5,
+    "smoothing_iteration_prune_rate": 0.75,
+    "candidate_prune_rate": 0.75,
+    "smoothing_sampler": "cached first 1024 indices of hybrid feature sampler",
+    "smoothing_cache_per_sample": true,
+    "smoothing_cache_source_count": 4096
+  }
+}

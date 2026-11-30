@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "dataset": "shapenet",
+  "category": "tap0",
+  "updated_utc": "2026-11-29T13:58:31.752127+00:00",
+  "heartbeat_unix": 1795960711.7521377,
+  "mode": "gpu_kdtree",
+  "worker_pid": 1884,
+  "phase": "complete",
+  "worker_elapsed_s": 27.219547404000025,
+  "sample_index": 37,
+  "sample_total": 37,
+  "completed": 2,
+  "total": 2
+}

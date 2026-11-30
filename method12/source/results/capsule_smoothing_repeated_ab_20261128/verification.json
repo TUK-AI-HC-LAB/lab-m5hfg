@@ -1,0 +1,72 @@
+{
+  "status": "verified",
+  "results": [
+    {
+      "round": 1,
+      "variant": "ordered",
+      "object_auroc": 0.88,
+      "point_auroc": 0.7916910741711883,
+      "point_ap": 0.15906030979792427,
+      "inference_mean_ms": 2049.675365200002,
+      "smoothing_fps_mean_ms": 15.055281485044038,
+      "bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+    },
+    {
+      "round": 1,
+      "variant": "random",
+      "object_auroc": 0.9233333333333332,
+      "point_auroc": 0.8244511669971257,
+      "point_ap": 0.20542566698278245,
+      "inference_mean_ms": 2158.2956483846124,
+      "smoothing_fps_mean_ms": 17.02465453514685,
+      "bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+    },
+    {
+      "round": 1,
+      "variant": "original",
+      "object_auroc": 0.9316666666666666,
+      "point_auroc": 0.8184304717098374,
+      "point_ap": 0.2230245599248694,
+      "inference_mean_ms": 2396.8663797615277,
+      "smoothing_fps_mean_ms": 241.1723135141226,
+      "bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+    },
+    {
+      "round": 2,
+      "variant": "original",
+      "object_auroc": 0.9316666666666666,
+      "point_auroc": 0.8184304717098374,
+      "point_ap": 0.2230245599248694,
+      "inference_mean_ms": 2374.4233050230782,
+      "smoothing_fps_mean_ms": 238.98312929593592,
+      "bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+    },
+    {
+      "round": 2,
+      "variant": "random",
+      "object_auroc": 0.9233333333333332,
+      "point_auroc": 0.8244511669971257,
+      "point_ap": 0.20542566698278245,
+      "inference_mean_ms": 2164.2117471769184,
+      "smoothing_fps_mean_ms": 17.622212630051838,
+      "bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+    },
+    {
+      "round": 2,
+      "variant": "ordered",
+      "object_auroc": 0.88,
+      "point_auroc": 0.7916910741711883,
+      "point_ap": 0.15906030979792427,
+      "inference_mean_ms": 2113.2443916846164,
+      "smoothing_fps_mean_ms": 15.81196355086107,
+      "bank_sha256": "31572d549f27bda4a85e143e70b6bb220917954f9451f3a019766f8cfc65339b"
+    }
+  ],
+  "source_sha256": {
+    "run_simple3d_smoothing_repeated_ab.py": "0c0a2ad8467eea76a77b0546e3dc13f652f81ce0b7e165d0a30bad96e1a02640",
+    "run_simple3d_smoothing_repeated_ab.sh": "ecc9e7d61a871b83e638594abab06d50dee561100319dcf0af3865d30e83c853",
+    "measure_simple3d_capsule_flashfps_smooth_original.py": "f6f82db559388ae77ff1091ae6f0029b80f35fbcd25ec127ed710f9b5a1ebf97",
+    "simple3d_flashfps_random25_feature50.py": "b020f236056163fd5f6d7ca0fb4a95f275d944005115a761ade53495580861c7",
+    "simple3d_flashfps_smoothing_random_fill.py": "3ace01b282c7ebfc0cdc1fa2aa9546af22d614752b1a67a0afaac1fc491ef05e"
+  }
+}
