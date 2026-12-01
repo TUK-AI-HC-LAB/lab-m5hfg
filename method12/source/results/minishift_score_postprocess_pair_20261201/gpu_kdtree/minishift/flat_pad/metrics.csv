@@ -1,0 +1,9 @@
+category,arm,level,object_auroc,point_auroc,point_ap
+flat_pad,first_interpolation_only,easy,0.8700000000000001,0.6748221565576555,0.10487325232872018
+flat_pad,first_interpolation_only,medium,0.6925,0.6066314060457121,0.04895288648121828
+flat_pad,first_interpolation_only,hard,0.6475,0.5911746760538812,0.026776709641179314
+flat_pad,first_interpolation_only,ALL,0.7366666666666667,0.6153782318735732,0.06388212518587566
+flat_pad,second_interpolation_without_12nn_average,easy,0.7650000000000001,0.6659913282636771,0.059956354850184995
+flat_pad,second_interpolation_without_12nn_average,medium,0.695,0.6003795652672343,0.03019110145890065
+flat_pad,second_interpolation_without_12nn_average,hard,0.66,0.5801756610004125,0.015475860136071136
+flat_pad,second_interpolation_without_12nn_average,ALL,0.7066666666666668,0.6055441320727855,0.036498185475037165

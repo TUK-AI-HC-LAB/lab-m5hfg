@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "category": "vase3",
+  "train_count": 4,
+  "test_count": 37,
+  "bank_sha256": "fe46b51a1523e1aa5084e206da26f1087f14dd2281524595ca823bcd12359b3e",
+  "raw_assets": "/home/test/simple3d-shapenet-score-postprocess-pair-20261201/vase3",
+  "first_inference_mean_ms": 260.5296342432476,
+  "second_inference_mean_ms": 284.1199145675761,
+  "second_increment_mean_ms": 23.590280324328518,
+  "peak_torch_allocated_bytes": 3141786112,
+  "peak_torch_reserved_bytes": 9015656448,
+  "metrics": [
+    {
+      "category": "vase3",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.8363636363636363,
+      "point_auroc": 0.937361149993238,
+      "point_ap": 0.25611292243172373
+    },
+    {
+      "category": "vase3",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.8181818181818182,
+      "point_auroc": 0.9392126674415262,
+      "point_ap": 0.2510965780899224
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "category": "microphone0",
+  "train_count": 4,
+  "test_count": 29,
+  "bank_sha256": "8efd2f373fe909c0ba6546c929a6adf0508a54af6b6b0d887575ddf45b968a80",
+  "raw_assets": "/home/test/simple3d-shapenet-score-postprocess-pair-20261201/microphone0",
+  "first_inference_mean_ms": 314.6568453793101,
+  "second_inference_mean_ms": 343.0551611724209,
+  "second_increment_mean_ms": 28.39831579311083,
+  "peak_torch_allocated_bytes": 3304036864,
+  "peak_torch_reserved_bytes": 3615490048,
+  "metrics": [
+    {
+      "category": "microphone0",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 1.0,
+      "point_auroc": 0.9498422827091064,
+      "point_ap": 0.7139781830083163
+    },
+    {
+      "category": "microphone0",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 1.0,
+      "point_auroc": 0.9527805932305766,
+      "point_ap": 0.7273832964962834
+    }
+  ]
+}

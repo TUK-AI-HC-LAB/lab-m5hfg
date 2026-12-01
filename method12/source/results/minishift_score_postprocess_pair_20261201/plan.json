@@ -1,0 +1,27 @@
+{
+  "categories": [
+    "button_cell",
+    "cube",
+    "flat_pad",
+    "light",
+    "nut",
+    "piggy",
+    "plastic_cylinder",
+    "screen",
+    "screw",
+    "spring_pad",
+    "toothbrush"
+  ],
+  "source_sha256": {
+    "run_simple3d_minishift_score_postprocess_pair.py": "4a62582a69ac9bf634d716006472bdb279ab0a8812d4b89f437e2cf461e91404",
+    "measure_simple3d_minishift_score_postprocess_pair.py": "e87fb68495561ea0a2245b2963d36df4fc23918a3b3fc9ceae503f007638d182",
+    "simple3d_gpu_kdtree.py": "7750eea7a74674e8b3c1354b8f0195c07641e10b61b1fef09e391369a2afd382",
+    "measure_simple3d_capsule_flashfps.py": "0a82d041cde9445bbb6fc5069425e80d5916088ab0163574b6b0682194c9ebfe"
+  },
+  "conditions": "same W46 GPU KD-tree baseline bank and native FPS; both arms share feature extraction and first interpolation",
+  "arms": [
+    "first_interpolation_only",
+    "second_interpolation_without_12nn_average"
+  ],
+  "capsule": "reuse independently verified 2026-12-01 ablations"
+}

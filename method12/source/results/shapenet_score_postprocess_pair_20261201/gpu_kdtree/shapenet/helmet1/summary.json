@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "category": "helmet1",
+  "train_count": 4,
+  "test_count": 29,
+  "bank_sha256": "2be502877d3b773074111fd0ba8595812b4200c4daaddc82066117b7f72d0a52",
+  "raw_assets": "/home/test/simple3d-shapenet-score-postprocess-pair-20261201/helmet1",
+  "first_inference_mean_ms": 417.01929531034006,
+  "second_inference_mean_ms": 452.5523811379226,
+  "second_increment_mean_ms": 35.53308582758259,
+  "peak_torch_allocated_bytes": 3304036864,
+  "peak_torch_reserved_bytes": 3892314112,
+  "metrics": [
+    {
+      "category": "helmet1",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.819047619047619,
+      "point_auroc": 0.9253225061703713,
+      "point_ap": 0.22348417697775416
+    },
+    {
+      "category": "helmet1",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.8095238095238095,
+      "point_auroc": 0.9384738650074491,
+      "point_ap": 0.2467848626689593
+    }
+  ]
+}

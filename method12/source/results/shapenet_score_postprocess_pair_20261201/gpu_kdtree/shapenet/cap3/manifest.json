@@ -1,0 +1,146 @@
+{
+  "train": [
+    "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/train/cap3_template1.pcd",
+    "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/train/cap3_template2.pcd",
+    "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/train/cap3_template3.pcd",
+    "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/train/cap3_template0.pcd"
+  ],
+  "test": [
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive9.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive11.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive6.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive2.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive3.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive8.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive4.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive1.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive5.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive0.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive7.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive14.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive12.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive10.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/test/cap3_positive13.pcd",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge4.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge6.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity5.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_hole0.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_broken3.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge1.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge5.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bending0.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge2.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity6.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge3.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_hole1.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity2.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity4.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_broken2.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity0.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity3.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_concavity1.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/cap3/GT/cap3_bulge0.txt",
+      "label": 1
+    }
+  ]
+}

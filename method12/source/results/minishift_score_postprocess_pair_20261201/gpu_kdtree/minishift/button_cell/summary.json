@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "category": "button_cell",
+  "train_count": 80,
+  "test_count": 130,
+  "bank_sha256": "a77d909aa9188aeea6449474f7487c4de125b930954b39c403c95015e3bd3e55",
+  "raw_assets": "/home/test/simple3d-minishift-score-postprocess-pair-20261201/button_cell",
+  "first_inference_mean_ms": 2950.152574223071,
+  "second_inference_mean_ms": 3252.9859056615314,
+  "second_increment_mean_ms": 302.83333143846,
+  "peak_torch_allocated_bytes": 5207841792,
+  "peak_torch_reserved_bytes": 6308233216,
+  "metrics": [
+    {
+      "category": "button_cell",
+      "arm": "first_interpolation_only",
+      "level": "easy",
+      "object_auroc": 0.97,
+      "point_auroc": 0.9198589652092191,
+      "point_ap": 0.24610755767960765
+    },
+    {
+      "category": "button_cell",
+      "arm": "first_interpolation_only",
+      "level": "medium",
+      "object_auroc": 0.935,
+      "point_auroc": 0.7358767621010589,
+      "point_ap": 0.12373176660035468
+    },
+    {
+      "category": "button_cell",
+      "arm": "first_interpolation_only",
+      "level": "hard",
+      "object_auroc": 0.8375,
+      "point_auroc": 0.5654208739728146,
+      "point_ap": 0.04408261079323763
+    },
+    {
+      "category": "button_cell",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.9141666666666666,
+      "point_auroc": 0.7291126041574015,
+      "point_ap": 0.13300312431886377
+    },
+    {
+      "category": "button_cell",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "easy",
+      "object_auroc": 0.96,
+      "point_auroc": 0.9410402406794889,
+      "point_ap": 0.17523708454838602
+    },
+    {
+      "category": "button_cell",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "medium",
+      "object_auroc": 0.8175,
+      "point_auroc": 0.7292723565084188,
+      "point_ap": 0.09112722906379316
+    },
+    {
+      "category": "button_cell",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "hard",
+      "object_auroc": 0.77,
+      "point_auroc": 0.5594825179394112,
+      "point_ap": 0.033258647477248535
+    },
+    {
+      "category": "button_cell",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.8491666666666666,
+      "point_auroc": 0.7317059233629527,
+      "point_ap": 0.09607005066862764
+    }
+  ]
+}

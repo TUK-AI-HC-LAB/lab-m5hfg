@@ -1,0 +1,3 @@
+category,arm,level,object_auroc,point_auroc,point_ap
+microphone0,first_interpolation_only,ALL,1.0,0.9498422827091064,0.7139781830083163
+microphone0,second_interpolation_without_12nn_average,ALL,1.0,0.9527805932305766,0.7273832964962834

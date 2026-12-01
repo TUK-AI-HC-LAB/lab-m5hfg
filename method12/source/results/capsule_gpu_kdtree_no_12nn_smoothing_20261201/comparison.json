@@ -1,0 +1,27 @@
+{
+  "status": "complete_verified",
+  "manifest_equal": true,
+  "memory_bank_sha256_equal": true,
+  "sample_count": 130,
+  "variants": {
+    "baseline": {
+      "inference_mean_ms": 2779.206742484698,
+      "object_auroc": 0.9124999999999999,
+      "point_auroc": 0.8074655398814286,
+      "point_ap": 0.22771318238032476
+    },
+    "no_smoothing_or_second_interpolation": {
+      "inference_mean_ms": 2725.7782780230787,
+      "object_auroc": 0.95,
+      "point_auroc": 0.7906491400633114,
+      "point_ap": 0.26924680551651115
+    },
+    "no_12nn_average_but_second_interpolation": {
+      "inference_mean_ms": 3121.200759253847,
+      "object_auroc": 0.9016666666666666,
+      "point_auroc": 0.8033468608921293,
+      "point_ap": 0.22646679255330965
+    }
+  },
+  "caveat": "Runs were made at different times; inference-time differences are not a controlled A/B effect."
+}

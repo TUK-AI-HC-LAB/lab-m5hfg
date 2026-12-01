@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "category": "plastic_cylinder",
+  "train_count": 80,
+  "test_count": 130,
+  "bank_sha256": "02f50ab9ee39d0af3ffe857238babed75ebb51e64bc61040d374931fce6efa94",
+  "raw_assets": "/home/test/simple3d-minishift-score-postprocess-pair-20261201/plastic_cylinder",
+  "first_inference_mean_ms": 2654.206785530757,
+  "second_inference_mean_ms": 2931.3459468230717,
+  "second_increment_mean_ms": 277.1391612923148,
+  "peak_torch_allocated_bytes": 5207841792,
+  "peak_torch_reserved_bytes": 6308233216,
+  "metrics": [
+    {
+      "category": "plastic_cylinder",
+      "arm": "first_interpolation_only",
+      "level": "easy",
+      "object_auroc": 0.96,
+      "point_auroc": 0.834542762148935,
+      "point_ap": 0.17303965673702673
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "first_interpolation_only",
+      "level": "medium",
+      "object_auroc": 0.8925000000000001,
+      "point_auroc": 0.6925697912280638,
+      "point_ap": 0.08673451759442448
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "first_interpolation_only",
+      "level": "hard",
+      "object_auroc": 0.7899999999999999,
+      "point_auroc": 0.5776879321757008,
+      "point_ap": 0.03524961718574088
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.8808333333333332,
+      "point_auroc": 0.6968294693598387,
+      "point_ap": 0.09740780955916223
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "easy",
+      "object_auroc": 0.8225,
+      "point_auroc": 0.8517747559113266,
+      "point_ap": 0.13471146910082935
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "medium",
+      "object_auroc": 0.7675000000000001,
+      "point_auroc": 0.6913023723511036,
+      "point_ap": 0.06346899110165047
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "hard",
+      "object_auroc": 0.7000000000000001,
+      "point_auroc": 0.5898694463114305,
+      "point_ap": 0.025656951671780438
+    },
+    {
+      "category": "plastic_cylinder",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.7633333333333332,
+      "point_auroc": 0.705481904949585,
+      "point_ap": 0.07203739931485158
+    }
+  ]
+}

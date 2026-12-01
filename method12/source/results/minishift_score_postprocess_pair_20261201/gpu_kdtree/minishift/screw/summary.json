@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "category": "screw",
+  "train_count": 80,
+  "test_count": 130,
+  "bank_sha256": "c0704fc6c58e544203c010734ae69463a9b136d4e9f1161cc1ba49cb886a15dc",
+  "raw_assets": "/home/test/simple3d-minishift-score-postprocess-pair-20261201/screw",
+  "first_inference_mean_ms": 2684.7020636153293,
+  "second_inference_mean_ms": 2966.285937876826,
+  "second_increment_mean_ms": 281.5838742614967,
+  "peak_torch_allocated_bytes": 5207841792,
+  "peak_torch_reserved_bytes": 6308233216,
+  "metrics": [
+    {
+      "category": "screw",
+      "arm": "first_interpolation_only",
+      "level": "easy",
+      "object_auroc": 0.27499999999999997,
+      "point_auroc": 0.7365427322845177,
+      "point_ap": 0.06372265770198972
+    },
+    {
+      "category": "screw",
+      "arm": "first_interpolation_only",
+      "level": "medium",
+      "object_auroc": 0.3025,
+      "point_auroc": 0.5631983035547479,
+      "point_ap": 0.03460191052344784
+    },
+    {
+      "category": "screw",
+      "arm": "first_interpolation_only",
+      "level": "hard",
+      "object_auroc": 0.2225,
+      "point_auroc": 0.5817329322030924,
+      "point_ap": 0.014465305721812944
+    },
+    {
+      "category": "screw",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.26666666666666666,
+      "point_auroc": 0.6442035403707264,
+      "point_ap": 0.05068668181332114
+    },
+    {
+      "category": "screw",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "easy",
+      "object_auroc": 0.26999999999999996,
+      "point_auroc": 0.7303914245929951,
+      "point_ap": 0.03902154330643718
+    },
+    {
+      "category": "screw",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "medium",
+      "object_auroc": 0.22000000000000003,
+      "point_auroc": 0.5547155544314932,
+      "point_ap": 0.018368796823782202
+    },
+    {
+      "category": "screw",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "hard",
+      "object_auroc": 0.195,
+      "point_auroc": 0.5747544322134279,
+      "point_ap": 0.010865929362756491
+    },
+    {
+      "category": "screw",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.22833333333333333,
+      "point_auroc": 0.6399776921295214,
+      "point_ap": 0.032942705791713135
+    }
+  ]
+}

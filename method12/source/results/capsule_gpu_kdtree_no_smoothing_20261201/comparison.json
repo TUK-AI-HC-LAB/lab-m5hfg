@@ -1,0 +1,28 @@
+{
+  "status": "complete_verified",
+  "baseline": "/mnt/c/Users/test/Desktop/Codex/lab-m5hfg/method12/source/results/official_vs_gpu_kdtree_20261104/gpu_kdtree/minishift/capsule",
+  "trial": "/mnt/c/Users/test/Desktop/Codex/lab-m5hfg/method12/source/results/capsule_gpu_kdtree_no_smoothing_20261201/gpu_kdtree/minishift/capsule",
+  "manifest_equal": true,
+  "memory_bank_sha256_equal": true,
+  "bank_hash_available": true,
+  "baseline_inference_ms": 2779.206742484698,
+  "no_smoothing_inference_ms": 2725.7782780230787,
+  "metrics": {
+    "object_auroc": {
+      "baseline": 0.9124999999999999,
+      "no_smoothing": 0.95,
+      "delta": 0.03750000000000009
+    },
+    "point_auroc": {
+      "baseline": 0.8074655398814286,
+      "no_smoothing": 0.7906491400633114,
+      "delta": -0.01681639981811711
+    },
+    "point_ap": {
+      "baseline": 0.22771318238032476,
+      "no_smoothing": 0.26924680551651115,
+      "delta": 0.04153362313618639
+    }
+  },
+  "caveat": "Baseline and ablation ran on different dates; timing delta is not a controlled A/B speedup."
+}

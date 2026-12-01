@@ -1,0 +1,9 @@
+category,arm,level,object_auroc,point_auroc,point_ap
+plastic_cylinder,first_interpolation_only,easy,0.96,0.834542762148935,0.17303965673702673
+plastic_cylinder,first_interpolation_only,medium,0.8925000000000001,0.6925697912280638,0.08673451759442448
+plastic_cylinder,first_interpolation_only,hard,0.7899999999999999,0.5776879321757008,0.03524961718574088
+plastic_cylinder,first_interpolation_only,ALL,0.8808333333333332,0.6968294693598387,0.09740780955916223
+plastic_cylinder,second_interpolation_without_12nn_average,easy,0.8225,0.8517747559113266,0.13471146910082935
+plastic_cylinder,second_interpolation_without_12nn_average,medium,0.7675000000000001,0.6913023723511036,0.06346899110165047
+plastic_cylinder,second_interpolation_without_12nn_average,hard,0.7000000000000001,0.5898694463114305,0.025656951671780438
+plastic_cylinder,second_interpolation_without_12nn_average,ALL,0.7633333333333332,0.705481904949585,0.07203739931485158

@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "category": "piggy",
+  "train_count": 100,
+  "test_count": 130,
+  "bank_sha256": "708259220e5201fdf31ad8c99d9ad346a3900ba5c50ec33d1699237384d37ae2",
+  "raw_assets": "/home/test/simple3d-minishift-score-postprocess-pair-20261201/piggy",
+  "first_inference_mean_ms": 2559.263189876912,
+  "second_inference_mean_ms": 2828.373006215354,
+  "second_increment_mean_ms": 269.109816338442,
+  "peak_torch_allocated_bytes": 5277113344,
+  "peak_torch_reserved_bytes": 6643777536,
+  "metrics": [
+    {
+      "category": "piggy",
+      "arm": "first_interpolation_only",
+      "level": "easy",
+      "object_auroc": 0.75,
+      "point_auroc": 0.7670874076836545,
+      "point_ap": 0.07642183318627357
+    },
+    {
+      "category": "piggy",
+      "arm": "first_interpolation_only",
+      "level": "medium",
+      "object_auroc": 0.7824999999999999,
+      "point_auroc": 0.6784947397453132,
+      "point_ap": 0.04188883312707047
+    },
+    {
+      "category": "piggy",
+      "arm": "first_interpolation_only",
+      "level": "hard",
+      "object_auroc": 0.6475,
+      "point_auroc": 0.5381214627819222,
+      "point_ap": 0.010263820895585961
+    },
+    {
+      "category": "piggy",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.7266666666666667,
+      "point_auroc": 0.6717799988775579,
+      "point_ap": 0.04460381932168222
+    },
+    {
+      "category": "piggy",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "easy",
+      "object_auroc": 0.635,
+      "point_auroc": 0.7767469368938156,
+      "point_ap": 0.05542965496435919
+    },
+    {
+      "category": "piggy",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "medium",
+      "object_auroc": 0.6224999999999999,
+      "point_auroc": 0.6787602334785696,
+      "point_ap": 0.02592203080497848
+    },
+    {
+      "category": "piggy",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "hard",
+      "object_auroc": 0.62,
+      "point_auroc": 0.508422317900108,
+      "point_ap": 0.0065087853867960566
+    },
+    {
+      "category": "piggy",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.6258333333333332,
+      "point_auroc": 0.6668088447966329,
+      "point_ap": 0.029708439974494297
+    }
+  ]
+}

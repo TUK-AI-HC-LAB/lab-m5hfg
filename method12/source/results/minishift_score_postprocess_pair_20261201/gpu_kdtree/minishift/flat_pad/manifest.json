@@ -1,0 +1,606 @@
+{
+  "train": [
+    "/home/test/data/MiniShift/flat_pad/train/good/0.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/1.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/10.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/11.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/12.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/13.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/14.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/15.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/16.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/17.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/18.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/19.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/2.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/20.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/21.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/22.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/23.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/24.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/25.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/26.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/27.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/28.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/29.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/3.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/30.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/31.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/32.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/33.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/34.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/35.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/36.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/37.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/38.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/39.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/4.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/40.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/41.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/42.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/43.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/44.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/45.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/46.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/47.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/48.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/49.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/5.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/50.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/51.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/52.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/53.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/54.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/55.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/56.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/57.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/58.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/59.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/6.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/60.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/61.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/62.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/63.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/64.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/65.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/66.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/67.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/68.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/69.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/7.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/70.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/71.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/72.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/73.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/74.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/75.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/76.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/77.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/78.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/79.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/8.txt",
+    "/home/test/data/MiniShift/flat_pad/train/good/9.txt"
+  ],
+  "test": [
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/0.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/1.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/2.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/3.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/4.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/5.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/6.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/7.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/8.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/good/9.txt",
+      "label": 0
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/80_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/80_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/81_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/81_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/82_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/82_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/83_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/83_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/84_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/84_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/85_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/85_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/86_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/86_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/87_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/87_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/88_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/88_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/89_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/easy/89_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/80_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/80_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/81_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/81_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/82_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/82_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/83_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/83_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/84_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/84_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/85_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/85_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/86_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/86_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/87_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/87_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/88_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/88_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/89_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/medium/89_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/80_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/80_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/81_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/81_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/82_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/82_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/83_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/83_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/84_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/84_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/85_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/85_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/86_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/86_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/87_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/87_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/88_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/88_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/89_1_areal.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/gradual/hard/89_2_striate.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/80_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/80_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/81_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/81_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/82_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/82_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/83_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/83_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/84_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/84_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/85_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/85_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/86_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/86_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/87_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/87_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/88_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/88_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/89_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/easy/89_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/80_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/80_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/81_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/81_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/82_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/82_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/83_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/83_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/84_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/84_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/85_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/85_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/86_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/86_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/87_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/87_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/88_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/88_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/89_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/medium/89_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/80_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/80_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/81_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/81_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/82_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/82_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/83_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/83_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/84_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/84_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/85_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/85_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/86_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/86_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/87_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/87_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/88_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/88_2_sphere.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/89_1_scratch.txt",
+      "label": 1
+    },
+    {
+      "path": "/home/test/data/MiniShift/flat_pad/test/subtle/hard/89_2_sphere.txt",
+      "label": 1
+    }
+  ]
+}

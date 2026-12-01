@@ -1,0 +1,12 @@
+{
+  "question": "Effect of removing score smoothing and second interpolation only",
+  "fixed": "GPU KD-tree FPFH, native PointNet2 FPS(4096), 128-neighbor aggregation, fresh 5% bank, first interpolation, top-80 image score, same MiniShift capsule split",
+  "removed": "FPS(1024), 12-neighbor score mean, second interpolation",
+  "worker": "/mnt/c/Users/test/Desktop/Codex/lab-m5hfg/method12/source/measure_simple3d_capsule_no_smoothing.py",
+  "source_sha256": {
+    "measure_simple3d_capsule_no_smoothing.py": "7028b2b05115ad77126b8e911197d08a0aaae06d125af814a5158f4d299e9de1",
+    "run_simple3d_capsule_no_smoothing.py": "6907bbaf6a53e2de05e2b30985fd7848548c680542fe93dadffcc19dfc67b61d",
+    "simple3d_gpu_kdtree.py": "7750eea7a74674e8b3c1354b8f0195c07641e10b61b1fef09e391369a2afd382",
+    "features.py": "3f9ab78fa7acb74f455880be89596fed7c46fde6596f609903bb71d58f734cbb"
+  }
+}

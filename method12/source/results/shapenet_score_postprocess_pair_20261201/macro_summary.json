@@ -1,0 +1,22 @@
+{
+  "categories": 40,
+  "test_samples": 1312,
+  "baseline_object_auroc_pct": 88.80558382946828,
+  "first_only_object_auroc_pct": 89.23692015089327,
+  "second_only_object_auroc_pct": 88.60104384396432,
+  "first_delta_object_auroc_pp": 0.4313363214249921,
+  "second_delta_object_auroc_pp": -0.2045399855039462,
+  "baseline_point_auroc_pct": 93.8415941691107,
+  "first_only_point_auroc_pct": 92.72211144388791,
+  "second_only_point_auroc_pct": 93.20666972895252,
+  "first_delta_point_auroc_pp": -1.1194827252227935,
+  "second_delta_point_auroc_pp": -0.6349244401581888,
+  "baseline_point_ap_pct": 52.23971249219852,
+  "first_only_point_ap_pct": 49.27587447281046,
+  "second_only_point_ap_pct": 50.48798682593523,
+  "first_delta_point_ap_pp": -2.963838019388065,
+  "second_delta_point_ap_pp": -1.751725666263292,
+  "baseline_inference_ms": 509.6157566825198,
+  "first_only_inference_ms": 388.04708128807573,
+  "second_only_inference_ms": 421.8400269031426
+}

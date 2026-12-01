@@ -1,0 +1,3 @@
+category,arm,level,object_auroc,point_auroc,point_ap
+helmet1,first_interpolation_only,ALL,0.819047619047619,0.9253225061703713,0.22348417697775416
+helmet1,second_interpolation_without_12nn_average,ALL,0.8095238095238095,0.9384738650074491,0.2467848626689593

@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "category": "toothbrush",
+  "train_count": 100,
+  "test_count": 130,
+  "bank_sha256": "b68451baed160f78f938623e0825899a9279f47698a4ed0bf8dcffdb33913cba",
+  "raw_assets": "/home/test/simple3d-minishift-score-postprocess-pair-20261201/toothbrush",
+  "first_inference_mean_ms": 2901.6812181461946,
+  "second_inference_mean_ms": 3183.1141634230894,
+  "second_increment_mean_ms": 281.4329452768946,
+  "peak_torch_allocated_bytes": 5277113344,
+  "peak_torch_reserved_bytes": 6643777536,
+  "metrics": [
+    {
+      "category": "toothbrush",
+      "arm": "first_interpolation_only",
+      "level": "easy",
+      "object_auroc": 0.7474999999999999,
+      "point_auroc": 0.5093064463979282,
+      "point_ap": 0.04666016137993931
+    },
+    {
+      "category": "toothbrush",
+      "arm": "first_interpolation_only",
+      "level": "medium",
+      "object_auroc": 0.6200000000000001,
+      "point_auroc": 0.44849151887488575,
+      "point_ap": 0.03235686281560507
+    },
+    {
+      "category": "toothbrush",
+      "arm": "first_interpolation_only",
+      "level": "hard",
+      "object_auroc": 0.625,
+      "point_auroc": 0.41636646267376937,
+      "point_ap": 0.03159308207282814
+    },
+    {
+      "category": "toothbrush",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.6641666666666666,
+      "point_auroc": 0.45673689138158735,
+      "point_ap": 0.041103314085686474
+    },
+    {
+      "category": "toothbrush",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "easy",
+      "object_auroc": 0.6449999999999999,
+      "point_auroc": 0.5064297567566536,
+      "point_ap": 0.04198546862847491
+    },
+    {
+      "category": "toothbrush",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "medium",
+      "object_auroc": 0.4425,
+      "point_auroc": 0.44363677364924714,
+      "point_ap": 0.031192896497942012
+    },
+    {
+      "category": "toothbrush",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "hard",
+      "object_auroc": 0.495,
+      "point_auroc": 0.4229952185240105,
+      "point_ap": 0.029520317470061272
+    },
+    {
+      "category": "toothbrush",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.5275,
+      "point_auroc": 0.4569233293129541,
+      "point_ap": 0.03832874973688876
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "category": "bottle0",
+  "train_count": 4,
+  "test_count": 29,
+  "bank_sha256": "587202166cebdde9731aaea82f4971576b3c7ce0329087e4613e285e69c08e0d",
+  "raw_assets": "/home/test/simple3d-shapenet-score-postprocess-pair-20261201/bottle0",
+  "first_inference_mean_ms": 332.3793945172395,
+  "second_inference_mean_ms": 363.9719288275862,
+  "second_increment_mean_ms": 31.59253431034674,
+  "peak_torch_allocated_bytes": 3304036864,
+  "peak_torch_reserved_bytes": 3883925504,
+  "metrics": [
+    {
+      "category": "bottle0",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.8142857142857143,
+      "point_auroc": 0.9065129643597117,
+      "point_ap": 0.26575261203563216
+    },
+    {
+      "category": "bottle0",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.7761904761904762,
+      "point_auroc": 0.9140675392703325,
+      "point_ap": 0.27279010504216905
+    }
+  ]
+}

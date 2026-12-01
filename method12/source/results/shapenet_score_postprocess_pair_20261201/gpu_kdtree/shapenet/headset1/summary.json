@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "category": "headset1",
+  "train_count": 4,
+  "test_count": 29,
+  "bank_sha256": "aa67fa92680b7a988a671a7997474847d2ca3d66d070139227af684b0244e675",
+  "raw_assets": "/home/test/simple3d-shapenet-score-postprocess-pair-20261201/headset1",
+  "first_inference_mean_ms": 193.3309050689684,
+  "second_inference_mean_ms": 208.29826434482882,
+  "second_increment_mean_ms": 14.967359275860401,
+  "peak_torch_allocated_bytes": 1888475648,
+  "peak_torch_reserved_bytes": 5351931904,
+  "metrics": [
+    {
+      "category": "headset1",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.680952380952381,
+      "point_auroc": 0.889949671821864,
+      "point_ap": 0.17561810481791468
+    },
+    {
+      "category": "headset1",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.6523809523809524,
+      "point_auroc": 0.9054625762309289,
+      "point_ap": 0.1883799168901961
+    }
+  ]
+}

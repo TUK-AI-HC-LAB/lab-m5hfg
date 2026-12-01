@@ -1,0 +1,79 @@
+{
+  "status": "complete",
+  "category": "spring_pad",
+  "train_count": 76,
+  "test_count": 130,
+  "bank_sha256": "dd2d9c52ed32c4b47b6abb60052421edb59731ce1ee0776e5bbfe3e2d4f6ce1e",
+  "raw_assets": "/home/test/simple3d-minishift-score-postprocess-pair-20261201/spring_pad",
+  "first_inference_mean_ms": 2660.1491259307013,
+  "second_inference_mean_ms": 2940.3429013306636,
+  "second_increment_mean_ms": 280.1937753999622,
+  "peak_torch_allocated_bytes": 5194872320,
+  "peak_torch_reserved_bytes": 6308233216,
+  "metrics": [
+    {
+      "category": "spring_pad",
+      "arm": "first_interpolation_only",
+      "level": "easy",
+      "object_auroc": 0.7949999999999999,
+      "point_auroc": 0.6881057844951344,
+      "point_ap": 0.09703313363134455
+    },
+    {
+      "category": "spring_pad",
+      "arm": "first_interpolation_only",
+      "level": "medium",
+      "object_auroc": 0.76,
+      "point_auroc": 0.6439935110096375,
+      "point_ap": 0.058729588829147056
+    },
+    {
+      "category": "spring_pad",
+      "arm": "first_interpolation_only",
+      "level": "hard",
+      "object_auroc": 0.655,
+      "point_auroc": 0.5545322240584404,
+      "point_ap": 0.023672637039201784
+    },
+    {
+      "category": "spring_pad",
+      "arm": "first_interpolation_only",
+      "level": "ALL",
+      "object_auroc": 0.7366666666666668,
+      "point_auroc": 0.625753990754113,
+      "point_ap": 0.061589026369582384
+    },
+    {
+      "category": "spring_pad",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "easy",
+      "object_auroc": 0.7575000000000001,
+      "point_auroc": 0.7103252764047172,
+      "point_ap": 0.07131852298293477
+    },
+    {
+      "category": "spring_pad",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "medium",
+      "object_auroc": 0.745,
+      "point_auroc": 0.6313727476403388,
+      "point_ap": 0.03944425092012018
+    },
+    {
+      "category": "spring_pad",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "hard",
+      "object_auroc": 0.69,
+      "point_auroc": 0.5578836893356556,
+      "point_ap": 0.017827220835949606
+    },
+    {
+      "category": "spring_pad",
+      "arm": "second_interpolation_without_12nn_average",
+      "level": "ALL",
+      "object_auroc": 0.7308333333333333,
+      "point_auroc": 0.6302668373718325,
+      "point_ap": 0.044447392247989354
+    }
+  ]
+}

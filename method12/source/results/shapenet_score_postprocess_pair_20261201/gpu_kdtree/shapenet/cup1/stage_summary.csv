@@ -1,0 +1,341 @@
+phase,stage,device,detail,clock,calls,mean_ms,total_s
+warmup,normal_estimation_including_neighbor_search,cpu,Official legacy CPU normals max_nn=10 radius=10000,wall,1,13.77696599996625,0.01377696599996625
+warmup,positions_normals_upload,gpu_wall,CPU coordinates and normals to CuPy GPU Float32,wall,1,2.2868510000080278,0.0022868510000080278
+warmup,gpu_kdtree_build,gpu_wall,CuPy GPU tree construction,wall,1,71.61892199997055,0.07161892199997055
+warmup,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47638 point query; reuse prefixes 40/80/120,wall,1,166.09491599996318,0.16609491599996318
+warmup,fpfh_gpu_kdtree_scale_40,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=40,wall,1,0.7059729999809861,0.0007059729999809861
+warmup,fpfh_gpu_kdtree_scale_80,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=80,wall,1,1.5113669999777812,0.0015113669999777812
+warmup,fpfh_gpu_kdtree_scale_120,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=120,wall,1,1.6217200000028242,0.0016217200000028242
+warmup,feature_concatenation,cuda:0,"shape=[47638, 33]",cuda_event,1,4.209504127502441,0.004209504127502441
+warmup,feature_scale_concatenation,gpu_wall,GPU cat 40/80/80/120,wall,1,4.618839000045227,0.004618839000045227
+warmup,fps,cuda:0,"[[1, 47638, 3]]; output_count=4096",cuda_event,1,103.88396453857422,0.10388396453857422
+warmup,fps_gather,cuda:0,"[[1, 3, 47638], [1, 4096]]",cuda_event,1,0.1879359930753708,0.0001879359930753708
+warmup,coordinate_knn_gpu_kdtree,gpu_wall,CuPy exact GPU KDTree k=128; query=4096,wall,1,38.29402899998513,0.03829402899998513
+warmup,neighborhood_feature_gather,gpu_wall,GPU gather center-neighbor features,wall,1,13.706463999994867,0.013706463999994867
+warmup,feature_or_score_mean,cuda:0,"shape=[1, 4096, 128, 132]",cuda_event,1,9.697855949401855,0.009697855949401856
+test,input_loading,cpu_wall,original Anomaly-ShapeNet DataLoader,wall,29,0.6602193448343472,0.019146361000196066
+test,normal_estimation_including_neighbor_search,cpu,Official legacy CPU normals max_nn=10 radius=10000,wall,29,11.133084689647447,0.32285945599977595
+test,positions_normals_upload,gpu_wall,CPU coordinates and normals to CuPy GPU Float32,wall,29,0.649531068965079,0.01883640099998729
+test,gpu_kdtree_build,gpu_wall,CuPy GPU tree construction,wall,29,6.39222551724523,0.18537454000011166
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46348 point query; reuse prefixes 40/80/120,wall,1,133.9078729999983,0.1339078729999983
+test,fpfh_gpu_kdtree_scale_40,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=40,wall,29,0.6375819310360855,0.01848987600004648
+test,fpfh_gpu_kdtree_scale_80,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=80,wall,29,1.1530029310326175,0.03343708499994591
+test,fpfh_gpu_kdtree_scale_120,gpu_wall,Open3D-derived Float32 SPFH+FPFH CUDA; k=120,wall,29,1.6528799999926787,0.04793351999978768
+test,feature_concatenation,cuda:0,"shape=[46348, 33]",cuda_event,1,0.15238399803638458,0.00015238399803638457
+test,feature_scale_concatenation,gpu_wall,GPU cat 40/80/80/120,wall,29,0.25412296551802027,0.007369566000022587
+test,fps,cuda:0,"[[1, 46348, 3]]; output_count=4096",cuda_event,1,85.05264282226562,0.08505264282226563
+test,fps_gather,cuda:0,"[[1, 3, 46348], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,coordinate_knn_gpu_kdtree,gpu_wall,CuPy exact GPU KDTree k=128; query=4096,wall,29,34.53010358620547,1.0013730039999587
+test,neighborhood_feature_gather,gpu_wall,GPU gather center-neighbor features,wall,29,0.6059844482765271,0.017573549000019284
+test,feature_or_score_mean,cuda:0,"shape=[1, 4096, 128, 132]",cuda_event,29,0.3734322776054514,0.01082953605055809
+test,memory_bank_cdist,cuda:0,"shape=[4096, 132]",cuda_event,29,6.464675106622021,0.1874755780920386
+test,nearest_neighbor_min,cuda:0,"shape=[4096, 819]",cuda_event,29,0.7232540662817913,0.02097436792217195
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46348]",cuda_event,2,0.052848001942038536,0.00010569600388407707
+test,point_score_interpolation,cuda:0,"[[1, 3, 46348], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,144.1150665283203,0.14411506652832032
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46348, 3]]",wall,2,0.22463399997718625,0.0004492679999543725
+test,image_top80,cpu,"shape=[1, 1, 46348]",wall,2,0.12901799999553987,0.00025803599999107973
+test,feature_or_score_mean,cpu,"shape=[1, 1, 80]",wall,58,0.02255236206506511,0.0013080369997737762
+test,fps,cuda:0,"[[1, 46348, 3]]; output_count=1024",cuda_event,1,20.870399475097656,0.020870399475097657
+test,fps_gather,cuda:0,"[[1, 3, 46348], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46348], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.3542399406433105,0.005354239940643311
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 51109 point query; reuse prefixes 40/80/120,wall,1,137.33208100001093,0.13733208100001093
+test,feature_concatenation,cuda:0,"shape=[51109, 33]",cuda_event,1,0.12857599556446075,0.00012857599556446075
+test,fps,cuda:0,"[[1, 51109, 3]]; output_count=4096",cuda_event,1,89.83961486816406,0.08983961486816407
+test,fps_gather,cuda:0,"[[1, 3, 51109], [1, 4096]]",cuda_event,1,0.0098879998549819,9.887999854981899e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 50000]",cuda_event,16,0.02859800000442192,0.0004575680000707507
+test,point_score_interpolation,cuda:0,"[[1, 3, 51109], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,40.03068923950195,0.040030689239501954
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[51109, 3]]",wall,2,0.33818099998939033,0.0006763619999787807
+test,image_top80,cpu,"shape=[1, 1, 51109]",wall,2,0.09313649997011453,0.00018627299994022906
+test,fps,cuda:0,"[[1, 51109, 3]]; output_count=1024",cuda_event,1,22.35228729248047,0.02235228729248047
+test,fps_gather,cuda:0,"[[1, 3, 51109], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51109], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.729184150695801,0.0067291841506958005
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 51218 point query; reuse prefixes 40/80/120,wall,1,148.74496999999565,0.14874496999999565
+test,feature_concatenation,cuda:0,"shape=[51218, 33]",cuda_event,1,0.08291199803352356,8.291199803352356e-05
+test,fps,cuda:0,"[[1, 51218, 3]]; output_count=4096",cuda_event,1,89.71017456054688,0.08971017456054688
+test,fps_gather,cuda:0,"[[1, 3, 51218], [1, 4096]]",cuda_event,1,0.0081599997356534,8.1599997356534e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51218], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.83113670349121,0.02283113670349121
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[51218, 3]]",wall,2,0.1461924999830444,0.0002923849999660888
+test,image_top80,cpu,"shape=[1, 1, 51218]",wall,2,0.0977320000004056,0.0001954640000008112
+test,fps,cuda:0,"[[1, 51218, 3]]; output_count=1024",cuda_event,1,22.472639083862305,0.022472639083862305
+test,fps_gather,cuda:0,"[[1, 3, 51218], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51218], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.232384204864502,0.006232384204864502
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46152 point query; reuse prefixes 40/80/120,wall,1,135.03136200000654,0.13503136200000654
+test,feature_concatenation,cuda:0,"shape=[46152, 33]",cuda_event,1,0.2008959949016571,0.0002008959949016571
+test,fps,cuda:0,"[[1, 46152, 3]]; output_count=4096",cuda_event,1,96.16796875,0.09616796875
+test,fps_gather,cuda:0,"[[1, 3, 46152], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46152]",cuda_event,2,0.0301919998601079,6.03839997202158e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46152], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.852575302124023,0.022852575302124024
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46152, 3]]",wall,2,0.13878250001653214,0.0002775650000330643
+test,image_top80,cpu,"shape=[1, 1, 46152]",wall,2,0.07061150000708949,0.00014122300001417898
+test,fps,cuda:0,"[[1, 46152, 3]]; output_count=1024",cuda_event,1,22.15443229675293,0.02215443229675293
+test,fps_gather,cuda:0,"[[1, 3, 46152], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46152], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.135007858276367,0.005135007858276367
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46738 point query; reuse prefixes 40/80/120,wall,1,127.99291099997845,0.12799291099997845
+test,feature_concatenation,cuda:0,"shape=[46738, 33]",cuda_event,1,0.12435200065374373,0.00012435200065374373
+test,fps,cuda:0,"[[1, 46738, 3]]; output_count=4096",cuda_event,1,87.60281372070312,0.08760281372070312
+test,fps_gather,cuda:0,"[[1, 3, 46738], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46738]",cuda_event,2,0.024367999285459522,4.873599857091904e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46738], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,20.756927490234375,0.020756927490234375
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46738, 3]]",wall,2,0.14797800000110328,0.00029595600000220657
+test,image_top80,cpu,"shape=[1, 1, 46738]",wall,2,0.06676100002778185,0.0001335220000555637
+test,fps,cuda:0,"[[1, 46738, 3]]; output_count=1024",cuda_event,1,22.144447326660156,0.022144447326660155
+test,fps_gather,cuda:0,"[[1, 3, 46738], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46738], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.577055931091309,0.006577055931091308
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47646 point query; reuse prefixes 40/80/120,wall,1,131.36180600002945,0.13136180600002945
+test,feature_concatenation,cuda:0,"shape=[47646, 33]",cuda_event,1,0.07078400254249573,7.078400254249573e-05
+test,fps,cuda:0,"[[1, 47646, 3]]; output_count=4096",cuda_event,1,98.94233703613281,0.09894233703613281
+test,fps_gather,cuda:0,"[[1, 3, 47646], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47646]",cuda_event,2,0.03566399961709976,7.132799923419952e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47646], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.808671951293945,0.024808671951293944
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47646, 3]]",wall,2,0.4460275000042202,0.0008920550000084404
+test,image_top80,cpu,"shape=[1, 1, 47646]",wall,2,0.07142100000123719,0.00014284200000247438
+test,fps,cuda:0,"[[1, 47646, 3]]; output_count=1024",cuda_event,1,23.31705665588379,0.023317056655883787
+test,fps_gather,cuda:0,"[[1, 3, 47646], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47646], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.418111801147461,0.005418111801147461
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46654 point query; reuse prefixes 40/80/120,wall,1,135.1782009999738,0.1351782009999738
+test,feature_concatenation,cuda:0,"shape=[46654, 33]",cuda_event,1,0.11158400028944016,0.00011158400028944015
+test,fps,cuda:0,"[[1, 46654, 3]]; output_count=4096",cuda_event,1,85.06368255615234,0.08506368255615235
+test,fps_gather,cuda:0,"[[1, 3, 46654], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46654]",cuda_event,2,0.04115199949592352,8.230399899184704e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46654], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.97542381286621,0.02297542381286621
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46654, 3]]",wall,2,0.12095249999788393,0.00024190499999576787
+test,image_top80,cpu,"shape=[1, 1, 46654]",wall,2,0.0641459999997096,0.0001282919999994192
+test,fps,cuda:0,"[[1, 46654, 3]]; output_count=1024",cuda_event,1,20.68899154663086,0.02068899154663086
+test,fps_gather,cuda:0,"[[1, 3, 46654], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46654], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.207615852355957,0.005207615852355957
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47878 point query; reuse prefixes 40/80/120,wall,1,156.8104349999544,0.1568104349999544
+test,feature_concatenation,cuda:0,"shape=[47878, 33]",cuda_event,1,0.07283200323581696,7.283200323581695e-05
+test,fps,cuda:0,"[[1, 47878, 3]]; output_count=4096",cuda_event,1,90.6912612915039,0.0906912612915039
+test,fps_gather,cuda:0,"[[1, 3, 47878], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47878]",cuda_event,2,0.3167359931394458,0.0006334719862788916
+test,point_score_interpolation,cuda:0,"[[1, 3, 47878], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,21.271711349487305,0.021271711349487306
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47878, 3]]",wall,2,0.4050879999795143,0.0008101759999590286
+test,image_top80,cpu,"shape=[1, 1, 47878]",wall,2,0.06468599997333513,0.00012937199994667026
+test,fps,cuda:0,"[[1, 47878, 3]]; output_count=1024",cuda_event,1,26.149856567382812,0.026149856567382813
+test,fps_gather,cuda:0,"[[1, 3, 47878], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47878], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.830560207366943,0.006830560207366943
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 48740 point query; reuse prefixes 40/80/120,wall,1,161.76305599998386,0.16176305599998386
+test,feature_concatenation,cuda:0,"shape=[48740, 33]",cuda_event,1,0.1311360001564026,0.0001311360001564026
+test,fps,cuda:0,"[[1, 48740, 3]]; output_count=4096",cuda_event,1,89.7927017211914,0.0897927017211914
+test,fps_gather,cuda:0,"[[1, 3, 48740], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 48740]",cuda_event,2,0.06273600086569786,0.00012547200173139571
+test,point_score_interpolation,cuda:0,"[[1, 3, 48740], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,21.71126365661621,0.02171126365661621
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[48740, 3]]",wall,2,0.17554850001033628,0.00035109700002067257
+test,image_top80,cpu,"shape=[1, 1, 48740]",wall,2,0.08171200002493606,0.00016342400004987212
+test,fps,cuda:0,"[[1, 48740, 3]]; output_count=1024",cuda_event,1,24.027263641357422,0.024027263641357422
+test,fps_gather,cuda:0,"[[1, 3, 48740], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 48740], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.533408164978027,0.005533408164978027
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 50460 point query; reuse prefixes 40/80/120,wall,1,154.7137320000047,0.1547137320000047
+test,feature_concatenation,cuda:0,"shape=[50460, 33]",cuda_event,1,0.10672000050544739,0.00010672000050544739
+test,fps,cuda:0,"[[1, 50460, 3]]; output_count=4096",cuda_event,1,96.82361602783203,0.09682361602783203
+test,fps_gather,cuda:0,"[[1, 3, 50460], [1, 4096]]",cuda_event,1,0.0098879998549819,9.887999854981899e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50460], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.6876163482666,0.0226876163482666
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[50460, 3]]",wall,2,0.14990299999340095,0.0002998059999868019
+test,image_top80,cpu,"shape=[1, 1, 50460]",wall,2,0.08020149996923465,0.0001604029999384693
+test,fps,cuda:0,"[[1, 50460, 3]]; output_count=1024",cuda_event,1,24.63920021057129,0.02463920021057129
+test,fps_gather,cuda:0,"[[1, 3, 50460], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50460], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.8089919090271,0.0058089919090271
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47470 point query; reuse prefixes 40/80/120,wall,1,130.87550099999135,0.13087550099999135
+test,feature_concatenation,cuda:0,"shape=[47470, 33]",cuda_event,1,0.06825599819421768,6.825599819421769e-05
+test,fps,cuda:0,"[[1, 47470, 3]]; output_count=4096",cuda_event,1,87.31507110595703,0.08731507110595703
+test,fps_gather,cuda:0,"[[1, 3, 47470], [1, 4096]]",cuda_event,1,0.007872000336647034,7.872000336647033e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47470]",cuda_event,2,0.028543999418616295,5.708799883723259e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47470], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.145023345947266,0.022145023345947267
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47470, 3]]",wall,2,0.21516900000051464,0.0004303380000010293
+test,image_top80,cpu,"shape=[1, 1, 47470]",wall,2,0.06401100000630322,0.00012802200001260644
+test,fps,cuda:0,"[[1, 47470, 3]]; output_count=1024",cuda_event,1,20.893823623657227,0.020893823623657225
+test,fps_gather,cuda:0,"[[1, 3, 47470], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47470], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.2827839851379395,0.005282783985137939
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 49183 point query; reuse prefixes 40/80/120,wall,1,139.59979999998495,0.13959979999998495
+test,feature_concatenation,cuda:0,"shape=[49183, 33]",cuda_event,1,0.12080000340938568,0.00012080000340938568
+test,fps,cuda:0,"[[1, 49183, 3]]; output_count=4096",cuda_event,1,88.7476806640625,0.0887476806640625
+test,fps_gather,cuda:0,"[[1, 3, 49183], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 49183]",cuda_event,2,0.031519999261945486,6.303999852389098e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 49183], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,23.927776336669922,0.023927776336669922
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[49183, 3]]",wall,2,0.4582635000076607,0.0009165270000153214
+test,image_top80,cpu,"shape=[1, 1, 49183]",wall,2,0.06101650001255621,0.00012203300002511241
+test,fps,cuda:0,"[[1, 49183, 3]]; output_count=1024",cuda_event,1,21.634496688842773,0.021634496688842774
+test,fps_gather,cuda:0,"[[1, 3, 49183], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 49183], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.460447788238525,0.005460447788238525
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47482 point query; reuse prefixes 40/80/120,wall,1,137.06201999997347,0.13706201999997347
+test,feature_concatenation,cuda:0,"shape=[47482, 33]",cuda_event,1,0.10806400328874588,0.00010806400328874588
+test,fps,cuda:0,"[[1, 47482, 3]]; output_count=4096",cuda_event,1,85.43135833740234,0.08543135833740234
+test,fps_gather,cuda:0,"[[1, 3, 47482], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47482]",cuda_event,2,0.026704000309109684,5.340800061821937e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47482], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,21.177888870239258,0.021177888870239258
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47482, 3]]",wall,2,0.12538699999709024,0.0002507739999941805
+test,image_top80,cpu,"shape=[1, 1, 47482]",wall,2,0.08170650002625734,0.0001634130000525147
+test,fps,cuda:0,"[[1, 47482, 3]]; output_count=1024",cuda_event,1,20.872032165527344,0.020872032165527344
+test,fps_gather,cuda:0,"[[1, 3, 47482], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47482], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.328000068664551,0.005328000068664551
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46997 point query; reuse prefixes 40/80/120,wall,1,130.12639300001183,0.13012639300001183
+test,feature_concatenation,cuda:0,"shape=[46997, 33]",cuda_event,1,0.11068800091743469,0.00011068800091743469
+test,fps,cuda:0,"[[1, 46997, 3]]; output_count=4096",cuda_event,1,90.40998077392578,0.09040998077392579
+test,fps_gather,cuda:0,"[[1, 3, 46997], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46997]",cuda_event,2,0.01809599995613098,3.6191999912261964e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46997], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,26.569503784179688,0.026569503784179688
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46997, 3]]",wall,2,0.38229200001183017,0.0007645840000236603
+test,image_top80,cpu,"shape=[1, 1, 46997]",wall,2,0.07706150000785783,0.00015412300001571566
+test,fps,cuda:0,"[[1, 46997, 3]]; output_count=1024",cuda_event,1,23.275840759277344,0.023275840759277345
+test,fps_gather,cuda:0,"[[1, 3, 46997], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46997], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.45692777633667,0.00645692777633667
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 50496 point query; reuse prefixes 40/80/120,wall,1,178.09674800002995,0.17809674800002995
+test,feature_concatenation,cuda:0,"shape=[50496, 33]",cuda_event,1,0.13625599443912506,0.00013625599443912507
+test,fps,cuda:0,"[[1, 50496, 3]]; output_count=4096",cuda_event,1,95.46233367919922,0.09546233367919922
+test,fps_gather,cuda:0,"[[1, 3, 50496], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50496], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,23.350431442260742,0.023350431442260743
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[50496, 3]]",wall,2,0.1335019999828546,0.0002670039999657092
+test,image_top80,cpu,"shape=[1, 1, 50496]",wall,2,0.08391649998884532,0.00016783299997769063
+test,fps,cuda:0,"[[1, 50496, 3]]; output_count=1024",cuda_event,1,23.15238380432129,0.02315238380432129
+test,fps_gather,cuda:0,"[[1, 3, 50496], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50496], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.300384044647217,0.0063003840446472165
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 50580 point query; reuse prefixes 40/80/120,wall,1,130.19175499999847,0.13019175499999847
+test,feature_concatenation,cuda:0,"shape=[50580, 33]",cuda_event,1,0.11974400281906128,0.00011974400281906128
+test,fps,cuda:0,"[[1, 50580, 3]]; output_count=4096",cuda_event,1,91.87680053710938,0.09187680053710938
+test,fps_gather,cuda:0,"[[1, 3, 50580], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50580], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.657760620117188,0.022657760620117186
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[50580, 3]]",wall,2,0.13208699996880569,0.00026417399993761137
+test,image_top80,cpu,"shape=[1, 1, 50580]",wall,2,0.07886600002393607,0.00015773200004787213
+test,fps,cuda:0,"[[1, 50580, 3]]; output_count=1024",cuda_event,1,24.53900718688965,0.024539007186889648
+test,fps_gather,cuda:0,"[[1, 3, 50580], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50580], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.774847984313965,0.005774847984313965
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47122 point query; reuse prefixes 40/80/120,wall,1,130.19407399997363,0.13019407399997363
+test,feature_concatenation,cuda:0,"shape=[47122, 33]",cuda_event,1,0.11760000139474869,0.00011760000139474868
+test,fps,cuda:0,"[[1, 47122, 3]]; output_count=4096",cuda_event,1,93.93122863769531,0.09393122863769532
+test,fps_gather,cuda:0,"[[1, 3, 47122], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47122]",cuda_event,2,0.03167999908328056,6.335999816656113e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47122], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.68649673461914,0.024686496734619142
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47122, 3]]",wall,2,0.1451379999934943,0.0002902759999869886
+test,image_top80,cpu,"shape=[1, 1, 47122]",wall,2,0.06742150000604852,0.00013484300001209704
+test,fps,cuda:0,"[[1, 47122, 3]]; output_count=1024",cuda_event,1,23.522687911987305,0.023522687911987306
+test,fps_gather,cuda:0,"[[1, 3, 47122], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47122], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.1399359703063965,0.006139935970306397
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 50614 point query; reuse prefixes 40/80/120,wall,1,160.90994500001443,0.16090994500001443
+test,feature_concatenation,cuda:0,"shape=[50614, 33]",cuda_event,1,0.12489599734544755,0.00012489599734544755
+test,fps,cuda:0,"[[1, 50614, 3]]; output_count=4096",cuda_event,1,93.86492919921875,0.09386492919921875
+test,fps_gather,cuda:0,"[[1, 3, 50614], [1, 4096]]",cuda_event,1,0.0098879998549819,9.887999854981899e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50614], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.13055992126465,0.024130559921264647
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[50614, 3]]",wall,2,0.2948409999987689,0.0005896819999975378
+test,image_top80,cpu,"shape=[1, 1, 50614]",wall,2,0.08010100000888087,0.00016020200001776175
+test,fps,cuda:0,"[[1, 50614, 3]]; output_count=1024",cuda_event,1,22.429216384887695,0.022429216384887696
+test,fps_gather,cuda:0,"[[1, 3, 50614], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 50614], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.972479820251465,0.005972479820251465
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 51713 point query; reuse prefixes 40/80/120,wall,1,140.87147999998706,0.14087147999998706
+test,feature_concatenation,cuda:0,"shape=[51713, 33]",cuda_event,1,0.12006399780511856,0.00012006399780511856
+test,fps,cuda:0,"[[1, 51713, 3]]; output_count=4096",cuda_event,1,93.92422485351562,0.09392422485351562
+test,fps_gather,cuda:0,"[[1, 3, 51713], [1, 4096]]",cuda_event,1,0.0098879998549819,9.887999854981899e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51713], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,25.37446403503418,0.02537446403503418
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[51713, 3]]",wall,2,0.14339750001113316,0.0002867950000222663
+test,image_top80,cpu,"shape=[1, 1, 51713]",wall,2,0.0991019999787568,0.0001982039999575136
+test,fps,cuda:0,"[[1, 51713, 3]]; output_count=1024",cuda_event,1,22.739519119262695,0.022739519119262697
+test,fps_gather,cuda:0,"[[1, 3, 51713], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51713], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.070879936218262,0.006070879936218262
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 49197 point query; reuse prefixes 40/80/120,wall,1,140.85048999999117,0.14085048999999117
+test,feature_concatenation,cuda:0,"shape=[49197, 33]",cuda_event,1,0.11615999788045883,0.00011615999788045883
+test,fps,cuda:0,"[[1, 49197, 3]]; output_count=4096",cuda_event,1,90.03523254394531,0.09003523254394531
+test,fps_gather,cuda:0,"[[1, 3, 49197], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 49197]",cuda_event,2,0.021311999764293432,4.2623999528586866e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 49197], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,21.88140869140625,0.02188140869140625
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[49197, 3]]",wall,2,0.1478774999839061,0.0002957549999678122
+test,image_top80,cpu,"shape=[1, 1, 49197]",wall,2,0.07067600000709717,0.00014135200001419435
+test,fps,cuda:0,"[[1, 49197, 3]]; output_count=1024",cuda_event,1,23.457855224609375,0.023457855224609376
+test,fps_gather,cuda:0,"[[1, 3, 49197], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 49197], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.720895767211914,0.005720895767211914
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 51362 point query; reuse prefixes 40/80/120,wall,1,144.84715700001516,0.14484715700001516
+test,feature_concatenation,cuda:0,"shape=[51362, 33]",cuda_event,1,0.08505599945783615,8.505599945783615e-05
+test,fps,cuda:0,"[[1, 51362, 3]]; output_count=4096",cuda_event,1,91.14006042480469,0.09114006042480469
+test,fps_gather,cuda:0,"[[1, 3, 51362], [1, 4096]]",cuda_event,1,0.0098879998549819,9.887999854981899e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51362], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,22.794015884399414,0.022794015884399416
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[51362, 3]]",wall,2,0.15581750000137617,0.00031163500000275235
+test,image_top80,cpu,"shape=[1, 1, 51362]",wall,2,0.08307650000460853,0.00016615300000921707
+test,fps,cuda:0,"[[1, 51362, 3]]; output_count=1024",cuda_event,1,22.70636749267578,0.02270636749267578
+test,fps_gather,cuda:0,"[[1, 3, 51362], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 51362], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.440192222595215,0.006440192222595215
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47872 point query; reuse prefixes 40/80/120,wall,1,139.99067700001433,0.13999067700001433
+test,feature_concatenation,cuda:0,"shape=[47872, 33]",cuda_event,1,0.13225600123405457,0.00013225600123405455
+test,fps,cuda:0,"[[1, 47872, 3]]; output_count=4096",cuda_event,1,88.46470642089844,0.08846470642089843
+test,fps_gather,cuda:0,"[[1, 3, 47872], [1, 4096]]",cuda_event,1,0.0098879998549819,9.887999854981899e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47872]",cuda_event,2,0.029056000523269173,5.8112001046538346e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47872], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,23.758560180664062,0.02375856018066406
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47872, 3]]",wall,2,0.15879800000107025,0.0003175960000021405
+test,image_top80,cpu,"shape=[1, 1, 47872]",wall,2,0.07779599999935272,0.00015559199999870543
+test,fps,cuda:0,"[[1, 47872, 3]]; output_count=1024",cuda_event,1,21.190975189208984,0.021190975189208986
+test,fps_gather,cuda:0,"[[1, 3, 47872], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47872], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.253536224365234,0.005253536224365234
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47662 point query; reuse prefixes 40/80/120,wall,1,147.43114499998455,0.14743114499998455
+test,feature_concatenation,cuda:0,"shape=[47662, 33]",cuda_event,1,0.12284799665212631,0.00012284799665212632
+test,fps,cuda:0,"[[1, 47662, 3]]; output_count=4096",cuda_event,1,97.16217803955078,0.09716217803955078
+test,fps_gather,cuda:0,"[[1, 3, 47662], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47662]",cuda_event,2,0.042607999639585614,8.521599927917123e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47662], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.721471786499023,0.024721471786499024
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47662, 3]]",wall,2,0.21672399998351466,0.0004334479999670293
+test,image_top80,cpu,"shape=[1, 1, 47662]",wall,2,0.07900150001205475,0.0001580030000241095
+test,fps,cuda:0,"[[1, 47662, 3]]; output_count=1024",cuda_event,1,26.438783645629883,0.026438783645629883
+test,fps_gather,cuda:0,"[[1, 3, 47662], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47662], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.5950398445129395,0.006595039844512939
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46166 point query; reuse prefixes 40/80/120,wall,1,153.01086499999883,0.15301086499999883
+test,feature_concatenation,cuda:0,"shape=[46166, 33]",cuda_event,1,0.160863995552063,0.00016086399555206298
+test,fps,cuda:0,"[[1, 46166, 3]]; output_count=4096",cuda_event,1,95.77008056640625,0.09577008056640625
+test,fps_gather,cuda:0,"[[1, 3, 46166], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46166]",cuda_event,2,0.027871999889612198,5.574399977922439e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46166], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.001951217651367,0.024001951217651366
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46166, 3]]",wall,2,0.35333650001234673,0.0007066730000246935
+test,image_top80,cpu,"shape=[1, 1, 46166]",wall,2,0.0788070000226071,0.0001576140000452142
+test,fps,cuda:0,"[[1, 46166, 3]]; output_count=1024",cuda_event,1,25.594655990600586,0.025594655990600585
+test,fps_gather,cuda:0,"[[1, 3, 46166], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46166], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.378975868225098,0.006378975868225098
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46544 point query; reuse prefixes 40/80/120,wall,1,160.42872099995975,0.16042872099995975
+test,feature_concatenation,cuda:0,"shape=[46544, 33]",cuda_event,1,0.13808000087738037,0.00013808000087738037
+test,fps,cuda:0,"[[1, 46544, 3]]; output_count=4096",cuda_event,1,95.41993713378906,0.09541993713378906
+test,fps_gather,cuda:0,"[[1, 3, 46544], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46544]",cuda_event,2,0.030927999876439568,6.185599975287914e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46544], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,23.80339241027832,0.02380339241027832
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46544, 3]]",wall,2,0.18790350000585931,0.00037580700001171863
+test,image_top80,cpu,"shape=[1, 1, 46544]",wall,2,0.09428650002973882,0.00018857300005947764
+test,fps,cuda:0,"[[1, 46544, 3]]; output_count=1024",cuda_event,1,25.300928115844727,0.025300928115844726
+test,fps_gather,cuda:0,"[[1, 3, 46544], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46544], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.017568111419678,0.006017568111419677
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47710 point query; reuse prefixes 40/80/120,wall,1,156.43868199998678,0.15643868199998678
+test,feature_concatenation,cuda:0,"shape=[47710, 33]",cuda_event,1,0.1090560033917427,0.0001090560033917427
+test,fps,cuda:0,"[[1, 47710, 3]]; output_count=4096",cuda_event,1,99.2234878540039,0.09922348785400391
+test,fps_gather,cuda:0,"[[1, 3, 47710], [1, 4096]]",cuda_event,1,0.009920000098645687,9.920000098645687e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47710]",cuda_event,2,0.03537599975243211,7.075199950486421e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47710], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.89619255065918,0.02489619255065918
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47710, 3]]",wall,2,0.16515799998728653,0.00033031599997457306
+test,image_top80,cpu,"shape=[1, 1, 47710]",wall,2,0.11315250000620836,0.0002263050000124167
+test,fps,cuda:0,"[[1, 47710, 3]]; output_count=1024",cuda_event,1,26.041696548461914,0.026041696548461914
+test,fps_gather,cuda:0,"[[1, 3, 47710], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47710], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.5623040199279785,0.006562304019927978
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 47209 point query; reuse prefixes 40/80/120,wall,1,152.10565400002451,0.15210565400002451
+test,feature_concatenation,cuda:0,"shape=[47209, 33]",cuda_event,1,0.12099199742078781,0.00012099199742078782
+test,fps,cuda:0,"[[1, 47209, 3]]; output_count=4096",cuda_event,1,92.75580596923828,0.09275580596923828
+test,fps_gather,cuda:0,"[[1, 3, 47209], [1, 4096]]",cuda_event,1,0.008191999979317188,8.191999979317189e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 47209]",cuda_event,2,0.01515200035646558,3.030400071293116e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 47209], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,24.73961639404297,0.024739616394042967
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[47209, 3]]",wall,2,0.1369025000030888,0.0002738050000061776
+test,image_top80,cpu,"shape=[1, 1, 47209]",wall,2,0.08296150002706781,0.00016592300005413563
+test,fps,cuda:0,"[[1, 47209, 3]]; output_count=1024",cuda_event,1,23.344383239746094,0.023344383239746094
+test,fps_gather,cuda:0,"[[1, 3, 47209], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 47209], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,6.415167808532715,0.006415167808532715
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 46635 point query; reuse prefixes 40/80/120,wall,1,139.99799399999802,0.13999799399999802
+test,feature_concatenation,cuda:0,"shape=[46635, 33]",cuda_event,1,0.11894399672746658,0.00011894399672746658
+test,fps,cuda:0,"[[1, 46635, 3]]; output_count=4096",cuda_event,1,96.7955551147461,0.09679555511474609
+test,fps_gather,cuda:0,"[[1, 3, 46635], [1, 4096]]",cuda_event,1,0.007872000336647034,7.872000336647033e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 46635]",cuda_event,2,0.015391999622806905,3.078399924561381e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 46635], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,23.77382469177246,0.02377382469177246
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[46635, 3]]",wall,2,0.13620750002019122,0.00027241500004038244
+test,image_top80,cpu,"shape=[1, 1, 46635]",wall,2,0.07855599997697027,0.00015711199995394054
+test,fps,cuda:0,"[[1, 46635, 3]]; output_count=1024",cuda_event,1,23.50934410095215,0.023509344100952147
+test,fps_gather,cuda:0,"[[1, 3, 46635], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 46635], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.906464099884033,0.0059064640998840335
+test,gpu_kdtree_all_points_k120,gpu_wall,Exact GPU KDTree full 48963 point query; reuse prefixes 40/80/120,wall,1,166.31937600004676,0.16631937600004676
+test,feature_concatenation,cuda:0,"shape=[48963, 33]",cuda_event,1,0.13315199315547943,0.00013315199315547943
+test,fps,cuda:0,"[[1, 48963, 3]]; output_count=4096",cuda_event,1,89.90863800048828,0.08990863800048828
+test,fps_gather,cuda:0,"[[1, 3, 48963], [1, 4096]]",cuda_event,1,0.007872000336647034,7.872000336647033e-06
+test,feature_concatenation,cuda:0,"shape=[1, 1, 48963]",cuda_event,2,0.03624000027775764,7.248000055551528e-05
+test,point_score_interpolation,cuda:0,"[[1, 3, 48963], [1, 3, 4096], [1, 1, 4096]]",cuda_event,1,21.744543075561523,0.021744543075561524
+test,scoremap_reorganization_cpu_gpu,cpu_gpu_wall,"[[48963, 3]]",wall,2,0.1311025000063637,0.0002622050000127274
+test,image_top80,cpu,"shape=[1, 1, 48963]",wall,2,0.06282100000021273,0.00012564200000042547
+test,fps,cuda:0,"[[1, 48963, 3]]; output_count=1024",cuda_event,1,21.654048919677734,0.021654048919677735
+test,fps_gather,cuda:0,"[[1, 3, 48963], [1, 1024]]",cuda_event,1,0.006144000217318535,6.144000217318535e-06
+test,point_score_interpolation,cuda:0,"[[1, 3, 48963], [1, 3, 1024], [1, 1, 1024]]",cuda_event,1,5.446784019470215,0.005446784019470215

@@ -1,0 +1,12 @@
+{
+  "question": "What is the effect of omitting only 12-NN score averaging?",
+  "fixed": "GPU KD-tree FPFH, PointNet2 FPS(4096 and 1024), 128-neighbor feature aggregation, fresh 5% bank, first/second 3-NN interpolation, top-80 image score",
+  "removed": "12-NN score averaging at 1,024 smoothing centers",
+  "worker": "/mnt/c/Users/test/Desktop/Codex/lab-m5hfg/method12/source/measure_simple3d_capsule_no_12nn_smoothing.py",
+  "source_sha256": {
+    "measure_simple3d_capsule_no_12nn_smoothing.py": "aa2fb1cfd44e20c545ead2ec904a4e7ac3a55065685a0096973a5ba7b367e2dd",
+    "run_simple3d_capsule_no_12nn_smoothing.py": "d8cd2c43b09965c1a183ba32836e677d4495469993b6148341d64a1116c58838",
+    "simple3d_gpu_kdtree.py": "7750eea7a74674e8b3c1354b8f0195c07641e10b61b1fef09e391369a2afd382",
+    "features.py": "3f9ab78fa7acb74f455880be89596fed7c46fde6596f609903bb71d58f734cbb"
+  }
+}
