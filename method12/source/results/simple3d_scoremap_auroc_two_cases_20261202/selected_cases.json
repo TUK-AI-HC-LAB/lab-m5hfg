@@ -1,0 +1,40 @@
+[
+  {
+    "dataset": "shapenet",
+    "category": "tap0",
+    "index": 16,
+    "path": "/home/test/data/CASL-AnomalyShapeNet/Anomaly-ShapeNet-v2/dataset/pcd/tap0/GT/tap0_concavity4.txt",
+    "point_count": 91701,
+    "defect_count": 10532,
+    "before_point_auroc_pct": 86.82436532936113,
+    "after_point_auroc_pct": 91.02087759795707,
+    "sample_delta_point_auroc_pp": 4.1965122685959315,
+    "before_point_ap_pct": 45.1673041553662,
+    "after_point_ap_pct": 50.01239884877899,
+    "before_defect_mean": 46.93436813354492,
+    "after_defect_mean": 46.53816223144531,
+    "category_before_point_auroc_pct": 83.79474295557583,
+    "category_after_point_auroc_pct": 87.99737226698583,
+    "category_delta_point_auroc_pp": 4.20262931141,
+    "memory_bank_sha256": "9ec02bd1d9cb871564420e7753f1ffd88e13b49b481b4ea94b76999ab08eaefb"
+  },
+  {
+    "dataset": "minishift",
+    "category": "cube",
+    "index": 46,
+    "path": "/home/test/data/MiniShift/cube/test/gradual/medium/108_1_areal.txt",
+    "point_count": 500000,
+    "defect_count": 7466,
+    "before_point_auroc_pct": 78.34973684816842,
+    "after_point_auroc_pct": 75.73325326401743,
+    "sample_delta_point_auroc_pp": -2.616483584150975,
+    "before_point_ap_pct": 5.187366106742202,
+    "after_point_ap_pct": 3.9466456104676055,
+    "before_defect_mean": 13.921874046325684,
+    "after_defect_mean": 13.386025428771973,
+    "category_before_point_auroc_pct": 67.30187931507584,
+    "category_after_point_auroc_pct": 65.09138114323356,
+    "category_delta_point_auroc_pp": -2.210498171842268,
+    "memory_bank_sha256": "14b209a02185bda10319a8fafe5711b1bd3fe7bf2671cdd892b43503756665e2"
+  }
+]

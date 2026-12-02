@@ -34,6 +34,29 @@
 - **MiniShift:** 평활화 제거 시 물체 AUROC와 포인트 AP가 높아짐. 포인트 AUROC는 표시 자릿수 기준 거의 같음. 작은 결함의 높은 점수가 평균 과정에서 희석됐을 가능성은 있으나, 현재 표만으로 원인을 확정할 수 없음.
 - **Anomaly-ShapeNet:** 평활화 유지 시 포인트 AUROC와 AP가 높아짐. 물체 AUROC는 제거 시 0.43%p 높음. 즉 결함 위치 평가와 물체 전체 평가의 방향도 다를 수 있음.
 
+## 점수 지도에 임계값을 적용하면 어디를 이상으로 판정하는가
+
+아래는 같은 샘플의 **정답 결함 위치 → 평활화 전 판정 → 평활화 후 판정**임. 원본 점수는 연속값이므로, 판정 위치를 표시하려고 **각 샘플의 평활화 전 점수 95번째 백분위수를 예시 임계값**으로 정하고 전후에 **동일한 숫자**를 적용함. 정답 마스크는 임계값 결정에 사용하지 않았음. **논문·공식 코드가 지정한 최종 이진 판정 임계값이 아니며, 실사용 임계값이나 공식 AUROC 결과로 해석하지 않음.**
+
+- **초록(TP):** 실제 결함이고 이상으로 판정한 점. **주황(FP):** 정상인데 이상으로 판정한 점. **보라(FN):** 실제 결함인데 놓친 점. 회색은 정상으로 판정한 정상 점임. 왼쪽 정답 그림에서만 빨간색이 실제 결함을 뜻함.
+- 그림은 3D 점을 X–Y 또는 X–Z 평면에 투영한 것이며, 아래 개수는 투영 그림의 픽셀이 아니라 **원본 3D 점 전체**를 센 값임.
+
+### Anomaly-ShapeNet `tap0`: 카테고리 포인트 AUROC 증가 사례
+
+![tap0 정답과 임계값 적용 전후 판정](../../method12/source/results/simple3d_scoremap_auroc_two_cases_20261202/shapenet_tap0_00016_thresholded_closeup.png)
+
+임계값 51.2053. 이 샘플에서 맞게 찾은 결함 점은 **2,659 → 1,705개**, 정상 오탐은 **1,927 → 984개**로 둘 다 감소함. 즉 평활화 후 점수의 순위에 대한 포인트 AUROC가 개선된 사례라도, **이 고정 임계값에서 결함 검출 개수가 늘어났다는 뜻은 아님**.
+
+### MiniShift `cube`: 카테고리 포인트 AUROC 감소 사례
+
+![cube 정답과 임계값 적용 전후 판정](../../method12/source/results/simple3d_scoremap_auroc_two_cases_20261202/minishift_cube_00046_thresholded_closeup.png)
+
+임계값 15.5700. 맞게 찾은 결함 점은 **2,027 → 1,243개**, 정상 오탐은 **22,973 → 19,861개**임. 결함도 오탐도 덜 표시되었으나, 이 임계값에서 놓친 결함이 늘었음.
+
+- 그림 생성 코드: [임계값 적용 시각화](../../method12/source/plot_simple3d_thresholded_scoremap_cases.py)
+- 그림의 원시 집계: [판정 개수 CSV](../../method12/source/results/simple3d_scoremap_auroc_two_cases_20261202/thresholded_decision_summary.csv), [설정·집계 JSON](../../method12/source/results/simple3d_scoremap_auroc_two_cases_20261202/thresholded_decision_summary.json)
+- 전체 물체 투영: [tap0](../../method12/source/results/simple3d_scoremap_auroc_two_cases_20261202/shapenet_tap0_00016_thresholded_full.png), [cube](../../method12/source/results/simple3d_scoremap_auroc_two_cases_20261202/minishift_cube_00046_thresholded_full.png)
+
 ## 시간 비교와 해석 범위
 
 | 데이터셋 | 평활화 있음 평균 추론 (ms/샘플) | 평활화 없음 평균 추론 (ms/샘플) | Δ = 있음 − 없음 |

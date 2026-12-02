@@ -1,0 +1,62 @@
+[
+  {
+    "dataset": "shapenet",
+    "category": "tap0",
+    "sample_index": 16,
+    "threshold": 51.205291748046875,
+    "threshold_rule": "95th percentile of this sample's before scores; same numerical cutoff for after; GT-independent diagnostic only",
+    "ground_truth_defect_points": 10532,
+    "total_points": 91701,
+    "before": {
+      "TP": 2659,
+      "FP": 1927,
+      "FN": 7873,
+      "TN": 79242,
+      "flagged": 4586,
+      "precision": 0.5798081116441344,
+      "recall": 0.25246866691986325
+    },
+    "after": {
+      "TP": 1705,
+      "FP": 984,
+      "FN": 8827,
+      "TN": 80185,
+      "flagged": 2689,
+      "precision": 0.6340647080699144,
+      "recall": 0.16188758070641854
+    },
+    "closeup_figure": "shapenet_tap0_00016_thresholded_closeup.png",
+    "full_figure": "shapenet_tap0_00016_thresholded_full.png",
+    "crop_points": 33498
+  },
+  {
+    "dataset": "minishift",
+    "category": "cube",
+    "sample_index": 46,
+    "threshold": 15.569995880126953,
+    "threshold_rule": "95th percentile of this sample's before scores; same numerical cutoff for after; GT-independent diagnostic only",
+    "ground_truth_defect_points": 7466,
+    "total_points": 500000,
+    "before": {
+      "TP": 2027,
+      "FP": 22973,
+      "FN": 5439,
+      "TN": 469561,
+      "flagged": 25000,
+      "precision": 0.08108,
+      "recall": 0.2714974551299223
+    },
+    "after": {
+      "TP": 1243,
+      "FP": 19861,
+      "FN": 6223,
+      "TN": 472673,
+      "flagged": 21104,
+      "precision": 0.058898786959818046,
+      "recall": 0.166488079292794
+    },
+    "closeup_figure": "minishift_cube_00046_thresholded_closeup.png",
+    "full_figure": "minishift_cube_00046_thresholded_full.png",
+    "crop_points": 46121
+  }
+]
