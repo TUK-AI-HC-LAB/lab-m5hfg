@@ -1,0 +1,11 @@
+{
+  "dataset": "minishift",
+  "category": "capsule",
+  "samples": 130,
+  "equal_metric_records": true,
+  "exactly_equal_score_maps": 130,
+  "max_abs_score_difference": 0.0,
+  "new_inference_mean_ms": 3182.5808125153753,
+  "first_only_inference_mean_ms": 2725.7782780230787,
+  "timing_caveat": "Separate runs; difference is not isolated causal cost."
+}
