@@ -1,0 +1,8 @@
+name,index_mode,points,k,order_difference_rows,set_difference_rows
+08_step,step,500000,120,20,0
+09_step_morton,morton,500000,120,20,0
+10_step_morton_aabb,aabb,500000,120,20,0
+11_step_all_fps,step,500000,120,20,0
+12_morton_all_fps,morton,500000,120,20,0
+13_aabb_all_fps,aabb,500000,120,20,0
+14_aabb_prune,aabb,500000,120,20,0
