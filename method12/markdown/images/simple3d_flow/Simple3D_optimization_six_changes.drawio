@@ -1,0 +1,308 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="24.7.17" type="device">
+  <diagram id="simple3d-six-optimization-switches" name="Simple3D 최적화 6개 변경 지점">
+    <mxGraphModel dx="1680" dy="1170" grid="1" gridSize="10" page="1" pageWidth="1680" pageHeight="1170" pageScale="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Simple3D: 여섯 변경이 실제로 들어간 곳" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=39;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="25" width="1570" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="15조건 최적화 실험의 수정 지점 · Simple3D 원 논문의 여섯 기법이 아님" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=21;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="50" y="84" width="1570" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-0" value="" style="rounded=1;arcSize=10;fillColor=#DEF3ED;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="157" width="160" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-label-0" value="원본 점군" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="67" y="171" width="135" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-1" value="" style="rounded=1;arcSize=10;fillColor=#DEF3ED;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="245" y="157" width="245" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-label-1" value="FPFH 40·80·120-NN" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="262" y="171" width="220" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-2" value="" style="rounded=1;arcSize=10;fillColor=#DDECFB;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="525" y="157" width="255" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-label-2" value="특징용 FPS 4,096" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="542" y="171" width="230" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-3" value="" style="rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="815" y="157" width="180" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-label-3" value="LFSA 128-NN" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="832" y="171" width="155" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-4" value="" style="rounded=1;arcSize=10;fillColor=#FFF0DC;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="157" width="225" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-label-4" value="정상 bank·점수" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1047" y="171" width="200" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-5" value="" style="rounded=1;arcSize=10;fillColor=#FFF0DC;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="157" width="340" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="stage-label-5" value="평활화 FPS 1,024" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1307" y="171" width="315" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="pipeline-note" value="학습: FPFH·특징용 FPS → 정상 메모리뱅크   |   평가: 동일 특징 추출 → 이상 점수 → 평활화용 FPS → 이상 맵" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="50" y="243" width="1570" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="fpfh-group" value="" style="rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#BBD9D1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="310" width="1580" height="361" as="geometry" />
+        </mxCell>
+        <mxCell id="fpfh-group-label" value="① FPFH 이웃 찾기 계열 — M·A는 STEP 내부 변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=21;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="73" y="315" width="1520" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="fps-group" value="" style="rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#C7D8EA;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="700" width="1580" height="361" as="geometry" />
+        </mxCell>
+        <mxCell id="fps-group-label" value="② FPS 선택·재사용 계열 — P·C·K의 적용 위치는 서로 다름" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=21;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="73" y="705" width="1520" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="card-0" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="360" width="490" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-0" value="" style="rounded=1;arcSize=9;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="377" width="56" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-label-0" value="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="378" width="25" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-0" value="STEP" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=25;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="138" y="375" width="385" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="where-0" value="FPFH · 120-NN 이웃 탐색" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="75" y="424" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="before-0" value="" style="rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="471" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-0" value="" style="rounded=1;arcSize=8;fillColor=#DEF3ED;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="471" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="before-t-0" value="기존" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="88" y="473" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="after-t-0" value="변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#348579;" vertex="1" parent="1">
+          <mxGeometry x="328" y="473" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="before-v-0" value="GPU KD-tree 탐색" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="88" y="499" width="180" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="after-v-0" value="512묶음 경계로 탐색" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="328" y="499" width="183" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="compare-0" value="" edge="1" parent="1" source="before-0" target="after-0" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#348579;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-0" value="40·80-NN, LFSA 128-NN, 평활화 12-NN은 대상 아님" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="75" y="576" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="card-1" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="360" width="490" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-1" value="" style="rounded=1;arcSize=9;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="613" y="377" width="56" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-label-1" value="2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="378" width="25" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-1" value="M · Morton" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=25;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="683" y="375" width="385" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="where-1" value="STEP 내부 · 512묶음 구성" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="620" y="424" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="before-1" value="" style="rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="471" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-1" value="" style="rounded=1;arcSize=8;fillColor=#DEF3ED;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="471" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="before-t-1" value="기존" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="633" y="473" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="after-t-1" value="변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#348579;" vertex="1" parent="1">
+          <mxGeometry x="873" y="473" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="before-v-1" value="Lloyd 50회" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="633" y="499" width="180" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="after-v-1" value="Morton 정렬 후 묶음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="873" y="499" width="183" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="compare-1" value="" edge="1" parent="1" source="before-1" target="after-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#348579;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-1" value="좌표 정리 방식만 변경 · 거리나 FPFH값 대체 아님" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="620" y="576" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="card-2" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="360" width="490" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-2" value="" style="rounded=1;arcSize=9;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1158" y="377" width="56" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-label-2" value="3" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1175" y="378" width="25" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-2" value="A · AABB" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=25;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="375" width="385" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="where-2" value="STEP 내부 · 묶음 경계" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="424" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="before-2" value="" style="rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="471" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-2" value="" style="rounded=1;arcSize=8;fillColor=#DEF3ED;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1405" y="471" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="before-t-2" value="기존" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1178" y="473" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="after-t-2" value="변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#348579;" vertex="1" parent="1">
+          <mxGeometry x="1418" y="473" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="before-v-2" value="구 경계 검사" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1178" y="499" width="180" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="after-v-2" value="상자 경계 검사" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1418" y="499" width="183" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="compare-2" value="" edge="1" parent="1" source="before-2" target="after-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#348579;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-2" value="이 실험에서는 STEP + Morton과 함께 사용" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="576" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="card-3" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="750" width="490" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-3" value="" style="rounded=1;arcSize=9;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="68" y="767" width="56" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-label-3" value="4" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="768" width="25" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-3" value="P · 혼합 FPS" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=25;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="138" y="765" width="385" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="where-3" value="학습·평가 · 특징용 4,096점" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="75" y="814" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="before-3" value="" style="rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="861" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-3" value="" style="rounded=1;arcSize=8;fillColor=#DDECFB;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="315" y="861" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="before-t-3" value="기존" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="88" y="863" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="after-t-3" value="변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#2865A7;" vertex="1" parent="1">
+          <mxGeometry x="328" y="863" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="before-v-3" value="전체점 FPS 4,096개" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="88" y="889" width="180" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="after-v-3" value="후보 25% → 2,048 FPS" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="328" y="889" width="183" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="compare-3" value="" edge="1" parent="1" source="before-3" target="after-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2865A7;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-3" value="나머지 2,048개는 후보에서 무작위로 채움" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="75" y="966" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="card-4" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="750" width="490" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-4" value="" style="rounded=1;arcSize=9;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="613" y="767" width="56" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-label-4" value="5" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="630" y="768" width="25" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-4" value="C · 중심점 재사용" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=25;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="683" y="765" width="385" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="where-4" value="평가 · 평활화용 1,024점" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="620" y="814" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="before-4" value="" style="rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="861" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-4" value="" style="rounded=1;arcSize=8;fillColor=#FFF0DC;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="861" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="before-t-4" value="기존" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="633" y="863" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="after-t-4" value="변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#C17A2A;" vertex="1" parent="1">
+          <mxGeometry x="873" y="863" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="before-v-4" value="원본점 FPS 재실행" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="633" y="889" width="180" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="after-v-4" value="4,096점의 앞 1,024점" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#C17A2A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="873" y="889" width="183" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="compare-4" value="" edge="1" parent="1" source="before-4" target="after-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#C17A2A;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-4" value="FPS 호출은 제거 · 중심점 위치는 바뀔 수 있음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="620" y="966" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="card-5" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="750" width="490" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-5" value="" style="rounded=1;arcSize=9;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1158" y="767" width="56" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-label-5" value="6" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1175" y="768" width="25" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="heading-5" value="K · skip128" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=25;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1228" y="765" width="385" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="where-5" value="실행되는 FPS의 거리 갱신" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="814" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="before-5" value="" style="rounded=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="861" width="202" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="after-5" value="" style="rounded=1;arcSize=8;fillColor=#DDECFB;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1405" y="861" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="before-t-5" value="기존" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1178" y="863" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="after-t-5" value="변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=15;fontColor=#2865A7;" vertex="1" parent="1">
+          <mxGeometry x="1418" y="863" width="180" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="before-v-5" value="모든 점 거리 갱신" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1178" y="889" width="180" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="after-v-5" value="안전한 128점 묶음 생략" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1418" y="889" width="183" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="compare-5" value="" edge="1" parent="1" source="before-5" target="after-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2865A7;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note-5" value="특징용 FPS에 적용 · C를 끄면 평활화 FPS에도 적용" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1165" y="966" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="읽는 법: STEP은 120-NN만 교체 · M/A는 STEP의 인덱스 내부 · P/K는 특징용 FPS · C는 평가 평활화용 FPS" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1088" width="1580" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="caveat" value="K는 C가 켜져 평활화 FPS 호출이 사라지면 그 단계에는 적용되지 않음. P·C는 선택점 분포를 바꿀 수 있음." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1120" width="1580" height="34" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

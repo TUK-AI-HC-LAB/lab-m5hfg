@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="Codex" version="24.7.17" type="device">
+  <diagram id="simple3d-fps-detail" name="P C K FPS 상세">
+    <mxGraphModel dx="1680" dy="1120" grid="1" gridSize="10" page="1" pageWidth="1680" pageHeight="1120" pageScale="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="FPS 호출 두 곳: P·C·K는 무엇을 어떻게 바꾸나" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=38;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="24" width="1580" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="특징용 4,096점 FPS는 학습·평가에 모두 있음 · 평활화용 1,024점 FPS는 평가에만 있음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="1580" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="flow" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C8D6E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="145" width="1580" height="171" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-0" value="" style="rounded=1;arcSize=10;fillColor=#DDECFB;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="185" width="185" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-t-0" value="원본 점군" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="92" y="202" width="160" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-1" value="" style="rounded=1;arcSize=10;fillColor=#DDECFB;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="324" y="185" width="300" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-t-1" value="특징용 FPS 4,096" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="341" y="202" width="275" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-edge-1" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#8298AF;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="267" y="220" as="sourcePoint" />
+            <mxPoint x="314" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-2" value="" style="rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="704" y="185" width="280" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-t-2" value="지역 특징·점수" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="721" y="202" width="255" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-edge-2" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#8298AF;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="631" y="220" as="sourcePoint" />
+            <mxPoint x="694" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-3" value="" style="rounded=1;arcSize=10;fillColor=#FFF0DC;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1063" y="185" width="320" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-t-3" value="평활화용 FPS 1,024" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="202" width="295" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-edge-3" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#8298AF;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="991" y="220" as="sourcePoint" />
+            <mxPoint x="1053" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="flow-4" value="" style="rounded=1;arcSize=10;fillColor=#FFF0DC;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1441" y="185" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-t-4" value="최종 맵" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1458" y="202" width="135" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-edge-4" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#8298AF;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1390" y="220" as="sourcePoint" />
+            <mxPoint x="1431" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="p-tag" value="P · K" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="421" y="264" width="180" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="c-tag" value="C · K (C가 꺼졌을 때)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#C17A2A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1113" y="264" width="345" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="card-0" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="365" width="490" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-0" value="" style="rounded=1;arcSize=8;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="384" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="num-0" value="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="83" y="385" width="22" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="head-0" value="P · 4,096점 선택 방식 변경" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="127" y="384" width="400" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-0" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-1" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="145" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-2" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="196" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-3" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="244" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-4" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="292" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-5" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="337" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-6" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="388" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-7" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="436" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-8" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-9" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="148" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-10" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="196" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-11" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="244" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-12" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="289" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-13" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-14" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="388" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-15" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="433" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-16" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-17" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="148" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-18" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="196" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-19" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="244" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-20" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="289" y="554" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-21" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-22" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="388" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-0-23" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="433" y="554" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="old-0" value="기존: 원본 모든 점에서 FPS 4,096개" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="78" y="644" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="down-0" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#2865A7;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="683" as="sourcePoint" />
+            <mxPoint x="95" y="724" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new-0" value="변경: 시드 42로 25% 후보 추림" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="78" y="728" width="440" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mid-0" value="후보 안에서 FPS 2,048개" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;" vertex="1" parent="1">
+          <mxGeometry x="78" y="768" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="note-0" value="남은 후보에서 무작위 2,048개 추가" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=16;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="78" y="813" width="440" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="card-1" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="595" y="365" width="490" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-1" value="" style="rounded=1;arcSize=8;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="615" y="384" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="num-1" value="2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="628" y="385" width="22" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="head-1" value="C · 1,024점 FPS 호출 제거" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="672" y="384" width="400" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-0" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="642" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-1" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="690" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-2" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="738" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-3" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="786" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-4" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="834" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-5" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="882" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-6" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="930" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-7" value="" style="ellipse;fillColor=#C17A2A;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="978" y="466" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-8" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="645" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-9" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="693" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-10" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="741" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-11" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="789" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-12" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="837" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-13" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="885" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-14" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="933" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-15" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="981" y="513" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-16" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="645" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-17" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="693" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-18" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="741" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-19" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="789" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-20" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="837" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-21" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="885" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-22" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="933" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-1-23" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="981" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="old-1" value="기존: 평가 시 원본 전체에서 새 FPS" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="623" y="644" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="down-1" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#C17A2A;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="683" as="sourcePoint" />
+            <mxPoint x="640" y="724" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new-1" value="변경: 특징용 4,096점 결과 재사용" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#C17A2A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="623" y="728" width="440" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mid-1" value="그중 앞 1,024점만 평활화 중심" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;" vertex="1" parent="1">
+          <mxGeometry x="623" y="768" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="note-1" value="P가 4,096점을 바꾸면 C의 입력도 바뀜" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=16;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="623" y="813" width="440" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="card-2" value="" style="rounded=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#C9D7E5;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="365" width="490" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="badge-2" value="" style="rounded=1;arcSize=8;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="384" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="num-2" value="3" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1173" y="385" width="22" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="head-2" value="K · FPS의 거리 갱신 생략" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1217" y="384" width="400" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-0" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-1" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1238" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-2" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1286" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-3" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1334" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-4" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-5" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-6" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1478" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-7" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1526" y="469" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-8" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1187" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-9" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1235" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-10" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1283" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-11" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1331" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-12" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1379" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-13" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1427" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-14" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1475" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-15" value="" style="ellipse;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1523" y="510" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-16" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-17" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1238" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-18" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1286" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-19" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1334" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-20" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1382" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-21" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-22" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1478" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="pts-2-23" value="" style="ellipse;fillColor=#8298AF;strokeColor=#8298AF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="1526" y="557" width="8" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="old-2" value="기존: 매 반복에 점별 거리 갱신" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1168" y="644" width="440" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="down-2" value="" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#2865A7;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1185" y="683" as="sourcePoint" />
+            <mxPoint x="1185" y="724" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="new-2" value="변경: 공간상 128점씩 묶어 관리" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1168" y="728" width="440" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="mid-2" value="다음 선택을 못 바꿀 묶음은 건너뜀" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#20344C;" vertex="1" parent="1">
+          <mxGeometry x="1168" y="768" width="440" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="note-2" value="같은 조건의 FPS 선택 인덱스 일치 검사함" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=16;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="1168" y="813" width="440" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="relation" value="" style="rounded=1;arcSize=15;fillColor=#FFFFFF;strokeColor=#C8D6E4;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="896" width="1580" height="146" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-head" value="조합해서 실행할 때의 관계" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=22;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="75" y="908" width="1500" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-one" value="P → 특징용 4,096점의 위치·순서가 달라질 수 있음 → C가 재사용하는 앞 1,024점도 달라짐" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;" vertex="1" parent="1">
+          <mxGeometry x="76" y="949" width="1510" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="relation-two" value="C 켬 → 평활화 FPS 호출 없음 → K는 그 호출에 적용할 자리가 없음 (특징용 FPS에는 계속 적용 가능)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#C17A2A;" vertex="1" parent="1">
+          <mxGeometry x="76" y="984" width="1510" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="footer" value="P·C는 중심점 분포를 바꿀 수 있음. K는 같은 FPS 조건에서 불필요한 갱신만 줄이는 실험임." style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1061" width="1580" height="35" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
