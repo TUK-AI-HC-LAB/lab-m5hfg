@@ -1,0 +1,20 @@
+{
+  "category": "screen",
+  "wall_s": 405.9312683929993,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.549167,
+      "point_auroc": 0.490986,
+      "image_aupr": 0.932885,
+      "point_aupr": 0.014592
+    },
+    "nn": {
+      "image_auroc": 0.601667,
+      "point_auroc": 0.499759,
+      "image_aupr": 0.933423,
+      "point_aupr": 0.014851
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/screen_2026_12_11__16_26_19",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/screen.stdout.log"
+}

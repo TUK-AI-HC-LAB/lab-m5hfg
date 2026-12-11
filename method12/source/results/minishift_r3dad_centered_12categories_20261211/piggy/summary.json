@@ -1,0 +1,20 @@
+{
+  "category": "piggy",
+  "wall_s": 412.2583280020003,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.475833,
+      "point_auroc": 0.474979,
+      "image_aupr": 0.922909,
+      "point_aupr": 0.005037
+    },
+    "nn": {
+      "image_auroc": 0.453333,
+      "point_auroc": 0.441599,
+      "image_aupr": 0.927086,
+      "point_aupr": 0.004777
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/piggy_2026_12_11__16_12_44",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/piggy.stdout.log"
+}

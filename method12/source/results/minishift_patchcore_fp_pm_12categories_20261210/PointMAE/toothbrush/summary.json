@@ -1,0 +1,38 @@
+{
+  "method": "PatchCore-PointMAE Real3D-AD upstream port",
+  "category": "toothbrush",
+  "points": 8192,
+  "groups": 1024,
+  "group_size": 128,
+  "seed": 42,
+  "train_count": 100,
+  "test_count": 130,
+  "memory_size": 10000,
+  "checkpoint": "/home/test/models/pointmae_pretrain.pth",
+  "checkpoint_sha256": "27ded932bb0a2625d5a8eb006df199b2578598c774aee6d86b985300b6a5fd20",
+  "sampling": "same MiniShift8K seeded random indices as FPFH port",
+  "registration": "upstream Real3D-AD RANSAC",
+  "coreset": "upstream approximate-greedy",
+  "nn": "upstream FaissNN CPU, k=5",
+  "interpolation": "upstream fill_missing_values k=1",
+  "upstream": "https://github.com/M-3LAB/Real3D-AD/tree/9a9cd04d39e32ba83c2d5f89e01c57cba2b663c7",
+  "caveat": "Group count adjusted for 8k input; not a bitwise Simple3D Table 2 reproduction",
+  "fit_s": 42.21168685299972,
+  "image_auroc": 0.49666666666666665,
+  "point_auroc": 0.6158383642287695,
+  "mean_inference_ms": 525.0843508000273,
+  "by_level": {
+    "easy": {
+      "image_auroc": 0.5275,
+      "point_auroc": 0.6207156891133639
+    },
+    "medium": {
+      "image_auroc": 0.5225,
+      "point_auroc": 0.5941959940390216
+    },
+    "hard": {
+      "image_auroc": 0.43999999999999995,
+      "point_auroc": 0.6219311413998326
+    }
+  }
+}

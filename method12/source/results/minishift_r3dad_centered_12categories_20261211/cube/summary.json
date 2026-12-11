@@ -1,0 +1,20 @@
+{
+  "category": "cube",
+  "wall_s": 449.15553704299987,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.56,
+      "point_auroc": 0.519492,
+      "image_aupr": 0.934313,
+      "point_aupr": 0.004782
+    },
+    "nn": {
+      "image_auroc": 0.626667,
+      "point_auroc": 0.533784,
+      "image_aupr": 0.938796,
+      "point_aupr": 0.00491
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/cube_2026_12_11__15_44_42",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/cube.stdout.log"
+}

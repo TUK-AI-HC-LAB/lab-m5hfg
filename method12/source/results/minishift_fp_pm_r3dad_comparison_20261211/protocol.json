@@ -1,0 +1,29 @@
+{
+  "dataset": "MiniShift",
+  "categories": [
+    "button_cell",
+    "capsule",
+    "cube",
+    "flat_pad",
+    "light",
+    "nut",
+    "piggy",
+    "plastic_cylinder",
+    "screen",
+    "screw",
+    "spring_pad",
+    "toothbrush"
+  ],
+  "points_per_sample": 8192,
+  "seed": 42,
+  "matched_sample_indices": true,
+  "full_cloud_centering": true,
+  "glfm": "excluded by user request",
+  "category_mean_not_pooled_auc": true,
+  "local_method_ports_not_exact_paper_reproduction": true,
+  "timing_caveat": "PatchCore predict-only vs R3D-AD decode+both scorer evaluation; no direct speed ranking",
+  "upstream_patchcore": "https://github.com/M-3LAB/Real3D-AD/tree/9a9cd04d39e32ba83c2d5f89e01c57cba2b663c7",
+  "upstream_r3dad": "https://github.com/zhouzheyuan/r3d-ad/tree/7b1d989f9f8ce55b67bb9aecf4eefd8c221c3fa7",
+  "paper": "https://arxiv.org/html/2507.07435",
+  "script_sha256": "dd6180833cec0d8e31926d3182c2e86e7c50728960df04333da76732369635d2"
+}

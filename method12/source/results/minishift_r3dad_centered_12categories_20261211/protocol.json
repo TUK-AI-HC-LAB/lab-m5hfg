@@ -1,0 +1,29 @@
+{
+  "method": "R3D-AD public-code MiniShift port",
+  "categories": [
+    "toothbrush",
+    "button_cell",
+    "capsule",
+    "cube",
+    "flat_pad",
+    "light",
+    "nut",
+    "piggy",
+    "plastic_cylinder",
+    "screen",
+    "screw",
+    "spring_pad"
+  ],
+  "points": 8192,
+  "sampling": "seeded uniform random",
+  "seed": 42,
+  "full_cloud_centering": true,
+  "normal_augmentations": 2048,
+  "iterations": 40000,
+  "validation_frequency": 40000,
+  "train_batch_size": 2,
+  "scale_mode": "shape_unit",
+  "caveat": "This does not establish exact Simple3D Table 2 R3D-AD protocol equivalence",
+  "upstream": "https://github.com/zhouzheyuan/r3d-ad/tree/7b1d989f9f8ce55b67bb9aecf4eefd8c221c3fa7",
+  "adapter_sha256": "20686f866191b85de7b02c64d5cb9dec50812674aa3670701757b9834fb1b7df"
+}

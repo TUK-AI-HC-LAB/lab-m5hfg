@@ -1,0 +1,20 @@
+{
+  "category": "capsule",
+  "wall_s": 433.5589764629999,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.8325,
+      "point_auroc": 0.477637,
+      "image_aupr": 0.980366,
+      "point_aupr": 0.005853
+    },
+    "nn": {
+      "image_auroc": 0.835,
+      "point_auroc": 0.476765,
+      "image_aupr": 0.981565,
+      "point_aupr": 0.005821
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/capsule_2026_12_11__15_37_28",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/capsule.stdout.log"
+}

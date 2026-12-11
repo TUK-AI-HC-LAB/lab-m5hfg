@@ -1,0 +1,35 @@
+{
+  "method": "PatchCore-FPFH Real3D-AD upstream port",
+  "category": "nut",
+  "points": 8192,
+  "seed": 42,
+  "train_count": 108,
+  "test_count": 130,
+  "memory_size": 10000,
+  "template": "/home/test/data/MiniShift/nut/train/good/0.txt",
+  "sampling": "seeded uniform random 8192 points after whole-cloud mean centering",
+  "registration": "upstream Real3D-AD RANSAC",
+  "fpfh": "upstream Open3D radius 1.0/2.5; 30/100 NN",
+  "coreset": "upstream approximate-greedy, 10 starting points",
+  "nn": "upstream FaissNN CPU, k=5",
+  "upstream": "https://github.com/M-3LAB/Real3D-AD/tree/9a9cd04d39e32ba83c2d5f89e01c57cba2b663c7",
+  "caveat": "MiniShift 8k sampling and all baseline parameters are not specified by Simple3D paper",
+  "fit_s": 69.411460552,
+  "image_auroc": 0.5816666666666667,
+  "point_auroc": 0.5649682006662663,
+  "mean_inference_ms": 171.325502769229,
+  "by_level": {
+    "easy": {
+      "image_auroc": 0.61,
+      "point_auroc": 0.6729431682208418
+    },
+    "medium": {
+      "image_auroc": 0.5499999999999999,
+      "point_auroc": 0.553671057210009
+    },
+    "hard": {
+      "image_auroc": 0.5850000000000001,
+      "point_auroc": 0.4717614585071578
+    }
+  }
+}

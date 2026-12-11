@@ -1,0 +1,20 @@
+{
+  "category": "screw",
+  "wall_s": 406.198749487,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.854167,
+      "point_auroc": 0.507833,
+      "image_aupr": 0.970714,
+      "point_aupr": 0.005604
+    },
+    "nn": {
+      "image_auroc": 0.854167,
+      "point_auroc": 0.504913,
+      "image_aupr": 0.96776,
+      "point_aupr": 0.005589
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/screw_2026_12_11__16_33_05",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/screw.stdout.log"
+}

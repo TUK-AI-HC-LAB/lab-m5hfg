@@ -1,0 +1,38 @@
+{
+  "method": "PatchCore-PointMAE Real3D-AD upstream port",
+  "category": "spring_pad",
+  "points": 8192,
+  "groups": 1024,
+  "group_size": 128,
+  "seed": 42,
+  "train_count": 76,
+  "test_count": 130,
+  "memory_size": 10000,
+  "checkpoint": "/home/test/models/pointmae_pretrain.pth",
+  "checkpoint_sha256": "27ded932bb0a2625d5a8eb006df199b2578598c774aee6d86b985300b6a5fd20",
+  "sampling": "same MiniShift8K seeded random indices as FPFH port",
+  "registration": "upstream Real3D-AD RANSAC",
+  "coreset": "upstream approximate-greedy",
+  "nn": "upstream FaissNN CPU, k=5",
+  "interpolation": "upstream fill_missing_values k=1",
+  "upstream": "https://github.com/M-3LAB/Real3D-AD/tree/9a9cd04d39e32ba83c2d5f89e01c57cba2b663c7",
+  "caveat": "Group count adjusted for 8k input; not a bitwise Simple3D Table 2 reproduction",
+  "fit_s": 26.094788585999595,
+  "image_auroc": 0.5575000000000001,
+  "point_auroc": 0.5671982409343143,
+  "mean_inference_ms": 449.42070478459755,
+  "by_level": {
+    "easy": {
+      "image_auroc": 0.57,
+      "point_auroc": 0.6680224749135735
+    },
+    "medium": {
+      "image_auroc": 0.545,
+      "point_auroc": 0.5768246852886647
+    },
+    "hard": {
+      "image_auroc": 0.5575,
+      "point_auroc": 0.4509424420210223
+    }
+  }
+}

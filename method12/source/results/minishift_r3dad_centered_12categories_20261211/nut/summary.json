@@ -1,0 +1,20 @@
+{
+  "category": "nut",
+  "wall_s": 412.29856317999975,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.9,
+      "point_auroc": 0.519662,
+      "image_aupr": 0.989244,
+      "point_aupr": 0.005143
+    },
+    "nn": {
+      "image_auroc": 0.854167,
+      "point_auroc": 0.504164,
+      "image_aupr": 0.982289,
+      "point_aupr": 0.004977
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/nut_2026_12_11__16_05_52",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/nut.stdout.log"
+}

@@ -1,0 +1,35 @@
+{
+  "method": "PatchCore-FPFH Real3D-AD upstream port",
+  "category": "button_cell",
+  "points": 8192,
+  "seed": 42,
+  "train_count": 80,
+  "test_count": 130,
+  "memory_size": 10000,
+  "template": "/home/test/data/MiniShift/button_cell/train/good/0.txt",
+  "sampling": "seeded uniform random 8192 points after whole-cloud mean centering",
+  "registration": "upstream Real3D-AD RANSAC",
+  "fpfh": "upstream Open3D radius 1.0/2.5; 30/100 NN",
+  "coreset": "upstream approximate-greedy, 10 starting points",
+  "nn": "upstream FaissNN CPU, k=5",
+  "upstream": "https://github.com/M-3LAB/Real3D-AD/tree/9a9cd04d39e32ba83c2d5f89e01c57cba2b663c7",
+  "caveat": "MiniShift 8k sampling and all baseline parameters are not specified by Simple3D paper",
+  "fit_s": 53.237684548,
+  "image_auroc": 0.7,
+  "point_auroc": 0.699608813864116,
+  "mean_inference_ms": 168.789627084615,
+  "by_level": {
+    "easy": {
+      "image_auroc": 0.7374999999999999,
+      "point_auroc": 0.8723113890541386
+    },
+    "medium": {
+      "image_auroc": 0.735,
+      "point_auroc": 0.7139616174821976
+    },
+    "hard": {
+      "image_auroc": 0.6275,
+      "point_auroc": 0.5459579893183759
+    }
+  }
+}

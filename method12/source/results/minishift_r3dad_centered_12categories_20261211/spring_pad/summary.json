@@ -1,0 +1,20 @@
+{
+  "category": "spring_pad",
+  "wall_s": 407.60231769300026,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.885833,
+      "point_auroc": 0.436091,
+      "image_aupr": 0.986785,
+      "point_aupr": 0.007074
+    },
+    "nn": {
+      "image_auroc": 0.865,
+      "point_auroc": 0.40845,
+      "image_aupr": 0.983367,
+      "point_aupr": 0.006609
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/spring_pad_2026_12_11__16_39_51",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/spring_pad.stdout.log"
+}

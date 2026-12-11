@@ -1,0 +1,20 @@
+{
+  "category": "plastic_cylinder",
+  "wall_s": 402.41877782500023,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.680833,
+      "point_auroc": 0.481279,
+      "image_aupr": 0.952859,
+      "point_aupr": 0.005245
+    },
+    "nn": {
+      "image_auroc": 0.680833,
+      "point_auroc": 0.467839,
+      "image_aupr": 0.942792,
+      "point_aupr": 0.005107
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/plastic_cylinder_2026_12_11__16_19_36",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/plastic_cylinder.stdout.log"
+}

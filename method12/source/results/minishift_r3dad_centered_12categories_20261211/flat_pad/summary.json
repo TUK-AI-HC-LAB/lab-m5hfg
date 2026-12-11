@@ -1,0 +1,20 @@
+{
+  "category": "flat_pad",
+  "wall_s": 408.39693796400024,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 1.0,
+      "point_auroc": 0.490302,
+      "image_aupr": 1.0,
+      "point_aupr": 0.010816
+    },
+    "nn": {
+      "image_auroc": 1.0,
+      "point_auroc": 0.473984,
+      "image_aupr": 1.0,
+      "point_aupr": 0.010523
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/flat_pad_2026_12_11__15_52_11",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/flat_pad.stdout.log"
+}

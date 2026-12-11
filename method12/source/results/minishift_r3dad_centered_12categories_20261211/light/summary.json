@@ -1,0 +1,20 @@
+{
+  "category": "light",
+  "wall_s": 412.1538549040001,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.521667,
+      "point_auroc": 0.536463,
+      "image_aupr": 0.918109,
+      "point_aupr": 0.005962
+    },
+    "nn": {
+      "image_auroc": 0.468333,
+      "point_auroc": 0.551059,
+      "image_aupr": 0.898789,
+      "point_aupr": 0.006216
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/light_2026_12_11__15_58_59",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/light.stdout.log"
+}

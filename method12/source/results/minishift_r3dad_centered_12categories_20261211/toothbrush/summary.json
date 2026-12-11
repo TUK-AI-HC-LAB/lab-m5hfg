@@ -1,0 +1,20 @@
+{
+  "category": "toothbrush",
+  "wall_s": 483.453016928,
+  "metrics": {
+    "cdist": {
+      "image_auroc": 0.570833,
+      "point_auroc": 0.392897,
+      "image_aupr": 0.941812,
+      "point_aupr": 0.029427
+    },
+    "nn": {
+      "image_auroc": 0.461667,
+      "point_auroc": 0.377696,
+      "image_aupr": 0.92792,
+      "point_aupr": 0.029011
+    }
+  },
+  "checkpoint_dir": "/home/test/r3d-minishift-centered-12categories-20261211/toothbrush_2026_12_11__15_21_57",
+  "stdout_log": "/home/test/r3d-minishift-centered-12categories-20261211/toothbrush.stdout.log"
+}

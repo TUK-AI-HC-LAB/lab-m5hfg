@@ -1,0 +1,30 @@
+{
+  "data": "/home/test/data/MiniShift",
+  "categories": [
+    "button_cell",
+    "capsule",
+    "cube",
+    "flat_pad",
+    "light",
+    "nut",
+    "piggy",
+    "plastic_cylinder",
+    "screen",
+    "screw",
+    "spring_pad",
+    "toothbrush"
+  ],
+  "methods": [
+    "FPFH",
+    "PointMAE"
+  ],
+  "points": 8192,
+  "seed": 42,
+  "memory_size": 10000,
+  "jobs": 24,
+  "note": "Real3D-AD public-component ports, not exact Table 2 reproduction",
+  "source_sha256": {
+    "run_minishift_patchcore_adapter.py": "78cff20e3c4715bd4ff338a9654a08fa1dec3aab204a05de35cc2d3b77c08c38",
+    "run_minishift_patchcore_pm_adapter.py": "f3470af04400f5938581167bed189e24dbaf91daafe0ceb1742799cb020c8600"
+  }
+}
