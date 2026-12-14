@@ -1,10 +1,11 @@
-"""Editable draw.io draft: MiniShift paper accuracy vs local capsule experiment.
+"""Editable draw.io: local MiniShift 3-method accuracy vs local capsule experiment.
 
 The two scopes are deliberately separated; no cross-method speed is inferred.
 """
 
 from __future__ import annotations
 
+import csv
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -19,13 +20,16 @@ from generate_simple3d_optimization_map import (
 W, H = 1800, 1260
 PNG = OUT / "Simple3D_MiniShift_comparison_draft.png"
 DRAWIO = OUT / "Simple3D_MiniShift_comparison_draft.drawio"
-PAPER = [
-    ("PatchCore-FP", 65.1, 53.7),
-    ("PatchCore-PM", 55.9, 54.1),
-    ("R3D-AD", 53.6, 49.8),
-    ("GLFM", 55.8, 58.7),
-    ("Simple3D", 68.6, 66.2),
-]
+RESULT_CSV = Path(__file__).resolve().parent / "results/minishift_fp_pm_r3dad_comparison_20261211/overall_comparison.csv"
+
+
+def local_accuracy() -> list[tuple[str, float, float]]:
+    with RESULT_CSV.open(newline="", encoding="utf-8") as stream:
+        rows = {row["method"]: row for row in csv.DictReader(stream)}
+    names = ("PatchCore-FP", "PatchCore-PM", "R3D-AD (cdist)")
+    assert set(rows) == set(names) and all(int(rows[name]["categories"]) == 12 for name in names)
+    return [(name, float(rows[name]["image_auroc_pct"]), float(rows[name]["point_auroc_pct"]))
+            for name in names]
 
 
 def connector(d: ImageDraw.ImageDraw, root: ET.Element, id_: str,
@@ -55,13 +59,13 @@ def main() -> None:
     ET.SubElement(root, "mxCell", {"id": "0"})
     ET.SubElement(root, "mxCell", {"id": "1", "parent": "0"})
 
-    label(d, root, "title", "MiniShift: 기존 방법 정확도와 우리 최적화 속도·정확도", 50, 28, 1700, 40, INK, True)
-    label(d, root, "subtitle", "같은 데이터셋이지만 위는 논문 12범주 전체, 아래는 로컬 capsule 한 범주 · 서로 직접 수치 비교하지 않음",
+    label(d, root, "title", "MiniShift: 로컬 기존 방법 정확도와 Simple3D 최적화", 50, 28, 1700, 40, INK, True)
+    label(d, root, "subtitle", "위: 로컬 12범주·8,192점 포트 · 아래: 로컬 capsule 한 범주·50만 점 · 서로 직접 수치 비교하지 않음",
           50, 88, 1690, 21, MUTED)
 
-    # Paper panel: paired editable bars for the two AUROC metrics.
+    # Local 12-category ports: paired editable bars for the two AUROC metrics.
     box(d, root, "paper-panel", 50, 150, 1160, 680, WHITE, "#C8D6E4", 18)
-    label(d, root, "paper-head", "① 논문 Table 2 · MiniShift 12범주 전체(ALL)",
+    label(d, root, "paper-head", "① 이 PC의 PatchCore-FP·PM·R3D-AD · 12범주 평균",
           80, 171, 1090, 27, INK, True)
     box(d, root, "legend-o", 83, 230, 32, 22, FPS, FPS, 4)
     label(d, root, "legend-o-text", "물체 AUROC (%)", 125, 228, 240, 18, INK)
@@ -70,32 +74,33 @@ def main() -> None:
     label(d, root, "scale", "막대 길이: 0~100%", 886, 231, 270, 17, MUTED)
 
     bar_x, scale = 335, 8.7
-    for i, (name, object_auc, point_auc) in enumerate(PAPER):
-        y = 291 + i*101
-        if name == "Simple3D":
-            box(d, root, f"row-highlight-{i}", 72, y-9, 1115, 91, FPFH_LIGHT, FPFH, 8)
-        label(d, root, f"method-{i}", name, 85, y+21, 240, 20, INK, name=="Simple3D")
+    for i, (name, object_auc, point_auc) in enumerate(local_accuracy()):
+        y = 312 + i*150
+        label(d, root, f"method-{i}", name, 85, y+21, 240, 20, INK, True)
         for metric, value, color, offset in (
             ("object", object_auc, FPS, 0), ("point", point_auc, FPFH, 38)):
             width = round(value*scale)
             box(d, root, f"bar-{metric}-{i}", bar_x, y+offset,
                 width, 24, color, color, 4)
-            label(d, root, f"value-{metric}-{i}", f"{value:.1f}",
+            label(d, root, f"value-{metric}-{i}", f"{value:.2f}",
                   bar_x+width+13, y+offset-2, 90, 18, color, True)
 
-    # What is (and is not) known about speed in the same paper.
+    label(d, root, "paper-caveat", "GLFM은 제외 · Simple3D의 동일 8,192점·12범주 로컬 값은 없음",
+          82, 770, 1080, 17, MUTED)
+
+    # Timing scopes of the three local ports differ.
     box(d, root, "speed-panel", 1240, 150, 510, 680, WHITE, "#D4CFB7", 18)
-    label(d, root, "speed-head", "② 기존 방법의 속도는?", 1271, 172, 445, 27, INK, True)
+    label(d, root, "speed-head", "② 로컬 속도는 직접 비교 가능?", 1271, 172, 445, 27, INK, True)
     box(d, root, "speed-missing", 1282, 271, 425, 136, ORANGE_LIGHT, ORANGE, 16)
     label(d, root, "speed-dash", "—", 1451, 286, 100, 52, ORANGE, True)
-    label(d, root, "speed-missing-text", "MiniShift 동일 조건 측정값 미보고", 1303, 355, 391, 18, INK, True)
-    label(d, root, "speed-note-1", "20 FPS 이상: Anomaly-ShapeNet 기준", 1280, 461, 445, 20, ORANGE, True)
-    label(d, root, "speed-note-2", "다른 방법에 그대로 대입할 수 없음", 1280, 509, 445, 18, MUTED)
-    label(d, root, "speed-note-3", "동일 입력 점 수 · 장치 · 측정 범위가", 1280, 604, 445, 18, MUTED)
-    label(d, root, "speed-note-4", "확인돼야 속도 순위를 매길 수 있음", 1280, 640, 445, 18, MUTED)
+    label(d, root, "speed-missing-text", "측정 범위가 달라 순위화 불가", 1303, 355, 391, 18, INK, True)
+    label(d, root, "speed-note-1", "FP·PM: predict만 측정", 1280, 461, 445, 20, ORANGE, True)
+    label(d, root, "speed-note-2", "R3D-AD: 복원과 두 점수 평가 포함", 1280, 509, 445, 18, MUTED)
+    label(d, root, "speed-note-3", "세 방법과 Simple3D의 입력 점 수도", 1280, 604, 445, 18, MUTED)
+    label(d, root, "speed-note-4", "같지 않아 속도를 직접 비교할 수 없음", 1280, 640, 445, 18, MUTED)
 
-    # Distinct local experiment; no connecting performance arrow from the paper panel.
-    label(d, root, "scope-break", "비교 범위가 바뀜 ↓  논문 전체 범주 ≠ 로컬 capsule 한 범주",
+    # Distinct local experiment; no connecting performance arrow from the 12-category panel.
+    label(d, root, "scope-break", "비교 범위가 바뀜 ↓  로컬 12범주·8,192점 ≠ 로컬 capsule 한 범주·50만 점",
           51, 841, 1650, 19, MUTED)
     box(d, root, "local-panel", 50, 883, 1700, 291, WHITE, "#C8D6E4", 18)
     label(d, root, "local-head", "③ 로컬 MiniShift capsule · 같은 데이터·장치에서 Simple3D 기준선과 수정본 비교",
@@ -115,7 +120,7 @@ def main() -> None:
               x+19, 1084, 625, 17, INK)
     connector(d, root, "local-arrow", 762, 1040, 1014, LINE)
     label(d, root, "speed-delta", "추론 -56.7%", 816, 1000, 195, 18, FPFH, True)
-    label(d, root, "footer", "초안 · 논문 정확도와 로컬 속도는 서로 다른 표본/설정 · 로컬 각 조건 1회 실행 · 기존 방법 대비 속도 우위는 아직 미검증",
+    label(d, root, "footer", "위 3방법은 로컬 포트 12범주 · 아래 Simple3D는 capsule 단일 실행 · 서로 프로토콜이 달라 정확도·속도 우위 주장 불가",
           50, 1202, 1710, 18, MUTED)
 
     im.save(PNG)

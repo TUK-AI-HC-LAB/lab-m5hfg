@@ -5,16 +5,16 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="title" value="MiniShift: 기존 방법 정확도와 우리 최적화 속도·정확도" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=40;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="title" value="MiniShift: 로컬 기존 방법 정확도와 Simple3D 최적화" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=40;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="50" y="25" width="1700" height="57" as="geometry" />
         </mxCell>
-        <mxCell id="subtitle" value="같은 데이터셋이지만 위는 논문 12범주 전체, 아래는 로컬 capsule 한 범주 · 서로 직접 수치 비교하지 않음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=21;fontColor=#526A83;" vertex="1" parent="1">
+        <mxCell id="subtitle" value="위: 로컬 12범주·8,192점 포트 · 아래: 로컬 capsule 한 범주·50만 점 · 서로 직접 수치 비교하지 않음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=21;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="50" y="85" width="1690" height="38" as="geometry" />
         </mxCell>
         <mxCell id="paper-panel" value="" style="rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#C8D6E4;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry x="50" y="150" width="1160" height="680" as="geometry" />
         </mxCell>
-        <mxCell id="paper-head" value="① 논문 Table 2 · MiniShift 12범주 전체(ALL)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=27;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="paper-head" value="① 이 PC의 PatchCore-FP·PM·R3D-AD · 12범주 평균" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=27;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="80" y="168" width="1090" height="44" as="geometry" />
         </mxCell>
         <mxCell id="legend-o" value="" style="rounded=1;arcSize=4;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
@@ -32,88 +32,58 @@
         <mxCell id="scale" value="막대 길이: 0~100%" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="886" y="228" width="270" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="method-0" value="PatchCore-FP" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;" vertex="1" parent="1">
-          <mxGeometry x="85" y="309" width="240" height="37" as="geometry" />
+        <mxCell id="method-0" value="PatchCore-FP" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="330" width="240" height="37" as="geometry" />
         </mxCell>
         <mxCell id="bar-object-0" value="" style="rounded=1;arcSize=4;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="291" width="566" height="24" as="geometry" />
+          <mxGeometry x="335" y="312" width="463" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="value-object-0" value="65.1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="914" y="286" width="90" height="35" as="geometry" />
+        <mxCell id="value-object-0" value="53.22" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="811" y="307" width="90" height="35" as="geometry" />
         </mxCell>
         <mxCell id="bar-point-0" value="" style="rounded=1;arcSize=4;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="329" width="467" height="24" as="geometry" />
+          <mxGeometry x="335" y="350" width="531" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="value-point-0" value="53.7" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="815" y="324" width="90" height="35" as="geometry" />
+        <mxCell id="value-point-0" value="61.00" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="879" y="345" width="90" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="method-1" value="PatchCore-PM" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;" vertex="1" parent="1">
-          <mxGeometry x="85" y="410" width="240" height="37" as="geometry" />
+        <mxCell id="method-1" value="PatchCore-PM" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="480" width="240" height="37" as="geometry" />
         </mxCell>
         <mxCell id="bar-object-1" value="" style="rounded=1;arcSize=4;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="392" width="486" height="24" as="geometry" />
+          <mxGeometry x="335" y="462" width="473" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="value-object-1" value="55.9" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="834" y="387" width="90" height="35" as="geometry" />
+        <mxCell id="value-object-1" value="54.40" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="821" y="457" width="90" height="35" as="geometry" />
         </mxCell>
         <mxCell id="bar-point-1" value="" style="rounded=1;arcSize=4;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="430" width="471" height="24" as="geometry" />
+          <mxGeometry x="335" y="500" width="522" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="value-point-1" value="54.1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="819" y="425" width="90" height="35" as="geometry" />
+        <mxCell id="value-point-1" value="59.94" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="870" y="495" width="90" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="method-2" value="R3D-AD" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;" vertex="1" parent="1">
-          <mxGeometry x="85" y="511" width="240" height="37" as="geometry" />
+        <mxCell id="method-2" value="R3D-AD (cdist)" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="630" width="240" height="37" as="geometry" />
         </mxCell>
         <mxCell id="bar-object-2" value="" style="rounded=1;arcSize=4;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="493" width="466" height="24" as="geometry" />
+          <mxGeometry x="335" y="612" width="640" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="value-object-2" value="53.6" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="814" y="488" width="90" height="35" as="geometry" />
+        <mxCell id="value-object-2" value="73.58" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="988" y="607" width="90" height="35" as="geometry" />
         </mxCell>
         <mxCell id="bar-point-2" value="" style="rounded=1;arcSize=4;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="531" width="433" height="24" as="geometry" />
+          <mxGeometry x="335" y="650" width="431" height="24" as="geometry" />
         </mxCell>
-        <mxCell id="value-point-2" value="49.8" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="781" y="526" width="90" height="35" as="geometry" />
+        <mxCell id="value-point-2" value="49.54" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="779" y="645" width="90" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="method-3" value="GLFM" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;" vertex="1" parent="1">
-          <mxGeometry x="85" y="612" width="240" height="37" as="geometry" />
-        </mxCell>
-        <mxCell id="bar-object-3" value="" style="rounded=1;arcSize=4;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="594" width="485" height="24" as="geometry" />
-        </mxCell>
-        <mxCell id="value-object-3" value="55.8" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="833" y="589" width="90" height="35" as="geometry" />
-        </mxCell>
-        <mxCell id="bar-point-3" value="" style="rounded=1;arcSize=4;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="632" width="511" height="24" as="geometry" />
-        </mxCell>
-        <mxCell id="value-point-3" value="58.7" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="859" y="627" width="90" height="35" as="geometry" />
-        </mxCell>
-        <mxCell id="row-highlight-4" value="" style="rounded=1;arcSize=8;fillColor=#DEF3ED;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="72" y="686" width="1115" height="91" as="geometry" />
-        </mxCell>
-        <mxCell id="method-4" value="Simple3D" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="85" y="713" width="240" height="37" as="geometry" />
-        </mxCell>
-        <mxCell id="bar-object-4" value="" style="rounded=1;arcSize=4;fillColor=#2865A7;strokeColor=#2865A7;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="695" width="597" height="24" as="geometry" />
-        </mxCell>
-        <mxCell id="value-object-4" value="68.6" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#2865A7;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="945" y="690" width="90" height="35" as="geometry" />
-        </mxCell>
-        <mxCell id="bar-point-4" value="" style="rounded=1;arcSize=4;fillColor=#348579;strokeColor=#348579;strokeWidth=1;" vertex="1" parent="1">
-          <mxGeometry x="335" y="733" width="576" height="24" as="geometry" />
-        </mxCell>
-        <mxCell id="value-point-4" value="66.2" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
-          <mxGeometry x="924" y="728" width="90" height="35" as="geometry" />
+        <mxCell id="paper-caveat" value="GLFM은 제외 · Simple3D의 동일 8,192점·12범주 로컬 값은 없음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=17;fontColor=#526A83;" vertex="1" parent="1">
+          <mxGeometry x="82" y="767" width="1080" height="34" as="geometry" />
         </mxCell>
         <mxCell id="speed-panel" value="" style="rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#D4CFB7;strokeWidth=1;" vertex="1" parent="1">
           <mxGeometry x="1240" y="150" width="510" height="680" as="geometry" />
         </mxCell>
-        <mxCell id="speed-head" value="② 기존 방법의 속도는?" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=27;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="speed-head" value="② 로컬 속도는 직접 비교 가능?" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=27;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1271" y="169" width="445" height="44" as="geometry" />
         </mxCell>
         <mxCell id="speed-missing" value="" style="rounded=1;arcSize=16;fillColor=#FFF0DC;strokeColor=#C17A2A;strokeWidth=1;" vertex="1" parent="1">
@@ -122,22 +92,22 @@
         <mxCell id="speed-dash" value="—" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=52;fontColor=#C17A2A;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1451" y="283" width="100" height="69" as="geometry" />
         </mxCell>
-        <mxCell id="speed-missing-text" value="MiniShift 동일 조건 측정값 미보고" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="speed-missing-text" value="측정 범위가 달라 순위화 불가" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#20344C;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1303" y="352" width="391" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="speed-note-1" value="20 FPS 이상: Anomaly-ShapeNet 기준" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#C17A2A;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="speed-note-1" value="FP·PM: predict만 측정" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=20;fontColor=#C17A2A;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="1280" y="458" width="445" height="37" as="geometry" />
         </mxCell>
-        <mxCell id="speed-note-2" value="다른 방법에 그대로 대입할 수 없음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+        <mxCell id="speed-note-2" value="R3D-AD: 복원과 두 점수 평가 포함" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="1280" y="506" width="445" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="speed-note-3" value="동일 입력 점 수 · 장치 · 측정 범위가" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+        <mxCell id="speed-note-3" value="세 방법과 Simple3D의 입력 점 수도" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="1280" y="601" width="445" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="speed-note-4" value="확인돼야 속도 순위를 매길 수 있음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+        <mxCell id="speed-note-4" value="같지 않아 속도를 직접 비교할 수 없음" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="1280" y="637" width="445" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="scope-break" value="비교 범위가 바뀜 ↓  논문 전체 범주 ≠ 로컬 capsule 한 범주" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#526A83;" vertex="1" parent="1">
+        <mxCell id="scope-break" value="비교 범위가 바뀜 ↓  로컬 12범주·8,192점 ≠ 로컬 capsule 한 범주·50만 점" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=19;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="51" y="838" width="1650" height="36" as="geometry" />
         </mxCell>
         <mxCell id="local-panel" value="" style="rounded=1;arcSize=18;fillColor=#FFFFFF;strokeColor=#C8D6E4;strokeWidth=1;" vertex="1" parent="1">
@@ -185,7 +155,7 @@
         <mxCell id="speed-delta" value="추론 -56.7%" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#348579;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="816" y="997" width="195" height="35" as="geometry" />
         </mxCell>
-        <mxCell id="footer" value="초안 · 논문 정확도와 로컬 속도는 서로 다른 표본/설정 · 로컬 각 조건 1회 실행 · 기존 방법 대비 속도 우위는 아직 미검증" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
+        <mxCell id="footer" value="위 3방법은 로컬 포트 12범주 · 아래 Simple3D는 capsule 단일 실행 · 서로 프로토콜이 달라 정확도·속도 우위 주장 불가" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontSize=18;fontColor=#526A83;" vertex="1" parent="1">
           <mxGeometry x="50" y="1199" width="1710" height="35" as="geometry" />
         </mxCell>
       </root>
