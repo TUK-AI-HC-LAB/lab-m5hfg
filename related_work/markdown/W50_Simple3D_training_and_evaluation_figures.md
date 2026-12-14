@@ -85,23 +85,23 @@
 
 ### 6.1 비교 범위
 
-- **정확도:** 위쪽은 [Simple3D 논문 Table 2](https://arxiv.org/html/2507.07435)의 MiniShift **12범주 전체(ALL)** 결과이고, 아래쪽은 우리 로컬 **`capsule` 한 범주** 결과임. 서로 범위가 달라 두 표의 수치를 직접 빼거나 평균내지 않음.
+- **정확도:** 위쪽은 이 PC에서 실행한 PatchCore-FP·PM·R3D-AD의 MiniShift **12범주 평균(샘플당 8,192점)**이고, 아래쪽은 Simple3D의 로컬 **`capsule` 한 범주(원본 약 50만 점)** 결과임. 서로 범위와 입력 점 수가 달라 수치를 직접 비교하지 않음.
 - **지표:** 물체 AUROC는 물체가 이상인지, 포인트 AUROC는 어느 위치가 이상인지 구분하는 성능이며 둘 다 높을수록 좋음.
-- **속도:** 논문은 MiniShift에서 기존 방법별 동일 조건 추론 시간을 보고하지 않음. 논문의 `20 FPS 이상`도 [Anomaly-ShapeNet의 4k 집계점 속도 분석](https://arxiv.org/html/2507.07435) 결과이므로 이 비교에 대입하지 않음.
+- **속도:** 로컬 세 방법의 측정 범위도 서로 달라 동일 조건 추론 시간으로 비교하지 않음. 논문의 `20 FPS 이상`은 [Anomaly-ShapeNet의 4k 집계점 속도 분석](https://arxiv.org/html/2507.07435) 결과이므로 이 비교에 대입하지 않음.
 
-### 6.2 논문의 MiniShift 12범주 전체 정확도
+### 6.2 이 PC에서 측정한 MiniShift 12범주 평균 정확도
 
-출처: [Simple3D 논문 Table 2의 ALL 행](https://arxiv.org/html/2507.07435). `-FP`는 FPFH, `-PM`은 PointMAE 특징을 뜻함. **굵은 값**은 이 표에서 가장 높은 AUROC임.
+출처: [로컬 원시 결과표](../../method12/source/results/minishift_fp_pm_r3dad_comparison_20261211/overall_comparison.csv) · [실행 조건](../../method12/markdown/W50_MiniShift_3_methods_local_comparison.md). `-FP`는 FPFH, `-PM`은 PointMAE 특징을 뜻함. R3D-AD는 `cdist` 점수 버전임. GLFM은 실행하지 않았고, Simple3D는 동일한 12범주·8,192점 조건의 로컬 결과가 없음.
 
-| 방법 | 물체 AUROC (%) | 포인트 AUROC (%) | MiniShift 동일 조건 추론 시간 |
+| 방법 | 물체 AUROC (%) | 포인트 AUROC (%) | 동일 조건 추론 시간 |
 |---|---:|---:|---|
-| PatchCore-FP | 65.1 | 53.7 | 미보고 |
-| PatchCore-PM | 55.9 | 54.1 | 미보고 |
-| R3D-AD | 53.6 | 49.8 | 미보고 |
-| GLFM | 55.8 | 58.7 | 미보고 |
-| **Simple3D** | **68.6** | **66.2** | 미보고 |
+| PatchCore-FP | 53.22 | 61.00 | 미비교 |
+| PatchCore-PM | 54.40 | 59.94 | 미비교 |
+| R3D-AD (`cdist`) | 73.58 | 49.54 | 미비교 |
+| GLFM | 미실행 | 미실행 | 미비교 |
+| Simple3D | 동일 조건 미실행 | 동일 조건 미실행 | 미비교 |
 
-Simple3D는 논문이 제시한 비교 방법 중 두 AUROC가 가장 높음. 다만 논문 본문은 기존 방법을 MiniShift의 **8k점 입력**으로 평가했다고 설명하므로, 같은 데이터셋이라고 모든 방법의 입력 점 수·구현·하드웨어까지 동일했다고 단정하지 않음. 이 표만으로 방법별 **속도 순위는 판단할 수 없음**.
+위의 AUROC는 논문 Table 2 수치가 아니라 **이 PC의 로컬 실행값**임. 세 방법도 구현·점수 계산·시간 측정 범위가 달라, 이 표만으로 공정한 방법별 성능·속도 순위를 주장하지 않음. Simple3D의 별도 `capsule` 결과는 아래 6.3에 기록함.
 
 ### 6.3 로컬 MiniShift `capsule` 속도·정확도
 
