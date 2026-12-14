@@ -1,4 +1,4 @@
-# W49 Simple3D capsule — 15조건 최적화 ablation
+# W50 Simple3D capsule — 15조건 최적화 ablation
 
 MiniShift `capsule` 정상 54개·테스트 130개. 같은 코드·데이터 분할·FPFH 40/80/120·LFSA 128·5% coreset·2회 점수 보간을 유지하고, 각 조건의 모델을 새로 구성해 평가함. 모든 조건의 train/test manifest 일치를 검사함.
 
@@ -111,5 +111,5 @@ MiniShift `capsule` 정상 54개·테스트 130개. 같은 코드·데이터 분
 
 ## 재현 근거
 
-- [실행 스크립트](../source/run_simple3d_capsule_15way_ablation.sh) · [조건·계측 코드](../source/run_simple3d_capsule_15way_ablation.py)
-- [설정·소스 해시](../source/results/capsule_15way_ablation_20261203/plan.json) · [성능·자원 원시표](../source/results/capsule_15way_ablation_20261203/ablation_table.csv) · [단계별 원시표](../source/results/capsule_15way_ablation_20261203/stage_table.csv) · [이웃 검증 원시표](../source/results/capsule_15way_ablation_20261203/neighbor_audit_table.csv)
+- [실행 스크립트](../../method12/source/run_simple3d_capsule_15way_ablation.sh) · [조건·계측 코드](../../method12/source/run_simple3d_capsule_15way_ablation.py)
+- [설정·소스 해시](../../method12/source/results/capsule_15way_ablation_20261203/plan.json) · [성능·자원 원시표](../../method12/source/results/capsule_15way_ablation_20261203/ablation_table.csv) · [단계별 원시표](../../method12/source/results/capsule_15way_ablation_20261203/stage_table.csv) · [이웃 검증 원시표](../../method12/source/results/capsule_15way_ablation_20261203/neighbor_audit_table.csv)

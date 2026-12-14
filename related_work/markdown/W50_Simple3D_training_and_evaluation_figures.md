@@ -51,7 +51,7 @@
 
 **구분:** 큰 변경은 STEP·P·C·K 네 가지이고, M·A는 STEP **내부**의 변경임. Simple3D 원 논문이 여섯 기법을 제안했다는 뜻이 아님. 120-NN 한 번의 결과에서 40·80 이웃을 재사용하는 경로도 **공식 구현체가 아닌 수정본**에 해당함.
 
-[전체 그림 draw.io 편집 파일](../../method12/markdown/images/simple3d_flow/Simple3D_optimization_six_changes.drawio) · [기법별 쉬운 설명](../../method12/markdown/W49_Simple3D_optimization_techniques_beginner_guide.md) · [15조건 실험 결과](../../method12/markdown/W49_Simple3D_15way_optimization_ablation.md)
+[전체 그림 draw.io 편집 파일](../../method12/markdown/images/simple3d_flow/Simple3D_optimization_six_changes.drawio) · [기법별 쉬운 설명](../../method12/markdown/W49_Simple3D_optimization_techniques_beginner_guide.md) · [15조건 실험 결과](W50_Simple3D_15way_optimization_ablation.md)
 
 ## 4. FPFH 확대: STEP·M·A는 어떤 순서로 작동하나
 
@@ -105,7 +105,7 @@ Simple3D는 논문이 제시한 비교 방법 중 두 AUROC가 가장 높음. �
 
 ### 6.3 로컬 MiniShift `capsule` 속도·정확도
 
-출처: [15조건 최적화 실험](../../method12/markdown/W49_Simple3D_15way_optimization_ablation.md). 정상 54개·테스트 130개, 같은 데이터 분할·FPFH 40/80/120·LFSA 128·5% coreset·점수 보간을 사용했으며 조건별로 새 메모리뱅크를 구성함. 마지막 행의 차이는 **수정본 − 기준선**임.
+출처: [15조건 최적화 실험](W50_Simple3D_15way_optimization_ablation.md). 정상 54개·테스트 130개, 같은 데이터 분할·FPFH 40/80/120·LFSA 128·5% coreset·점수 보간을 사용했으며 조건별로 새 메모리뱅크를 구성함. 마지막 행의 차이는 **수정본 − 기준선**임.
 
 | 조건 | 물체 AUROC (%) | 포인트 AUROC (%) | 평균 추론 (ms/샘플) |
 |---|---:|---:|---:|
@@ -119,7 +119,7 @@ Simple3D는 논문이 제시한 비교 방법 중 두 AUROC가 가장 높음. �
 
 **기존 방법의 공통 과제:** 밀집 점군의 미세 결함을 찾을 만큼 위치 정보를 보존하면서 추론 비용을 억제하기 어려움 ([Simple3D 논문 서론](https://arxiv.org/html/2507.07435)).
 
-**우리의 개선:** 원 논문의 Simple3D 특징 추출·정상 메모리뱅크 흐름 위에서 STEP·Morton·AABB·P·C·K로 이웃 탐색과 FPS를 변경해, 로컬 MiniShift `capsule`에서 평균 추론을 2,797.33 → 1,210.14ms/샘플로 줄이면서 물체·포인트 AUROC를 91.250/80.747 → 95.417/81.352%로 측정함 ([로컬 실험](../../method12/markdown/W49_Simple3D_15way_optimization_ablation.md)).
+**우리의 개선:** 원 논문의 Simple3D 특징 추출·정상 메모리뱅크 흐름 위에서 STEP·Morton·AABB·P·C·K로 이웃 탐색과 FPS를 변경해, 로컬 MiniShift `capsule`에서 평균 추론을 2,797.33 → 1,210.14ms/샘플로 줄이면서 물체·포인트 AUROC를 91.250/80.747 → 95.417/81.352%로 측정함 ([로컬 실험](W50_Simple3D_15way_optimization_ablation.md)).
 
 Simple3D 자체와 MSND·LFSA는 **원 논문 저자의 제안**이며, 우리의 변경은 그 구현체의 계산 최적화와 검증임. 다른 방법을 동일 조건에서 재실행하기 전에는 **기존 방법보다 빠르다**는 직접 비교를 주장하지 않음.
 

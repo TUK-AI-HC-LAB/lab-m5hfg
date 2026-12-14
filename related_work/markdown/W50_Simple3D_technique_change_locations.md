@@ -37,6 +37,6 @@
 - 실험 구성·스위치: `method12/source/run_simple3d_capsule_15way_ablation.py`
 - P의 25% 후보·2,048+2,048 선택: `method12/source/simple3d_shapenet_hybrid_fps.py`
 - K의 128점 묶음 생략: `method12/source/pilot_simple3d_fps_skip_updates.py`
-- 결과·조건별 비교: `method12/markdown/W49_Simple3D_15way_optimization_ablation.md`
+- 결과·조건별 비교: `related_work/markdown/W50_Simple3D_15way_optimization_ablation.md`
 
 이 문서를 업로드하는 시점에는 위 15조건 실험 코드·결과가 GitHub `master`에 모두 게시된 것은 아님. 이 경로들은 로컬 원본을 가리키며, 추후 코드·결과 업로드 전에는 GitHub에서 일부가 열리지 않을 수 있음.
