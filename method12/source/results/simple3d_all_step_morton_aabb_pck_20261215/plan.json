@@ -1,0 +1,247 @@
+{
+  "jobs": [
+    [
+      "minishift",
+      "capsule"
+    ],
+    [
+      "minishift",
+      "cube"
+    ],
+    [
+      "minishift",
+      "spring_pad"
+    ],
+    [
+      "minishift",
+      "screw"
+    ],
+    [
+      "minishift",
+      "screen"
+    ],
+    [
+      "minishift",
+      "piggy"
+    ],
+    [
+      "minishift",
+      "nut"
+    ],
+    [
+      "minishift",
+      "flat_pad"
+    ],
+    [
+      "minishift",
+      "plastic_cylinder"
+    ],
+    [
+      "minishift",
+      "button_cell"
+    ],
+    [
+      "minishift",
+      "toothbrush"
+    ],
+    [
+      "minishift",
+      "light"
+    ],
+    [
+      "shapenet",
+      "ashtray0"
+    ],
+    [
+      "shapenet",
+      "bag0"
+    ],
+    [
+      "shapenet",
+      "bottle0"
+    ],
+    [
+      "shapenet",
+      "bottle1"
+    ],
+    [
+      "shapenet",
+      "bottle3"
+    ],
+    [
+      "shapenet",
+      "bowl0"
+    ],
+    [
+      "shapenet",
+      "bowl1"
+    ],
+    [
+      "shapenet",
+      "bowl2"
+    ],
+    [
+      "shapenet",
+      "bowl3"
+    ],
+    [
+      "shapenet",
+      "bowl4"
+    ],
+    [
+      "shapenet",
+      "bowl5"
+    ],
+    [
+      "shapenet",
+      "bucket0"
+    ],
+    [
+      "shapenet",
+      "bucket1"
+    ],
+    [
+      "shapenet",
+      "cap0"
+    ],
+    [
+      "shapenet",
+      "cap3"
+    ],
+    [
+      "shapenet",
+      "cap4"
+    ],
+    [
+      "shapenet",
+      "cap5"
+    ],
+    [
+      "shapenet",
+      "cup0"
+    ],
+    [
+      "shapenet",
+      "cup1"
+    ],
+    [
+      "shapenet",
+      "eraser0"
+    ],
+    [
+      "shapenet",
+      "headset0"
+    ],
+    [
+      "shapenet",
+      "headset1"
+    ],
+    [
+      "shapenet",
+      "helmet0"
+    ],
+    [
+      "shapenet",
+      "helmet1"
+    ],
+    [
+      "shapenet",
+      "helmet2"
+    ],
+    [
+      "shapenet",
+      "helmet3"
+    ],
+    [
+      "shapenet",
+      "jar0"
+    ],
+    [
+      "shapenet",
+      "microphone0"
+    ],
+    [
+      "shapenet",
+      "shelf0"
+    ],
+    [
+      "shapenet",
+      "tap0"
+    ],
+    [
+      "shapenet",
+      "tap1"
+    ],
+    [
+      "shapenet",
+      "vase0"
+    ],
+    [
+      "shapenet",
+      "vase1"
+    ],
+    [
+      "shapenet",
+      "vase2"
+    ],
+    [
+      "shapenet",
+      "vase3"
+    ],
+    [
+      "shapenet",
+      "vase4"
+    ],
+    [
+      "shapenet",
+      "vase5"
+    ],
+    [
+      "shapenet",
+      "vase7"
+    ],
+    [
+      "shapenet",
+      "vase8"
+    ],
+    [
+      "shapenet",
+      "vase9"
+    ]
+  ],
+  "source_sha256": {
+    "run_simple3d_all_step_morton_aabb_pck.py": "464f053764aeebca0ab927de995f50ca9c3692a294b362a94b0493b1a9dd88a2",
+    "run_simple3d_capsule_15way_ablation.py": "c224fa4999659e073d3a19091bc3abe6905f5646f794da31a57b1abb4688f71a",
+    "measure_simple3d_capsule_flashfps.py": "0a82d041cde9445bbb6fc5069425e80d5916088ab0163574b6b0682194c9ebfe",
+    "run_simple3d_capsule_flashfps.py": "c2e292a2874c96bd3ba1eb9b68b73e92a52114427cd1df9606059268216594c8",
+    "simple3d_gpu_kdtree.py": "7750eea7a74674e8b3c1354b8f0195c07641e10b61b1fef09e391369a2afd382",
+    "simple3d_gpu_kdtree.cu": "1b1bb3e2b9798024bbc818d5b37d617b9fe5430d81bdcebf25d22462452f8b4c",
+    "simple3d_step_index.cu": "a39c7eda13e826802b264aa6df65706e16322c5b35fe8433a98af6cb1372e51f",
+    "measure_simple3d_capsule_step.py": "c5bb0dacfcb149fb27f3c669aa3b226775ce82ac716c1e6a8aac48933686e77f",
+    "simple3d_morton_groups.py": "c3de2f56350dce8045515e9a052f1e1c9bbe8236f1726ef8751628029c764b31",
+    "pilot_simple3d_morton_aabb.py": "50556ff741597c72cbd4b70a3742afeafd58e4501f671c77024cd8a8ca1537eb",
+    "simple3d_shapenet_hybrid_fps.py": "1ef3a0d16fe9c19b938a914b80af339df32ac69ea6b927b4cedd418dcd726a87",
+    "pilot_simple3d_fps_skip_updates.py": "70448332ccae815142736515f262b629c550d7faf43e7dd7c787a0951396136d",
+    "pilot_simple3d_fps_skip_updates.cu": "3c1a28cce3fc423241275e9b9d157b921146549500d151ebdbbd08a0571db8e7"
+  },
+  "recipe": "STEP+Morton+AABB+FPS-Prune+FPS-Cache+skip128",
+  "arm": "13_aabb_all_fps",
+  "fresh_fit_each_category": true,
+  "inference_scope": "feature extraction and score computation; excludes loading, saving and metrics",
+  "resume_source_sha256": {
+    "run_simple3d_all_step_morton_aabb_pck.py": "08820d8310700f61204213a733c1678ec00da1743bb47a1e99b471a4c39e42d3",
+    "run_simple3d_capsule_15way_ablation.py": "c224fa4999659e073d3a19091bc3abe6905f5646f794da31a57b1abb4688f71a",
+    "measure_simple3d_capsule_flashfps.py": "0a82d041cde9445bbb6fc5069425e80d5916088ab0163574b6b0682194c9ebfe",
+    "run_simple3d_capsule_flashfps.py": "c2e292a2874c96bd3ba1eb9b68b73e92a52114427cd1df9606059268216594c8",
+    "simple3d_gpu_kdtree.py": "7750eea7a74674e8b3c1354b8f0195c07641e10b61b1fef09e391369a2afd382",
+    "simple3d_gpu_kdtree.cu": "1b1bb3e2b9798024bbc818d5b37d617b9fe5430d81bdcebf25d22462452f8b4c",
+    "simple3d_step_index.cu": "a39c7eda13e826802b264aa6df65706e16322c5b35fe8433a98af6cb1372e51f",
+    "measure_simple3d_capsule_step.py": "c5bb0dacfcb149fb27f3c669aa3b226775ce82ac716c1e6a8aac48933686e77f",
+    "simple3d_morton_groups.py": "c3de2f56350dce8045515e9a052f1e1c9bbe8236f1726ef8751628029c764b31",
+    "pilot_simple3d_morton_aabb.py": "50556ff741597c72cbd4b70a3742afeafd58e4501f671c77024cd8a8ca1537eb",
+    "simple3d_shapenet_hybrid_fps.py": "1ef3a0d16fe9c19b938a914b80af339df32ac69ea6b927b4cedd418dcd726a87",
+    "pilot_simple3d_fps_skip_updates.py": "70448332ccae815142736515f262b629c550d7faf43e7dd7c787a0951396136d",
+    "pilot_simple3d_fps_skip_updates.cu": "3c1a28cce3fc423241275e9b9d157b921146549500d151ebdbbd08a0571db8e7"
+  },
+  "resume_note": "Controller-only fix: read the recipe from environment/stage records and write variant.json to the active category; model operations unchanged."
+}
