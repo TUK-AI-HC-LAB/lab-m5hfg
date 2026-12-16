@@ -1,0 +1,5 @@
+mode,dataset,category,level,object_auroc,point_auroc,point_ap
+gpu_kdtree,minishift,spring_pad,easy,0.76,0.7107914333618177,0.07240888818518797
+gpu_kdtree,minishift,spring_pad,medium,0.7374999999999999,0.633233398726563,0.03987025335462039
+gpu_kdtree,minishift,spring_pad,hard,0.6900000000000001,0.5582374376874428,0.017901300871146046
+gpu_kdtree,minishift,spring_pad,ALL,0.7291666666666666,0.6311151122981113,0.04499317849222184

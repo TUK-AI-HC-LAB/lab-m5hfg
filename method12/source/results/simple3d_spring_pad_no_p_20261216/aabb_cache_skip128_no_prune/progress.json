@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "mode": "gpu_kdtree",
+  "dataset": "minishift",
+  "category": "spring_pad",
+  "worker_pid": 692,
+  "phase": "complete",
+  "worker_elapsed_s": 589.2668743749999,
+  "updated_utc": "2026-12-16T14:38:02.350438+00:00",
+  "heartbeat_unix": 1797431882.3504467,
+  "sample_index": 130,
+  "sample_total": 130
+}

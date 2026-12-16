@@ -1,0 +1,8 @@
+{
+  "name": "aabb_cache_skip128_no_prune",
+  "index_mode": "aabb",
+  "fps_prune": false,
+  "fps_cache": true,
+  "skip128": true,
+  "only_change_from_six": "disable FPS-Prune"
+}
