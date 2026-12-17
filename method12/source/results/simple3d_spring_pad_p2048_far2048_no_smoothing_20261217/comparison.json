@@ -1,0 +1,43 @@
+{
+  "with_smoothing": {
+    "object_auroc_pct": 67.75,
+    "point_auroc_pct": 62.62568276083458,
+    "point_ap_pct": 4.868934238846323,
+    "inference_mean_ms": 2022.8104992230758,
+    "train_count": 76,
+    "test_count": 130
+  },
+  "without_smoothing": {
+    "object_auroc_pct": 65.08333333333333,
+    "point_auroc_pct": 62.606121108643094,
+    "point_ap_pct": 5.275056062170925,
+    "inference_mean_ms": 1404.493981876921,
+    "train_count": 76,
+    "test_count": 130
+  },
+  "delta_without_minus_with": {
+    "object_auroc_pct": -2.6666666666666714,
+    "point_auroc_pct": -0.019561652191484313,
+    "point_ap_pct": 0.406121823324602,
+    "inference_mean_ms": -618.3165173461548
+  },
+  "same_manifest": true,
+  "same_official_source": true,
+  "same_options": true,
+  "same_normal_bank_sha256": "6601136825ef4161845c2f7a544e06340e8550c1adb4c582dd951274b4a941b3",
+  "same_test_center_indices": true,
+  "source_sha256": {
+    "run_simple3d_spring_pad_p2048_far2048_no_smoothing.py": "9b0d09fd2e9826fdc851972a32c2370f42445b2d587d0dab4760aedf614ab02d",
+    "measure_simple3d_capsule_no_smoothing.py": "7028b2b05115ad77126b8e911197d08a0aaae06d125af814a5158f4d299e9de1",
+    "run_simple3d_spring_pad_p2048_far2048_test.py": "b3eb5d1b8090fecde7689a3892933c1436bdb204b0ce8e210047436b1918e550",
+    "run_simple3d_spring_pad_no_p.py": "ba1b976c6b56e71cd33b41c71811a87f232fba65162a39a896bddd3c23d64680",
+    "run_simple3d_capsule_15way_ablation.py": "c224fa4999659e073d3a19091bc3abe6905f5646f794da31a57b1abb4688f71a",
+    "measure_simple3d_capsule_flashfps.py": "0a82d041cde9445bbb6fc5069425e80d5916088ab0163574b6b0682194c9ebfe",
+    "simple3d_step_index.cu": "a39c7eda13e826802b264aa6df65706e16322c5b35fe8433a98af6cb1372e51f",
+    "simple3d_morton_groups.py": "c3de2f56350dce8045515e9a052f1e1c9bbe8236f1726ef8751628029c764b31",
+    "pilot_simple3d_morton_aabb.py": "50556ff741597c72cbd4b70a3742afeafd58e4501f671c77024cd8a8ca1537eb",
+    "simple3d_shapenet_hybrid_fps.py": "1ef3a0d16fe9c19b938a914b80af339df32ac69ea6b927b4cedd418dcd726a87",
+    "pilot_simple3d_fps_skip_updates.py": "70448332ccae815142736515f262b629c550d7faf43e7dd7c787a0951396136d",
+    "pilot_simple3d_fps_skip_updates.cu": "3c1a28cce3fc423241275e9b9d157b921146549500d151ebdbbd08a0571db8e7"
+  }
+}

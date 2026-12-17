@@ -1,0 +1,17 @@
+{
+  "samples": 130,
+  "anomalies": 120,
+  "means_on_anomalies": {
+    "defect_points": 4333.725,
+    "fps_defect_selected": 36.06666666666667,
+    "p_defect_selected": 17.741666666666667,
+    "far_defect_selected": 318.23333333333335,
+    "combined_defect_selected": 335.975,
+    "fps_grid10_occupancy": 0.9393333561012299,
+    "p_grid10_occupancy": 0.9087642478791474,
+    "far_grid10_occupancy": 0.33294394438615543,
+    "combined_grid10_occupancy": 0.9146101290727127
+  },
+  "grid": "10x10x10 bins over per-sample bounding box; occupied selected bins / occupied input bins",
+  "note": "Previous baseline FPS audit was reused after path-order verification; GT used only for analysis"
+}

@@ -1,0 +1,54 @@
+{
+  "status": "complete",
+  "mode": "gpu_kdtree",
+  "dataset": "minishift",
+  "category": "spring_pad",
+  "train_count": 76,
+  "test_count": 130,
+  "fit_wall_s": 115.63809559799995,
+  "inference_mean_ms": 2169.8161233461574,
+  "inference_median_ms": 2361.636710500022,
+  "inference_p95_ms": 2644.830735950029,
+  "peak_torch_allocated_bytes": 5202192384,
+  "peak_torch_reserved_bytes": 6476005376,
+  "elapsed_wall_s": 483.895801498,
+  "metrics": [
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "spring_pad",
+      "level": "easy",
+      "object_auroc": 0.7125,
+      "point_auroc": 0.6722374270286797,
+      "point_ap": 0.08006502856989267
+    },
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "spring_pad",
+      "level": "medium",
+      "object_auroc": 0.6599999999999999,
+      "point_auroc": 0.6411282889345755,
+      "point_ap": 0.05120363463657214
+    },
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "spring_pad",
+      "level": "hard",
+      "object_auroc": 0.5675,
+      "point_auroc": 0.5708267108592,
+      "point_ap": 0.020227372416694183
+    },
+    {
+      "mode": "gpu_kdtree",
+      "dataset": "minishift",
+      "category": "spring_pad",
+      "level": "ALL",
+      "object_auroc": 0.6466666666666666,
+      "point_auroc": 0.6251823428501545,
+      "point_ap": 0.05194887202182764
+    }
+  ],
+  "raw_assets": "/home/test/simple3d-spring-pad-p2048-near1024-far1024-no-smoothing-20261217-retry/gpu_kdtree/minishift/spring_pad"
+}
